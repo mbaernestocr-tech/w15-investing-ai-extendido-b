@@ -11,87 +11,31 @@
  },
  "resumen": {
   "activos": 26,
-  "mejora_media_pct": -169.5237,
+  "mejora_media_pct": -169.2174,
   "mejoran": 0,
   "cobertura_media_banda": 0.8121,
   "mejor": {
    "ticker": "XLP",
-   "mejora_pct": -156.3207
+   "mejora_pct": -156.5827
   },
   "peor": {
    "ticker": "EPU",
-   "mejora_pct": -197.5192
+   "mejora_pct": -196.3038
   }
  },
  "activos": [
   {
    "ticker": "AAPL",
-   "n_observaciones": 4258,
-   "n_prueba": 4197,
-   "mae_modelo": 3.261062,
-   "rmse_modelo": 5.424898,
-   "mae_persistencia": 1.122897,
-   "rmse_persistencia": 2.151437,
-   "mejora_mae_pct": -190.4152,
-   "cobertura_banda": 0.802954,
-   "cobertura_banda_persistencia": 0.93686,
+   "n_observaciones": 4266,
+   "n_prueba": 4205,
+   "mae_modelo": 3.279731,
+   "rmse_modelo": 5.459629,
+   "mae_persistencia": 1.1289,
+   "rmse_persistencia": 2.161307,
+   "mejora_mae_pct": -190.5245,
+   "cobertura_banda": 0.801902,
+   "cobertura_banda_persistencia": 0.936742,
    "serie": [
-    {
-     "fecha": "2026-06-17",
-     "cierre": 295.4705,
-     "media": 303.1176,
-     "banda_inf": 287.7639,
-     "banda_sup": 318.4712
-    },
-    {
-     "fecha": "2026-06-18",
-     "cierre": 297.5272,
-     "media": 302.9059,
-     "banda_inf": 287.3677,
-     "banda_sup": 318.4441
-    },
-    {
-     "fecha": "2026-06-22",
-     "cierre": 296.5288,
-     "media": 302.5076,
-     "banda_inf": 286.7459,
-     "banda_sup": 318.2692
-    },
-    {
-     "fecha": "2026-06-23",
-     "cierre": 293.8231,
-     "media": 301.7827,
-     "banda_inf": 285.8248,
-     "banda_sup": 317.7407
-    },
-    {
-     "fecha": "2026-06-24",
-     "cierre": 292.6051,
-     "media": 301.0215,
-     "banda_inf": 284.8391,
-     "banda_sup": 317.2038
-    },
-    {
-     "fecha": "2026-06-25",
-     "cierre": 274.7042,
-     "media": 299.2394,
-     "banda_inf": 279.9963,
-     "banda_sup": 318.4824
-    },
-    {
-     "fecha": "2026-06-26",
-     "cierre": 283.3202,
-     "media": 297.8052,
-     "banda_inf": 278.3074,
-     "banda_sup": 317.303
-    },
-    {
-     "fecha": "2026-06-29",
-     "cierre": 281.2835,
-     "media": 296.2916,
-     "banda_inf": 276.5993,
-     "banda_sup": 315.9839
-    },
     {
      "fecha": "2026-06-30",
      "cierre": 288.8911,
@@ -875,77 +819,77 @@
      "media": 351.484,
      "banda_inf": 343.8485,
      "banda_sup": 359.1194
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 354.05,
+     "media": 351.6653,
+     "banda_inf": 343.9672,
+     "banda_sup": 359.3633
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 352.27,
+     "media": 351.8665,
+     "banda_inf": 344.3278,
+     "banda_sup": 359.4052
+    },
+    {
+     "fecha": "2026-12-10",
+     "cierre": 341.43,
+     "media": 351.17,
+     "banda_inf": 342.554,
+     "banda_sup": 359.786
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 338.65,
+     "media": 350.3585,
+     "banda_inf": 340.3486,
+     "banda_sup": 360.3684
+    },
+    {
+     "fecha": "2026-12-14",
+     "cierre": 332.67,
+     "media": 349.1785,
+     "banda_inf": 336.9222,
+     "banda_sup": 361.4348
+    },
+    {
+     "fecha": "2026-12-15",
+     "cierre": 327.68,
+     "media": 347.9235,
+     "banda_inf": 332.6343,
+     "banda_sup": 363.2127
+    },
+    {
+     "fecha": "2026-12-16",
+     "cierre": 326.57,
+     "media": 346.6565,
+     "banda_inf": 328.8983,
+     "banda_sup": 364.4147
+    },
+    {
+     "fecha": "2026-12-17",
+     "cierre": 328.73,
+     "media": 345.4705,
+     "banda_inf": 326.3058,
+     "banda_sup": 364.6352
     }
    ]
   },
   {
    "ticker": "MSFT",
-   "n_observaciones": 4258,
-   "n_prueba": 4197,
-   "mae_modelo": 5.401925,
-   "rmse_modelo": 9.964722,
-   "mae_persistencia": 2.005207,
-   "rmse_persistencia": 3.861102,
-   "mejora_mae_pct": -169.3949,
-   "cobertura_banda": 0.822969,
-   "cobertura_banda_persistencia": 0.936383,
+   "n_observaciones": 4266,
+   "n_prueba": 4205,
+   "mae_modelo": 5.47204,
+   "rmse_modelo": 10.137448,
+   "mae_persistencia": 2.022754,
+   "rmse_persistencia": 3.901024,
+   "mejora_mae_pct": -170.5242,
+   "cobertura_banda": 0.822117,
+   "cobertura_banda_persistencia": 0.935791,
    "serie": [
-    {
-     "fecha": "2026-06-17",
-     "cierre": 377.4688,
-     "media": 413.6069,
-     "banda_inf": 373.331,
-     "banda_sup": 453.8828
-    },
-    {
-     "fecha": "2026-06-18",
-     "cierre": 377.957,
-     "media": 411.5771,
-     "banda_inf": 368.5079,
-     "banda_sup": 454.6464
-    },
-    {
-     "fecha": "2026-06-22",
-     "cierre": 365.9429,
-     "media": 408.9995,
-     "banda_inf": 361.6933,
-     "banda_sup": 456.3056
-    },
-    {
-     "fecha": "2026-06-23",
-     "cierre": 372.5178,
-     "media": 406.7765,
-     "banda_inf": 357.0617,
-     "banda_sup": 456.4912
-    },
-    {
-     "fecha": "2026-06-24",
-     "cierre": 364.07,
-     "media": 404.2576,
-     "banda_inf": 351.3504,
-     "banda_sup": 457.1648
-    },
-    {
-     "fecha": "2026-06-25",
-     "cierre": 351.488,
-     "media": 401.277,
-     "banda_inf": 343.7339,
-     "banda_sup": 458.82
-    },
-    {
-     "fecha": "2026-06-26",
-     "cierre": 371.5515,
-     "media": 398.5862,
-     "banda_inf": 340.7684,
-     "banda_sup": 456.4041
-    },
-    {
-     "fecha": "2026-06-29",
-     "cierre": 367.1682,
-     "media": 394.5183,
-     "banda_inf": 339.9719,
-     "banda_sup": 449.0646
-    },
     {
      "fecha": "2026-06-30",
      "cierre": 371.6013,
@@ -1729,77 +1673,77 @@
      "media": 496.9961,
      "banda_inf": 448.7017,
      "banda_sup": 545.2906
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 476.88,
+     "media": 493.6337,
+     "banda_inf": 449.7729,
+     "banda_sup": 537.4945
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 457.89,
+     "media": 489.9216,
+     "banda_inf": 447.1694,
+     "banda_sup": 532.6737
+    },
+    {
+     "fecha": "2026-12-10",
+     "cierre": 441.6,
+     "media": 485.9953,
+     "banda_inf": 440.7115,
+     "banda_sup": 531.2792
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 439.91,
+     "media": 481.8913,
+     "banda_inf": 435.5352,
+     "banda_sup": 528.2473
+    },
+    {
+     "fecha": "2026-12-14",
+     "cierre": 428.19,
+     "media": 477.1573,
+     "banda_inf": 429.1974,
+     "banda_sup": 525.1172
+    },
+    {
+     "fecha": "2026-12-15",
+     "cierre": 422.28,
+     "media": 472.4217,
+     "banda_inf": 422.4677,
+     "banda_sup": 522.3757
+    },
+    {
+     "fecha": "2026-12-16",
+     "cierre": 422.29,
+     "media": 468.273,
+     "banda_inf": 416.182,
+     "banda_sup": 520.364
+    },
+    {
+     "fecha": "2026-12-17",
+     "cierre": 439.2,
+     "media": 464.8675,
+     "banda_inf": 414.555,
+     "banda_sup": 515.18
     }
    ]
   },
   {
    "ticker": "GOOGL",
-   "n_observaciones": 4258,
-   "n_prueba": 4197,
-   "mae_modelo": 3.239603,
-   "rmse_modelo": 6.365494,
-   "mae_persistencia": 1.15798,
-   "rmse_persistencia": 2.410683,
-   "mejora_mae_pct": -179.7633,
-   "cobertura_banda": 0.810341,
-   "cobertura_banda_persistencia": 0.935668,
+   "n_observaciones": 4266,
+   "n_prueba": 4205,
+   "mae_modelo": 3.252344,
+   "rmse_modelo": 6.381165,
+   "mae_persistencia": 1.16589,
+   "rmse_persistencia": 2.426215,
+   "mejora_mae_pct": -178.9581,
+   "cobertura_banda": 0.810702,
+   "cobertura_banda_persistencia": 0.935791,
    "serie": [
-    {
-     "fecha": "2026-06-17",
-     "cierre": 363.2761,
-     "media": 372.01,
-     "banda_inf": 348.8592,
-     "banda_sup": 395.1609
-    },
-    {
-     "fecha": "2026-06-18",
-     "cierre": 367.5101,
-     "media": 370.9791,
-     "banda_inf": 348.9837,
-     "banda_sup": 392.9745
-    },
-    {
-     "fecha": "2026-06-22",
-     "cierre": 349.186,
-     "media": 369.0944,
-     "banda_inf": 346.4228,
-     "banda_sup": 391.7659
-    },
-    {
-     "fecha": "2026-06-23",
-     "cierre": 345.641,
-     "media": 367.2664,
-     "banda_inf": 343.2603,
-     "banda_sup": 391.2724
-    },
-    {
-     "fecha": "2026-06-24",
-     "cierre": 344.8022,
-     "media": 365.1015,
-     "banda_inf": 341.1918,
-     "banda_sup": 389.0112
-    },
-    {
-     "fecha": "2026-06-25",
-     "cierre": 343.2244,
-     "media": 362.8603,
-     "banda_inf": 339.5797,
-     "banda_sup": 386.1409
-    },
-    {
-     "fecha": "2026-06-26",
-     "cierre": 336.9134,
-     "media": 360.2387,
-     "banda_inf": 337.6811,
-     "banda_sup": 382.7962
-    },
-    {
-     "fecha": "2026-06-29",
-     "cierre": 353.1504,
-     "media": 358.9174,
-     "banda_inf": 338.01,
-     "banda_sup": 379.8248
-    },
     {
      "fecha": "2026-06-30",
      "cierre": 356.8651,
@@ -1928,7 +1872,7 @@
     },
     {
      "fecha": "2026-07-27",
-     "cierre": 326.0986,
+     "cierre": 326.0987,
      "media": 351.1537,
      "banda_inf": 322.1463,
      "banda_sup": 380.1611
@@ -1937,7 +1881,7 @@
      "fecha": "2026-07-28",
      "cierre": 333.2386,
      "media": 350.1581,
-     "banda_inf": 320.1438,
+     "banda_inf": 320.1439,
      "banda_sup": 380.1724
     },
     {
@@ -1958,7 +1902,7 @@
      "fecha": "2026-07-31",
      "cierre": 355.6269,
      "media": 347.5623,
-     "banda_inf": 317.1001,
+     "banda_inf": 317.1002,
      "banda_sup": 378.0244
     },
     {
@@ -1987,7 +1931,7 @@
      "cierre": 357.2446,
      "media": 348.4131,
      "banda_inf": 315.4313,
-     "banda_sup": 381.3949
+     "banda_sup": 381.3948
     },
     {
      "fecha": "2026-08-07",
@@ -2035,28 +1979,28 @@
      "fecha": "2026-08-17",
      "cierre": 343.514,
      "media": 345.5212,
-     "banda_inf": 314.7071,
+     "banda_inf": 314.7072,
      "banda_sup": 376.3352
     },
     {
      "fecha": "2026-08-18",
-     "cierre": 343.7137,
+     "cierre": 343.7138,
      "media": 345.3739,
-     "banda_inf": 314.5548,
+     "banda_inf": 314.5549,
      "banda_sup": 376.1929
     },
     {
      "fecha": "2026-08-19",
      "cierre": 344.233,
      "media": 345.5052,
-     "banda_inf": 314.7291,
-     "banda_sup": 376.2813
+     "banda_inf": 314.7292,
+     "banda_sup": 376.2812
     },
     {
      "fecha": "2026-08-20",
-     "cierre": 340.1887,
+     "cierre": 340.1888,
      "media": 346.6526,
-     "banda_inf": 318.5851,
+     "banda_inf": 318.5852,
      "banda_sup": 374.72
     },
     {
@@ -2070,13 +2014,13 @@
      "fecha": "2026-08-24",
      "cierre": 347.5683,
      "media": 348.9783,
-     "banda_inf": 325.8885,
+     "banda_inf": 325.8886,
      "banda_sup": 372.068
     },
     {
      "fecha": "2026-08-25",
      "cierre": 346.4698,
-     "media": 349.6398,
+     "media": 349.6399,
      "banda_inf": 327.6604,
      "banda_sup": 371.6193
     },
@@ -2089,14 +2033,14 @@
     },
     {
      "fecha": "2026-08-27",
-     "cierre": 340.1688,
+     "cierre": 340.1687,
      "media": 350.253,
      "banda_inf": 329.6943,
      "banda_sup": 370.8117
     },
     {
      "fecha": "2026-08-28",
-     "cierre": 346.1004,
+     "cierre": 346.1003,
      "media": 349.7767,
      "banda_inf": 329.2968,
      "banda_sup": 370.2565
@@ -2154,7 +2098,7 @@
      "fecha": "2026-09-10",
      "cierre": 332.3436,
      "media": 341.0091,
-     "banda_inf": 331.5336,
+     "banda_inf": 331.5337,
      "banda_sup": 350.4846
     },
     {
@@ -2197,12 +2141,12 @@
      "cierre": 349.2706,
      "media": 341.4132,
      "banda_inf": 330.7115,
-     "banda_sup": 352.1149
+     "banda_sup": 352.1148
     },
     {
      "fecha": "2026-09-21",
      "cierre": 354.6964,
-     "media": 341.9314,
+     "media": 341.9313,
      "banda_inf": 329.8055,
      "banda_sup": 354.0572
     },
@@ -2210,7 +2154,7 @@
      "fecha": "2026-09-22",
      "cierre": 350.8893,
      "media": 342.0974,
-     "banda_inf": 329.5827,
+     "banda_inf": 329.5826,
      "banda_sup": 354.6122
     },
     {
@@ -2223,7 +2167,7 @@
     {
      "fecha": "2026-09-24",
      "cierre": 342.0961,
-     "media": 341.6814,
+     "media": 341.6813,
      "banda_inf": 329.1859,
      "banda_sup": 354.1768
     },
@@ -2583,77 +2527,77 @@
      "media": 285.2206,
      "banda_inf": 266.9557,
      "banda_sup": 303.4854
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 284.55,
+     "media": 285.0517,
+     "banda_inf": 266.8276,
+     "banda_sup": 303.2757
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 282.54,
+     "media": 284.8208,
+     "banda_inf": 266.5923,
+     "banda_sup": 303.0492
+    },
+    {
+     "fecha": "2026-12-10",
+     "cierre": 271.98,
+     "media": 283.7586,
+     "banda_inf": 265.1409,
+     "banda_sup": 302.3762
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 268.85,
+     "media": 282.2776,
+     "banda_inf": 263.8653,
+     "banda_sup": 300.6899
+    },
+    {
+     "fecha": "2026-12-14",
+     "cierre": 266.59,
+     "media": 280.83,
+     "banda_inf": 262.2649,
+     "banda_sup": 299.395
+    },
+    {
+     "fecha": "2026-12-15",
+     "cierre": 262.57,
+     "media": 279.7834,
+     "banda_inf": 259.6454,
+     "banda_sup": 299.9214
+    },
+    {
+     "fecha": "2026-12-16",
+     "cierre": 266.0,
+     "media": 279.0842,
+     "banda_inf": 258.0706,
+     "banda_sup": 300.0978
+    },
+    {
+     "fecha": "2026-12-17",
+     "cierre": 279.92,
+     "media": 278.9691,
+     "banda_inf": 258.0003,
+     "banda_sup": 299.9379
     }
    ]
   },
   {
    "ticker": "AMZN",
-   "n_observaciones": 4258,
-   "n_prueba": 4197,
-   "mae_modelo": 3.602534,
-   "rmse_modelo": 6.133431,
-   "mae_persistencia": 1.35411,
-   "rmse_persistencia": 2.48736,
-   "mejora_mae_pct": -166.0444,
-   "cobertura_banda": 0.808435,
-   "cobertura_banda_persistencia": 0.936145,
+   "n_observaciones": 4266,
+   "n_prueba": 4205,
+   "mae_modelo": 3.603442,
+   "rmse_modelo": 6.131033,
+   "mae_persistencia": 1.358485,
+   "rmse_persistencia": 2.493416,
+   "mejora_mae_pct": -165.2544,
+   "cobertura_banda": 0.808799,
+   "cobertura_banda_persistencia": 0.936266,
    "serie": [
-    {
-     "fecha": "2026-06-17",
-     "cierre": 237.5,
-     "media": 254.309,
-     "banda_inf": 229.955,
-     "banda_sup": 278.663
-    },
-    {
-     "fecha": "2026-06-18",
-     "cierre": 244.39,
-     "media": 253.278,
-     "banda_inf": 229.078,
-     "banda_sup": 277.478
-    },
-    {
-     "fecha": "2026-06-22",
-     "cierre": 232.79,
-     "media": 251.4945,
-     "banda_inf": 226.7808,
-     "banda_sup": 276.2082
-    },
-    {
-     "fecha": "2026-06-23",
-     "cierre": 234.11,
-     "media": 249.884,
-     "banda_inf": 225.0469,
-     "banda_sup": 274.7211
-    },
-    {
-     "fecha": "2026-06-24",
-     "cierre": 234.27,
-     "media": 248.333,
-     "banda_inf": 223.6642,
-     "banda_sup": 273.0018
-    },
-    {
-     "fecha": "2026-06-25",
-     "cierre": 227.01,
-     "media": 246.091,
-     "banda_inf": 222.2422,
-     "banda_sup": 269.9398
-    },
-    {
-     "fecha": "2026-06-26",
-     "cierre": 232.69,
-     "media": 244.0255,
-     "banda_inf": 223.2449,
-     "banda_sup": 264.8061
-    },
-    {
-     "fecha": "2026-06-29",
-     "cierre": 240.14,
-     "media": 242.5005,
-     "banda_inf": 225.6516,
-     "banda_sup": 259.3494
-    },
     {
      "fecha": "2026-06-30",
      "cierre": 238.34,
@@ -3437,77 +3381,77 @@
      "media": 259.206,
      "banda_inf": 245.2997,
      "banda_sup": 273.1123
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 259.43,
+     "media": 258.831,
+     "banda_inf": 245.3811,
+     "banda_sup": 272.2809
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 257.55,
+     "media": 258.165,
+     "banda_inf": 245.8985,
+     "banda_sup": 270.4315
+    },
+    {
+     "fecha": "2026-12-10",
+     "cierre": 249.89,
+     "media": 257.351,
+     "banda_inf": 245.1569,
+     "banda_sup": 269.5451
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 252.39,
+     "media": 256.5985,
+     "banda_inf": 245.1532,
+     "banda_sup": 268.0438
+    },
+    {
+     "fecha": "2026-12-14",
+     "cierre": 253.28,
+     "media": 255.9295,
+     "banda_inf": 245.3862,
+     "banda_sup": 266.4728
+    },
+    {
+     "fecha": "2026-12-15",
+     "cierre": 250.87,
+     "media": 255.5855,
+     "banda_inf": 244.855,
+     "banda_sup": 266.316
+    },
+    {
+     "fecha": "2026-12-16",
+     "cierre": 250.29,
+     "media": 255.2055,
+     "banda_inf": 244.2916,
+     "banda_sup": 266.1194
+    },
+    {
+     "fecha": "2026-12-17",
+     "cierre": 259.43,
+     "media": 254.79,
+     "banda_inf": 245.2732,
+     "banda_sup": 264.3068
     }
    ]
   },
   {
    "ticker": "NVDA",
-   "n_observaciones": 4258,
-   "n_prueba": 4197,
-   "mae_modelo": 1.833715,
-   "rmse_modelo": 4.590364,
-   "mae_persistencia": 0.714874,
-   "rmse_persistencia": 1.95939,
-   "mejora_mae_pct": -156.509,
-   "cobertura_banda": 0.812962,
-   "cobertura_banda_persistencia": 0.939004,
+   "n_observaciones": 4266,
+   "n_prueba": 4205,
+   "mae_modelo": 1.866984,
+   "rmse_modelo": 4.672177,
+   "mae_persistencia": 0.723035,
+   "rmse_persistencia": 1.977305,
+   "mejora_mae_pct": -158.2148,
+   "cobertura_banda": 0.813317,
+   "cobertura_banda_persistencia": 0.93912,
    "serie": [
-    {
-     "fecha": "2026-06-17",
-     "cierre": 204.095,
-     "media": 211.7313,
-     "banda_inf": 198.4514,
-     "banda_sup": 225.0112
-    },
-    {
-     "fecha": "2026-06-18",
-     "cierre": 210.1187,
-     "media": 211.107,
-     "banda_inf": 198.7915,
-     "banda_sup": 223.4225
-    },
-    {
-     "fecha": "2026-06-22",
-     "cierre": 208.0842,
-     "media": 210.5782,
-     "banda_inf": 198.7051,
-     "banda_sup": 222.4513
-    },
-    {
-     "fecha": "2026-06-23",
-     "cierre": 199.4975,
-     "media": 209.8283,
-     "banda_inf": 197.171,
-     "banda_sup": 222.4856
-    },
-    {
-     "fecha": "2026-06-24",
-     "cierre": 198.4604,
-     "media": 209.0499,
-     "banda_inf": 195.6297,
-     "banda_sup": 222.4701
-    },
-    {
-     "fecha": "2026-06-25",
-     "cierre": 195.2092,
-     "media": 208.2215,
-     "banda_inf": 193.5865,
-     "banda_sup": 222.8566
-    },
-    {
-     "fecha": "2026-06-26",
-     "cierre": 192.0079,
-     "media": 207.1509,
-     "banda_inf": 191.1269,
-     "banda_sup": 223.175
-    },
-    {
-     "fecha": "2026-06-29",
-     "cierre": 194.4413,
-     "media": 206.3569,
-     "banda_inf": 189.4885,
-     "banda_sup": 223.2253
-    },
     {
      "fecha": "2026-06-30",
      "cierre": 199.5474,
@@ -3518,7 +3462,7 @@
     {
      "fecha": "2026-07-01",
      "cierre": 197.0442,
-     "media": 203.914,
+     "media": 203.9141,
      "banda_inf": 190.5013,
      "banda_sup": 217.3268
     },
@@ -3539,7 +3483,7 @@
     {
      "fecha": "2026-07-07",
      "cierre": 196.396,
-     "media": 201.3734,
+     "media": 201.3735,
      "banda_inf": 189.5611,
      "banda_sup": 213.1858
     },
@@ -3567,7 +3511,7 @@
     {
      "fecha": "2026-07-13",
      "cierre": 202.9781,
-     "media": 201.337,
+     "media": 201.3371,
      "banda_inf": 189.5716,
      "banda_sup": 213.1025
     },
@@ -3588,13 +3532,13 @@
     {
      "fecha": "2026-07-16",
      "cierre": 206.8376,
-     "media": 201.6686,
+     "media": 201.6687,
      "banda_inf": 189.1963,
      "banda_sup": 214.141
     },
     {
      "fecha": "2026-07-17",
-     "cierre": 202.2601,
+     "cierre": 202.26,
      "media": 201.5769,
      "banda_inf": 189.1504,
      "banda_sup": 214.0034
@@ -3693,7 +3637,7 @@
     {
      "fecha": "2026-08-06",
      "cierre": 218.3962,
-     "media": 205.608,
+     "media": 205.6079,
      "banda_inf": 190.6438,
      "banda_sup": 220.5721
     },
@@ -3734,7 +3678,7 @@
     },
     {
      "fecha": "2026-08-14",
-     "cierre": 224.5494,
+     "cierre": 224.5495,
      "media": 209.8245,
      "banda_inf": 188.5456,
      "banda_sup": 231.1034
@@ -3758,14 +3702,14 @@
      "cierre": 216.97,
      "media": 211.8031,
      "banda_inf": 189.562,
-     "banda_sup": 234.0441
+     "banda_sup": 234.0442
     },
     {
      "fecha": "2026-08-20",
      "cierre": 216.262,
      "media": 212.2065,
-     "banda_inf": 189.9493,
-     "banda_sup": 234.4637
+     "banda_inf": 189.9492,
+     "banda_sup": 234.4638
     },
     {
      "fecha": "2026-08-21",
@@ -3814,7 +3758,7 @@
      "cierre": 220.1813,
      "media": 218.1613,
      "banda_inf": 207.5874,
-     "banda_sup": 228.7352
+     "banda_sup": 228.7353
     },
     {
      "fecha": "2026-09-01",
@@ -3828,7 +3772,7 @@
      "cierre": 223.8015,
      "media": 218.6944,
      "banda_inf": 208.2974,
-     "banda_sup": 229.0913
+     "banda_sup": 229.0914
     },
     {
      "fecha": "2026-09-03",
@@ -4291,931 +4235,931 @@
      "media": 154.0899,
      "banda_inf": 128.5712,
      "banda_sup": 179.6087
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 129.86,
+     "media": 151.6637,
+     "banda_inf": 126.6232,
+     "banda_sup": 176.7042
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 132.82,
+     "media": 149.8737,
+     "banda_inf": 124.8193,
+     "banda_sup": 174.928
+    },
+    {
+     "fecha": "2026-12-10",
+     "cierre": 125.57,
+     "media": 147.4795,
+     "banda_inf": 122.7463,
+     "banda_sup": 172.2127
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 127.53,
+     "media": 145.5598,
+     "banda_inf": 120.8911,
+     "banda_sup": 170.2284
+    },
+    {
+     "fecha": "2026-12-14",
+     "cierre": 123.62,
+     "media": 143.6113,
+     "banda_inf": 118.4792,
+     "banda_sup": 168.7433
+    },
+    {
+     "fecha": "2026-12-15",
+     "cierre": 119.22,
+     "media": 141.7777,
+     "banda_inf": 115.1882,
+     "banda_sup": 168.3672
+    },
+    {
+     "fecha": "2026-12-16",
+     "cierre": 123.28,
+     "media": 140.1811,
+     "banda_inf": 113.1785,
+     "banda_sup": 167.1838
+    },
+    {
+     "fecha": "2026-12-17",
+     "cierre": 137.77,
+     "media": 139.5337,
+     "banda_inf": 112.9551,
+     "banda_sup": 166.1122
     }
    ]
   },
   {
    "ticker": "META",
-   "n_observaciones": 3659,
-   "n_prueba": 3598,
-   "mae_modelo": 11.421212,
-   "rmse_modelo": 19.592436,
-   "mae_persistencia": 4.01339,
-   "rmse_persistencia": 7.650614,
-   "mejora_mae_pct": -184.5777,
-   "cobertura_banda": 0.805725,
-   "cobertura_banda_persistencia": 0.937187,
+   "n_observaciones": 3667,
+   "n_prueba": 3606,
+   "mae_modelo": 11.478986,
+   "rmse_modelo": 19.667034,
+   "mae_persistencia": 4.038707,
+   "rmse_persistencia": 7.699222,
+   "mejora_mae_pct": -184.2243,
+   "cobertura_banda": 0.805602,
+   "cobertura_banda_persistencia": 0.937327,
    "serie": [
     {
-     "fecha": "2026-06-17",
-     "cierre": 567.1324,
-     "media": 599.9212,
-     "banda_inf": 556.0838,
-     "banda_sup": 643.7586
-    },
-    {
-     "fecha": "2026-06-18",
-     "cierre": 576.7648,
-     "media": 598.5583,
-     "banda_inf": 553.6343,
-     "banda_sup": 643.4823
-    },
-    {
-     "fecha": "2026-06-22",
-     "cierre": 563.4053,
-     "media": 596.4116,
-     "banda_inf": 549.1382,
-     "banda_sup": 643.685
-    },
-    {
-     "fecha": "2026-06-23",
-     "cierre": 561.7567,
-     "media": 594.0387,
-     "banda_inf": 544.8487,
-     "banda_sup": 643.2288
-    },
-    {
-     "fecha": "2026-06-24",
-     "cierre": 557.2302,
-     "media": 591.3357,
-     "banda_inf": 540.327,
-     "banda_sup": 642.3444
-    },
-    {
-     "fecha": "2026-06-25",
-     "cierre": 542.4419,
-     "media": 586.7492,
-     "banda_inf": 535.4766,
-     "banda_sup": 638.0219
-    },
-    {
-     "fecha": "2026-06-26",
-     "cierre": 549.8161,
-     "media": 582.53,
-     "banda_inf": 533.7432,
-     "banda_sup": 631.3168
-    },
-    {
-     "fecha": "2026-06-29",
-     "cierre": 562.1563,
-     "media": 579.0665,
-     "banda_inf": 535.0549,
-     "banda_sup": 623.0781
-    },
-    {
      "fecha": "2026-06-30",
-     "cierre": 562.8458,
-     "media": 577.2368,
-     "banda_inf": 533.7255,
-     "banda_sup": 620.748
+     "cierre": 562.4158,
+     "media": 576.7958,
+     "banda_inf": 533.3178,
+     "banda_sup": 620.2738
     },
     {
      "fecha": "2026-07-01",
-     "cierre": 612.4266,
-     "media": 578.0278,
-     "banda_inf": 532.6036,
-     "banda_sup": 623.452
+     "cierre": 611.9589,
+     "media": 577.5863,
+     "banda_inf": 532.1968,
+     "banda_sup": 622.9758
     },
     {
      "fecha": "2026-07-02",
-     "cierre": 582.4404,
-     "media": 576.0542,
-     "banda_inf": 535.2314,
-     "banda_sup": 616.877
+     "cierre": 581.9955,
+     "media": 575.6142,
+     "banda_inf": 534.8225,
+     "banda_sup": 616.4058
     },
     {
      "fecha": "2026-07-06",
-     "cierre": 599.8166,
-     "media": 574.7203,
-     "banda_inf": 539.175,
-     "banda_sup": 610.2656
+     "cierre": 599.3585,
+     "media": 574.2813,
+     "banda_inf": 538.7631,
+     "banda_sup": 609.7995
     },
     {
      "fecha": "2026-07-07",
-     "cierre": 615.0946,
-     "media": 575.8758,
-     "banda_inf": 536.8305,
-     "banda_sup": 614.9212
+     "cierre": 614.6248,
+     "media": 575.436,
+     "banda_inf": 536.4204,
+     "banda_sup": 614.4516
     },
     {
      "fecha": "2026-07-08",
-     "cierre": 602.6444,
-     "media": 576.7887,
-     "banda_inf": 536.1681,
-     "banda_sup": 617.4093
+     "cierre": 602.1841,
+     "media": 576.3482,
+     "banda_inf": 535.7586,
+     "banda_sup": 616.9378
     },
     {
      "fecha": "2026-07-09",
-     "cierre": 630.982,
-     "media": 579.1584,
-     "banda_inf": 532.1935,
-     "banda_sup": 626.1234
+     "cierre": 630.5,
+     "media": 578.716,
+     "banda_inf": 531.787,
+     "banda_sup": 625.6451
     },
     {
      "fecha": "2026-07-10",
-     "cierre": 668.6823,
-     "media": 584.0925,
-     "banda_inf": 523.3104,
-     "banda_sup": 644.8745
+     "cierre": 668.1716,
+     "media": 583.6463,
+     "banda_inf": 522.9106,
+     "banda_sup": 644.382
     },
     {
      "fecha": "2026-07-13",
-     "cierre": 656.2121,
-     "media": 588.5303,
-     "banda_inf": 520.7027,
-     "banda_sup": 656.3578
+     "cierre": 655.7109,
+     "media": 588.0807,
+     "banda_inf": 520.305,
+     "banda_sup": 655.8565
     },
     {
      "fecha": "2026-07-14",
-     "cierre": 660.5187,
-     "media": 593.2558,
-     "banda_inf": 519.4569,
-     "banda_sup": 667.0547
+     "cierre": 660.0142,
+     "media": 592.8027,
+     "banda_inf": 519.0601,
+     "banda_sup": 666.5452
     },
     {
      "fecha": "2026-07-15",
-     "cierre": 680.7728,
-     "media": 597.6438,
-     "banda_inf": 514.571,
-     "banda_sup": 680.7166
+     "cierre": 680.2527,
+     "media": 597.1873,
+     "banda_inf": 514.178,
+     "banda_sup": 680.1967
     },
     {
      "fecha": "2026-07-16",
-     "cierre": 664.0159,
-     "media": 600.8578,
-     "banda_inf": 512.8808,
-     "banda_sup": 688.8348
+     "cierre": 663.5087,
+     "media": 600.3989,
+     "banda_inf": 512.4891,
+     "banda_sup": 688.3086
     },
     {
      "fecha": "2026-07-17",
-     "cierre": 645.5006,
-     "media": 604.7762,
-     "banda_inf": 516.178,
-     "banda_sup": 693.3744
+     "cierre": 645.0076,
+     "media": 604.3143,
+     "banda_inf": 515.7837,
+     "banda_sup": 692.8448
     },
     {
      "fecha": "2026-07-20",
-     "cierre": 645.3407,
-     "media": 608.205,
-     "banda_inf": 518.9033,
-     "banda_sup": 697.5067
+     "cierre": 644.8478,
+     "media": 607.7404,
+     "banda_inf": 518.507,
+     "banda_sup": 696.9739
     },
     {
      "fecha": "2026-07-21",
-     "cierre": 643.3023,
-     "media": 612.1998,
-     "banda_inf": 524.1322,
-     "banda_sup": 700.2675
+     "cierre": 642.8109,
+     "media": 611.7322,
+     "banda_inf": 523.7318,
+     "banda_sup": 699.7326
     },
     {
      "fecha": "2026-07-22",
-     "cierre": 626.6754,
-     "media": 615.4458,
-     "banda_inf": 530.3178,
-     "banda_sup": 700.5738
+     "cierre": 626.1967,
+     "media": 614.9757,
+     "banda_inf": 529.9127,
+     "banda_sup": 700.0387
     },
     {
      "fecha": "2026-07-23",
-     "cierre": 605.622,
-     "media": 617.8654,
-     "banda_inf": 536.8416,
-     "banda_sup": 698.8891
+     "cierre": 605.1594,
+     "media": 617.3934,
+     "banda_inf": 536.4316,
+     "banda_sup": 698.3553
     },
     {
      "fecha": "2026-07-24",
-     "cierre": 594.7206,
-     "media": 620.4793,
-     "banda_inf": 546.2707,
-     "banda_sup": 694.6879
+     "cierre": 594.2664,
+     "media": 620.0054,
+     "banda_inf": 545.8535,
+     "banda_sup": 694.1573
     },
     {
      "fecha": "2026-07-27",
-     "cierre": 593.4017,
-     "media": 622.6586,
-     "banda_inf": 554.5712,
-     "banda_sup": 690.746
+     "cierre": 592.9484,
+     "media": 622.183,
+     "banda_inf": 554.1476,
+     "banda_sup": 690.2184
     },
     {
      "fecha": "2026-07-28",
-     "cierre": 592.942,
-     "media": 624.1979,
-     "banda_inf": 560.394,
-     "banda_sup": 688.0017
+     "cierre": 592.4891,
+     "media": 623.7211,
+     "banda_inf": 559.966,
+     "banda_sup": 687.4762
     },
     {
      "fecha": "2026-07-29",
-     "cierre": 585.1482,
-     "media": 625.313,
-     "banda_inf": 565.1622,
-     "banda_sup": 685.4638
+     "cierre": 584.7012,
+     "media": 624.8354,
+     "banda_inf": 564.7306,
+     "banda_sup": 684.9402
     },
     {
      "fecha": "2026-07-30",
-     "cierre": 538.605,
-     "media": 621.6219,
-     "banda_inf": 550.6708,
-     "banda_sup": 692.573
+     "cierre": 538.1936,
+     "media": 621.1471,
+     "banda_inf": 550.2502,
+     "banda_sup": 692.044
     },
     {
      "fecha": "2026-07-31",
-     "cierre": 556.271,
-     "media": 620.3134,
-     "banda_inf": 545.6521,
-     "banda_sup": 694.9748
+     "cierre": 555.8461,
+     "media": 619.8396,
+     "banda_inf": 545.2353,
+     "banda_sup": 694.444
     },
     {
      "fecha": "2026-08-03",
-     "cierre": 589.7745,
-     "media": 619.8113,
-     "banda_inf": 544.4733,
-     "banda_sup": 695.1494
+     "cierre": 589.324,
+     "media": 619.3379,
+     "banda_inf": 544.0574,
+     "banda_sup": 694.6184
     },
     {
      "fecha": "2026-08-04",
-     "cierre": 587.4764,
-     "media": 618.4304,
-     "banda_inf": 541.7959,
-     "banda_sup": 695.0649
+     "cierre": 587.0276,
+     "media": 617.9581,
+     "banda_inf": 541.3821,
+     "banda_sup": 694.534
     },
     {
      "fecha": "2026-08-05",
-     "cierre": 588.3057,
-     "media": 617.7135,
-     "banda_inf": 540.238,
-     "banda_sup": 695.189
+     "cierre": 587.8564,
+     "media": 617.2417,
+     "banda_inf": 539.8253,
+     "banda_sup": 694.658
     },
     {
      "fecha": "2026-08-06",
-     "cierre": 589.4349,
-     "media": 615.6361,
-     "banda_inf": 537.4702,
-     "banda_sup": 693.8021
+     "cierre": 588.9846,
+     "media": 615.1659,
+     "banda_inf": 537.0596,
+     "banda_sup": 693.2722
     },
     {
      "fecha": "2026-08-07",
-     "cierre": 591.6331,
-     "media": 611.7837,
-     "banda_inf": 536.9305,
-     "banda_sup": 686.6369
+     "cierre": 591.1812,
+     "media": 611.3164,
+     "banda_inf": 536.5204,
+     "banda_sup": 686.1124
     },
     {
      "fecha": "2026-08-10",
-     "cierre": 594.4509,
-     "media": 608.6956,
-     "banda_inf": 536.3757,
-     "banda_sup": 681.0155
+     "cierre": 593.9968,
+     "media": 608.2307,
+     "banda_inf": 535.966,
+     "banda_sup": 680.4953
     },
     {
      "fecha": "2026-08-11",
-     "cierre": 598.6475,
-     "media": 605.6021,
-     "banda_inf": 537.2284,
-     "banda_sup": 673.9757
+     "cierre": 598.1902,
+     "media": 605.1395,
+     "banda_inf": 536.8181,
+     "banda_sup": 673.4608
     },
     {
      "fecha": "2026-08-12",
-     "cierre": 578.3935,
-     "media": 600.4831,
-     "banda_inf": 540.5826,
-     "banda_sup": 660.3836
+     "cierre": 577.9517,
+     "media": 600.0244,
+     "banda_inf": 540.1697,
+     "banda_sup": 659.8792
     },
     {
      "fecha": "2026-08-13",
-     "cierre": 594.5008,
-     "media": 597.0073,
-     "banda_inf": 544.666,
-     "banda_sup": 649.3487
+     "cierre": 594.0467,
+     "media": 596.5513,
+     "banda_inf": 544.2499,
+     "banda_sup": 648.8527
     },
     {
      "fecha": "2026-08-14",
-     "cierre": 589.3848,
-     "media": 594.2015,
-     "banda_inf": 546.7734,
-     "banda_sup": 641.6297
+     "cierre": 588.9346,
+     "media": 593.7477,
+     "banda_inf": 546.3557,
+     "banda_sup": 641.1396
     },
     {
      "fecha": "2026-08-17",
-     "cierre": 568.5213,
-     "media": 590.3606,
-     "banda_inf": 547.9428,
-     "banda_sup": 632.7784
+     "cierre": 568.087,
+     "media": 589.9096,
+     "banda_inf": 547.5242,
+     "banda_sup": 632.295
     },
     {
      "fecha": "2026-08-18",
-     "cierre": 543.2413,
-     "media": 585.3575,
-     "banda_inf": 545.5753,
-     "banda_sup": 625.1398
+     "cierre": 542.8264,
+     "media": 584.9104,
+     "banda_inf": 545.1585,
+     "banda_sup": 624.6623
     },
     {
      "fecha": "2026-08-19",
-     "cierre": 545.5994,
-     "media": 581.3037,
-     "banda_inf": 542.6824,
-     "banda_sup": 619.925
+     "cierre": 545.1827,
+     "media": 580.8597,
+     "banda_inf": 542.2679,
+     "banda_sup": 619.4515
     },
     {
      "fecha": "2026-08-20",
-     "cierre": 545.3996,
-     "media": 578.2926,
-     "banda_inf": 538.3566,
-     "banda_sup": 618.2286
+     "cierre": 544.983,
+     "media": 577.8509,
+     "banda_inf": 537.9454,
+     "banda_sup": 617.7563
     },
     {
      "fecha": "2026-08-21",
-     "cierre": 549.4664,
-     "media": 576.0299,
-     "banda_inf": 534.9614,
-     "banda_sup": 617.0984
+     "cierre": 549.0467,
+     "media": 575.5899,
+     "banda_inf": 534.5528,
+     "banda_sup": 616.627
     },
     {
      "fecha": "2026-08-24",
-     "cierre": 558.5792,
-     "media": 574.2888,
-     "banda_inf": 533.3615,
-     "banda_sup": 615.216
+     "cierre": 558.1526,
+     "media": 573.8501,
+     "banda_inf": 532.9541,
+     "banda_sup": 614.7461
     },
     {
      "fecha": "2026-08-25",
-     "cierre": 569.6005,
-     "media": 573.1217,
-     "banda_inf": 533.0667,
-     "banda_sup": 613.1767
+     "cierre": 569.1654,
+     "media": 572.6839,
+     "banda_inf": 532.6596,
+     "banda_sup": 612.7083
     },
     {
      "fecha": "2026-08-26",
-     "cierre": 575.6857,
-     "media": 572.6486,
-     "banda_inf": 532.9511,
-     "banda_sup": 612.3461
+     "cierre": 575.2459,
+     "media": 572.2112,
+     "banda_inf": 532.544,
+     "banda_sup": 611.8783
     },
     {
      "fecha": "2026-08-27",
-     "cierre": 570.6496,
-     "media": 574.2508,
-     "banda_inf": 537.7182,
-     "banda_sup": 610.7834
+     "cierre": 570.2137,
+     "media": 573.8122,
+     "banda_inf": 537.3075,
+     "banda_sup": 610.3168
     },
     {
      "fecha": "2026-08-28",
-     "cierre": 577.5642,
-     "media": 575.3155,
-     "banda_inf": 539.7116,
-     "banda_sup": 610.9194
+     "cierre": 577.123,
+     "media": 574.876,
+     "banda_inf": 539.2993,
+     "banda_sup": 610.4527
     },
     {
      "fecha": "2026-08-31",
-     "cierre": 571.8887,
-     "media": 574.4212,
-     "banda_inf": 539.4215,
-     "banda_sup": 609.4208
+     "cierre": 571.4518,
+     "media": 573.9824,
+     "banda_inf": 539.0095,
+     "banda_sup": 608.9553
     },
     {
      "fecha": "2026-09-01",
-     "cierre": 578.0837,
-     "media": 573.9515,
-     "banda_inf": 539.4162,
-     "banda_sup": 608.4868
+     "cierre": 577.6422,
+     "media": 573.5131,
+     "banda_inf": 539.0042,
+     "banda_sup": 608.022
     },
     {
      "fecha": "2026-09-02",
-     "cierre": 592.3824,
-     "media": 574.1554,
-     "banda_inf": 539.2376,
-     "banda_sup": 609.0732
+     "cierre": 591.93,
+     "media": 573.7168,
+     "banda_inf": 538.8257,
+     "banda_sup": 608.6079
     },
     {
      "fecha": "2026-09-03",
-     "cierre": 610.1984,
-     "media": 575.1935,
-     "banda_inf": 537.4038,
-     "banda_sup": 612.9833
+     "cierre": 609.7324,
+     "media": 574.7542,
+     "banda_inf": 536.9933,
+     "banda_sup": 612.5151
     },
     {
      "fecha": "2026-09-04",
-     "cierre": 616.2836,
-     "media": 576.4261,
-     "banda_inf": 535.127,
-     "banda_sup": 617.7252
+     "cierre": 615.8129,
+     "media": 575.9858,
+     "banda_inf": 534.7182,
+     "banda_sup": 617.2534
     },
     {
      "fecha": "2026-09-08",
-     "cierre": 612.9962,
-     "media": 577.3533,
-     "banda_inf": 533.7108,
-     "banda_sup": 620.9959
+     "cierre": 612.528,
+     "media": 576.9123,
+     "banda_inf": 533.3031,
+     "banda_sup": 620.5216
     },
     {
      "fecha": "2026-09-09",
-     "cierre": 653.1745,
-     "media": 580.0797,
-     "banda_inf": 525.9131,
-     "banda_sup": 634.2463
+     "cierre": 652.6756,
+     "media": 579.6366,
+     "banda_inf": 525.5113,
+     "banda_sup": 633.7619
     },
     {
      "fecha": "2026-09-10",
-     "cierre": 643.8719,
-     "media": 583.3536,
-     "banda_inf": 522.4893,
-     "banda_sup": 644.218
+     "cierre": 643.3801,
+     "media": 582.908,
+     "banda_inf": 522.0902,
+     "banda_sup": 643.7259
     },
     {
      "fecha": "2026-09-11",
-     "cierre": 647.519,
-     "media": 586.0045,
-     "banda_inf": 519.1095,
-     "banda_sup": 652.8996
+     "cierre": 647.0245,
+     "media": 585.5569,
+     "banda_inf": 518.7129,
+     "banda_sup": 652.4009
     },
     {
      "fecha": "2026-09-14",
-     "cierre": 665.0751,
-     "media": 589.789,
-     "banda_inf": 514.5175,
-     "banda_sup": 665.0606
+     "cierre": 664.5671,
+     "media": 589.3386,
+     "banda_inf": 514.1245,
+     "banda_sup": 664.5526
     },
     {
      "fecha": "2026-09-15",
-     "cierre": 669.7115,
-     "media": 594.8485,
-     "banda_inf": 512.6873,
-     "banda_sup": 677.0098
+     "cierre": 669.2,
+     "media": 594.3942,
+     "banda_inf": 512.2957,
+     "banda_sup": 676.4927
     },
     {
      "fecha": "2026-09-16",
-     "cierre": 672.7791,
-     "media": 601.3254,
-     "banda_inf": 516.0926,
-     "banda_sup": 686.5583
+     "cierre": 672.2651,
+     "media": 600.8661,
+     "banda_inf": 515.6984,
+     "banda_sup": 686.0339
     },
     {
      "fecha": "2026-09-17",
-     "cierre": 681.772,
-     "media": 608.1341,
-     "banda_inf": 520.086,
-     "banda_sup": 696.1821
+     "cierre": 681.2512,
+     "media": 607.6696,
+     "banda_inf": 519.6888,
+     "banda_sup": 695.6504
     },
     {
      "fecha": "2026-09-18",
-     "cierre": 665.225,
-     "media": 614.1253,
-     "banda_inf": 527.6752,
-     "banda_sup": 700.5755
+     "cierre": 664.7169,
+     "media": 613.6563,
+     "banda_inf": 527.2721,
+     "banda_sup": 700.0404
     },
     {
      "fecha": "2026-09-21",
-     "cierre": 741.25,
-     "media": 623.7145,
-     "banda_inf": 526.2373,
-     "banda_sup": 721.1917
+     "cierre": 740.6838,
+     "media": 623.2381,
+     "banda_inf": 525.8354,
+     "banda_sup": 720.6408
     },
     {
      "fecha": "2026-09-22",
-     "cierre": 736.6,
-     "media": 632.6156,
-     "banda_inf": 528.2844,
-     "banda_sup": 736.9467
+     "cierre": 736.0374,
+     "media": 632.1323,
+     "banda_inf": 527.8809,
+     "banda_sup": 736.3838
     },
     {
      "fecha": "2026-09-23",
-     "cierre": 744.1,
-     "media": 641.3405,
-     "banda_inf": 530.5612,
-     "banda_sup": 752.1199
+     "cierre": 743.5316,
+     "media": 640.8507,
+     "banda_inf": 530.1559,
+     "banda_sup": 751.5454
     },
     {
      "fecha": "2026-09-24",
-     "cierre": 777.59,
-     "media": 651.4357,
-     "banda_inf": 530.13,
-     "banda_sup": 772.7415
+     "cierre": 776.9961,
+     "media": 650.9382,
+     "banda_inf": 529.7251,
+     "banda_sup": 772.1513
     },
     {
      "fecha": "2026-09-25",
-     "cierre": 751.66,
-     "media": 660.4863,
-     "banda_inf": 537.6403,
-     "banda_sup": 783.3323
+     "cierre": 751.0858,
+     "media": 659.9818,
+     "banda_inf": 537.2296,
+     "banda_sup": 782.7339
     },
     {
      "fecha": "2026-09-28",
-     "cierre": 715.62,
-     "media": 667.3891,
-     "banda_inf": 548.5056,
-     "banda_sup": 786.2725
+     "cierre": 715.0734,
+     "media": 666.8793,
+     "banda_inf": 548.0867,
+     "banda_sup": 785.6719
     },
     {
      "fecha": "2026-09-29",
-     "cierre": 738.79,
-     "media": 675.7341,
-     "banda_inf": 561.4963,
-     "banda_sup": 789.9719
+     "cierre": 738.2256,
+     "media": 675.218,
+     "banda_inf": 561.0675,
+     "banda_sup": 789.3685
     },
     {
      "fecha": "2026-09-30",
-     "cierre": 725.18,
-     "media": 683.0889,
-     "banda_inf": 576.2444,
-     "banda_sup": 789.9335
+     "cierre": 724.6261,
+     "media": 682.5672,
+     "banda_inf": 575.8043,
+     "banda_sup": 789.3301
     },
     {
      "fecha": "2026-10-01",
-     "cierre": 725.93,
-     "media": 689.7663,
-     "banda_inf": 589.9718,
-     "banda_sup": 789.5608
+     "cierre": 725.3755,
+     "media": 689.2395,
+     "banda_inf": 589.5212,
+     "banda_sup": 788.9577
     },
     {
      "fecha": "2026-10-02",
-     "cierre": 728.08,
-     "media": 695.6604,
-     "banda_inf": 601.6,
-     "banda_sup": 789.7208
+     "cierre": 727.5239,
+     "media": 695.129,
+     "banda_inf": 601.1405,
+     "banda_sup": 789.1176
     },
     {
      "fecha": "2026-10-05",
-     "cierre": 741.9,
-     "media": 701.9412,
-     "banda_inf": 613.3012,
-     "banda_sup": 790.5812
+     "cierre": 741.3333,
+     "media": 701.4051,
+     "banda_inf": 612.8328,
+     "banda_sup": 789.9773
     },
     {
      "fecha": "2026-10-06",
-     "cierre": 738.88,
-     "media": 708.2354,
-     "banda_inf": 628.3027,
-     "banda_sup": 788.1681
+     "cierre": 738.3156,
+     "media": 707.6944,
+     "banda_inf": 627.8228,
+     "banda_sup": 787.5661
     },
     {
      "fecha": "2026-10-07",
-     "cierre": 721.31,
-     "media": 711.6422,
-     "banda_inf": 635.6773,
-     "banda_sup": 787.607
+     "cierre": 720.759,
+     "media": 711.0986,
+     "banda_inf": 635.1918,
+     "banda_sup": 787.0054
     },
     {
      "fecha": "2026-10-08",
-     "cierre": 720.89,
-     "media": 715.4931,
-     "banda_inf": 646.1398,
-     "banda_sup": 784.8464
+     "cierre": 720.3394,
+     "media": 714.9466,
+     "banda_inf": 645.6462,
+     "banda_sup": 784.2469
     },
     {
      "fecha": "2026-10-09",
-     "cierre": 718.67,
-     "media": 719.0506,
-     "banda_inf": 657.1056,
-     "banda_sup": 780.9956
+     "cierre": 718.121,
+     "media": 718.5014,
+     "banda_inf": 656.6037,
+     "banda_sup": 780.3991
     },
     {
      "fecha": "2026-10-12",
-     "cierre": 742.96,
-     "media": 722.9449,
-     "banda_inf": 665.4281,
-     "banda_sup": 780.4617
+     "cierre": 742.3925,
+     "media": 722.3927,
+     "banda_inf": 664.9198,
+     "banda_sup": 779.8655
     },
     {
      "fecha": "2026-10-13",
-     "cierre": 762.5,
-     "media": 727.5843,
-     "banda_inf": 673.1027,
-     "banda_sup": 782.0659
+     "cierre": 761.9176,
+     "media": 727.0285,
+     "banda_inf": 672.5885,
+     "banda_sup": 781.4686
     },
     {
      "fecha": "2026-10-14",
-     "cierre": 737.54,
-     "media": 730.8224,
-     "banda_inf": 682.3929,
-     "banda_sup": 779.2518
+     "cierre": 736.9766,
+     "media": 730.2641,
+     "banda_inf": 681.8717,
+     "banda_sup": 778.6566
     },
     {
      "fecha": "2026-10-15",
-     "cierre": 736.72,
-     "media": 733.5697,
-     "banda_inf": 690.663,
-     "banda_sup": 776.4765
+     "cierre": 736.1572,
+     "media": 733.0094,
+     "banda_inf": 690.1355,
+     "banda_sup": 775.8834
     },
     {
      "fecha": "2026-10-16",
-     "cierre": 709.33,
-     "media": 735.775,
-     "banda_inf": 704.0757,
-     "banda_sup": 767.4743
+     "cierre": 708.7882,
+     "media": 735.213,
+     "banda_inf": 703.5379,
+     "banda_sup": 766.8881
     },
     {
      "fecha": "2026-10-19",
-     "cierre": 705.44,
-     "media": 733.9845,
-     "banda_inf": 699.7782,
-     "banda_sup": 768.1908
+     "cierre": 704.9012,
+     "media": 733.4238,
+     "banda_inf": 699.2437,
+     "banda_sup": 767.604
     },
     {
      "fecha": "2026-10-20",
-     "cierre": 694.25,
-     "media": 731.867,
-     "banda_inf": 693.5717,
-     "banda_sup": 770.1623
+     "cierre": 693.7197,
+     "media": 731.308,
+     "banda_inf": 693.0419,
+     "banda_sup": 769.574
     },
     {
      "fecha": "2026-10-21",
-     "cierre": 697.52,
-     "media": 729.538,
-     "banda_inf": 688.9074,
-     "banda_sup": 770.1686
+     "cierre": 696.9872,
+     "media": 728.9807,
+     "banda_inf": 688.3811,
+     "banda_sup": 769.5804
     },
     {
      "fecha": "2026-10-22",
-     "cierre": 648.85,
-     "media": 723.101,
-     "banda_inf": 674.8784,
-     "banda_sup": 771.3236
+     "cierre": 648.3544,
+     "media": 722.5487,
+     "banda_inf": 674.3629,
+     "banda_sup": 770.7344
     },
     {
      "fecha": "2026-10-23",
-     "cierre": 642.62,
-     "media": 717.649,
-     "banda_inf": 659.8663,
-     "banda_sup": 775.4317
+     "cierre": 642.1292,
+     "media": 717.1008,
+     "banda_inf": 659.3623,
+     "banda_sup": 774.8393
     },
     {
      "fecha": "2026-10-26",
-     "cierre": 630.56,
-     "media": 713.396,
-     "banda_inf": 644.2399,
-     "banda_sup": 782.5521
+     "cierre": 630.0784,
+     "media": 712.8511,
+     "banda_inf": 643.7479,
+     "banda_sup": 781.9543
     },
     {
      "fecha": "2026-10-27",
-     "cierre": 620.19,
-     "media": 707.466,
-     "banda_inf": 628.4065,
-     "banda_sup": 786.5255
+     "cierre": 619.7163,
+     "media": 706.9256,
+     "banda_inf": 627.9265,
+     "banda_sup": 785.9247
     },
     {
      "fecha": "2026-10-28",
-     "cierre": 612.49,
-     "media": 701.8315,
-     "banda_inf": 613.1481,
-     "banda_sup": 790.5149
+     "cierre": 612.0222,
+     "media": 701.2954,
+     "banda_inf": 612.6798,
+     "banda_sup": 789.911
     },
     {
      "fecha": "2026-10-29",
-     "cierre": 624.52,
-     "media": 696.761,
-     "banda_inf": 602.7335,
-     "banda_sup": 790.7885
+     "cierre": 624.043,
+     "media": 696.2288,
+     "banda_inf": 602.2732,
+     "banda_sup": 790.1844
     },
     {
      "fecha": "2026-10-30",
-     "cierre": 614.99,
-     "media": 691.1065,
-     "banda_inf": 591.8372,
-     "banda_sup": 790.3758
+     "cierre": 614.5203,
+     "media": 690.5786,
+     "banda_inf": 591.3852,
+     "banda_sup": 789.7721
     },
     {
      "fecha": "2026-11-02",
-     "cierre": 606.73,
-     "media": 684.348,
-     "banda_inf": 581.4909,
-     "banda_sup": 787.2051
+     "cierre": 606.2665,
+     "media": 683.8253,
+     "banda_inf": 581.0468,
+     "banda_sup": 786.6037
     },
     {
      "fecha": "2026-11-03",
-     "cierre": 621.03,
-     "media": 678.4555,
-     "banda_inf": 575.2675,
-     "banda_sup": 781.6435
+     "cierre": 620.5557,
+     "media": 677.9373,
+     "banda_inf": 574.8281,
+     "banda_sup": 781.0465
     },
     {
      "fecha": "2026-11-04",
-     "cierre": 630.0,
-     "media": 673.89,
-     "banda_inf": 570.6104,
-     "banda_sup": 777.1696
+     "cierre": 629.5188,
+     "media": 673.3753,
+     "banda_inf": 570.1746,
+     "banda_sup": 776.576
     },
     {
      "fecha": "2026-11-05",
-     "cierre": 605.08,
-     "media": 668.0995,
-     "banda_inf": 563.0389,
-     "banda_sup": 773.1601
+     "cierre": 604.6179,
+     "media": 667.5892,
+     "banda_inf": 562.6089,
+     "banda_sup": 772.5695
     },
     {
      "fecha": "2026-11-06",
-     "cierre": 610.15,
-     "media": 662.6735,
-     "banda_inf": 557.4114,
-     "banda_sup": 767.9356
+     "cierre": 609.684,
+     "media": 662.1673,
+     "banda_inf": 556.9857,
+     "banda_sup": 767.349
     },
     {
      "fecha": "2026-11-09",
-     "cierre": 641.37,
-     "media": 657.594,
-     "banda_inf": 558.7077,
-     "banda_sup": 756.4803
+     "cierre": 640.8801,
+     "media": 657.0917,
+     "banda_inf": 558.281,
+     "banda_sup": 755.9024
     },
     {
      "fecha": "2026-11-10",
-     "cierre": 641.39,
-     "media": 651.5385,
-     "banda_inf": 565.0326,
-     "banda_sup": 738.0444
+     "cierre": 640.9001,
+     "media": 651.0408,
+     "banda_inf": 564.601,
+     "banda_sup": 737.4807
     },
     {
      "fecha": "2026-11-11",
-     "cierre": 628.77,
-     "media": 646.1,
-     "banda_inf": 568.7088,
-     "banda_sup": 723.4912
+     "cierre": 628.2897,
+     "media": 645.6065,
+     "banda_inf": 568.2745,
+     "banda_sup": 722.9386
     },
     {
      "fecha": "2026-11-12",
-     "cierre": 623.61,
-     "media": 640.4445,
-     "banda_inf": 574.7161,
-     "banda_sup": 706.1729
+     "cierre": 623.1337,
+     "media": 639.9553,
+     "banda_inf": 574.2772,
+     "banda_sup": 705.6335
     },
     {
      "fecha": "2026-11-13",
-     "cierre": 641.69,
-     "media": 637.0625,
-     "banda_inf": 579.3933,
-     "banda_sup": 694.7317
+     "cierre": 641.1998,
+     "media": 636.5759,
+     "banda_inf": 578.9508,
+     "banda_sup": 694.2011
     },
     {
      "fecha": "2026-11-16",
-     "cierre": 626.41,
-     "media": 633.111,
-     "banda_inf": 584.6251,
-     "banda_sup": 681.5969
+     "cierre": 625.9315,
+     "media": 632.6274,
+     "banda_inf": 584.1786,
+     "banda_sup": 681.0762
     },
     {
      "fecha": "2026-11-17",
-     "cierre": 618.87,
-     "media": 629.342,
-     "banda_inf": 589.5045,
-     "banda_sup": 669.1795
+     "cierre": 618.3973,
+     "media": 628.8613,
+     "banda_inf": 589.0543,
+     "banda_sup": 668.6683
     },
     {
      "fecha": "2026-11-18",
-     "cierre": 616.38,
-     "media": 625.285,
-     "banda_inf": 600.2822,
-     "banda_sup": 650.2878
+     "cierre": 615.9092,
+     "media": 624.8074,
+     "banda_inf": 599.8237,
+     "banda_sup": 649.7911
     },
     {
      "fecha": "2026-11-19",
-     "cierre": 596.22,
-     "media": 622.6535,
-     "banda_inf": 597.054,
-     "banda_sup": 648.253
+     "cierre": 595.7646,
+     "media": 622.1779,
+     "banda_inf": 596.598,
+     "banda_sup": 647.7579
     },
     {
      "fecha": "2026-11-20",
-     "cierre": 560.84,
-     "media": 618.5645,
-     "banda_inf": 582.8867,
-     "banda_sup": 654.2423
+     "cierre": 560.4116,
+     "media": 618.092,
+     "banda_inf": 582.4415,
+     "banda_sup": 653.7426
     },
     {
      "fecha": "2026-11-23",
-     "cierre": 597.6,
-     "media": 616.9165,
-     "banda_inf": 580.5687,
-     "banda_sup": 653.2643
+     "cierre": 597.1435,
+     "media": 616.4453,
+     "banda_inf": 580.1252,
+     "banda_sup": 652.7654
     },
     {
      "fecha": "2026-11-24",
-     "cierre": 589.82,
-     "media": 615.398,
-     "banda_inf": 577.232,
-     "banda_sup": 653.564
+     "cierre": 589.3695,
+     "media": 614.928,
+     "banda_inf": 576.7911,
+     "banda_sup": 653.0648
     },
     {
      "fecha": "2026-11-25",
-     "cierre": 609.89,
-     "media": 615.268,
-     "banda_inf": 577.0456,
-     "banda_sup": 653.4904
+     "cierre": 609.4241,
+     "media": 614.798,
+     "banda_inf": 576.6049,
+     "banda_sup": 652.9912
     },
     {
      "fecha": "2026-11-27",
-     "cierre": 628.96,
-     "media": 615.49,
-     "banda_inf": 577.0046,
-     "banda_sup": 653.9754
+     "cierre": 628.4796,
+     "media": 615.0199,
+     "banda_inf": 576.5638,
+     "banda_sup": 653.4759
     },
     {
      "fecha": "2026-11-30",
-     "cierre": 633.47,
-     "media": 616.414,
-     "banda_inf": 577.1416,
-     "banda_sup": 655.6864
+     "cierre": 632.9861,
+     "media": 615.9432,
+     "banda_inf": 576.7008,
+     "banda_sup": 655.1855
     },
     {
      "fecha": "2026-12-01",
-     "cierre": 647.97,
-     "media": 618.476,
-     "banda_inf": 577.1757,
-     "banda_sup": 659.7763
+     "cierre": 647.475,
+     "media": 618.0036,
+     "banda_inf": 576.7349,
+     "banda_sup": 659.2723
     },
     {
      "fecha": "2026-12-02",
-     "cierre": 646.3,
-     "media": 619.7395,
-     "banda_inf": 576.6947,
-     "banda_sup": 662.7843
+     "cierre": 645.8063,
+     "media": 619.2661,
+     "banda_inf": 576.2542,
+     "banda_sup": 662.278
     },
     {
      "fecha": "2026-12-03",
-     "cierre": 627.51,
-     "media": 619.615,
-     "banda_inf": 576.6753,
-     "banda_sup": 662.5547
+     "cierre": 627.0307,
+     "media": 619.1417,
+     "banda_inf": 576.2349,
+     "banda_sup": 662.0486
     },
     {
      "fecha": "2026-12-04",
-     "cierre": 625.7,
-     "media": 620.646,
-     "banda_inf": 578.1641,
-     "banda_sup": 663.1279
+     "cierre": 625.2221,
+     "media": 620.1719,
+     "banda_inf": 577.7224,
+     "banda_sup": 662.6214
     },
     {
      "fecha": "2026-12-07",
-     "cierre": 650.6,
-     "media": 622.6685,
-     "banda_inf": 578.5576,
-     "banda_sup": 666.7794
+     "cierre": 650.103,
+     "media": 622.1929,
+     "banda_inf": 578.1157,
+     "banda_sup": 666.27
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 660.1154,
+     "media": 623.1546,
+     "banda_inf": 576.7125,
+     "banda_sup": 669.5968
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 650.6726,
+     "media": 623.6433,
+     "banda_inf": 576.2683,
+     "banda_sup": 671.0183
+    },
+    {
+     "fecha": "2026-12-10",
+     "cierre": 648.8441,
+     "media": 624.671,
+     "banda_inf": 576.0617,
+     "banda_sup": 673.2803
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 686.815,
+     "media": 627.8551,
+     "banda_inf": 572.2294,
+     "banda_sup": 683.4807
+    },
+    {
+     "fecha": "2026-12-14",
+     "cierre": 659.14,
+     "media": 628.7521,
+     "banda_inf": 571.7334,
+     "banda_sup": 685.7707
+    },
+    {
+     "fecha": "2026-12-15",
+     "cierre": 657.72,
+     "media": 630.3415,
+     "banda_inf": 571.9697,
+     "banda_sup": 688.7132
+    },
+    {
+     "fecha": "2026-12-16",
+     "cierre": 677.91,
+     "media": 633.3171,
+     "banda_inf": 571.7066,
+     "banda_sup": 694.9277
+    },
+    {
+     "fecha": "2026-12-17",
+     "cierre": 703.8,
+     "media": 637.7117,
+     "banda_inf": 569.5092,
+     "banda_sup": 705.9141
     }
    ]
   },
   {
    "ticker": "TSLA",
-   "n_observaciones": 4136,
-   "n_prueba": 4075,
-   "mae_modelo": 8.618913,
-   "rmse_modelo": 17.006456,
-   "mae_persistencia": 3.157274,
-   "rmse_persistencia": 6.531711,
-   "mejora_mae_pct": -172.9859,
-   "cobertura_banda": 0.799755,
-   "cobertura_banda_persistencia": 0.93816,
+   "n_observaciones": 4144,
+   "n_prueba": 4083,
+   "mae_modelo": 8.652714,
+   "rmse_modelo": 17.0368,
+   "mae_persistencia": 3.164227,
+   "rmse_persistencia": 6.53685,
+   "mejora_mae_pct": -173.4543,
+   "cobertura_banda": 0.800147,
+   "cobertura_banda_persistencia": 0.938281,
    "serie": [
-    {
-     "fecha": "2026-06-17",
-     "cierre": 396.38,
-     "media": 414.536,
-     "banda_inf": 381.9544,
-     "banda_sup": 447.1176
-    },
-    {
-     "fecha": "2026-06-18",
-     "cierre": 400.49,
-     "media": 413.6975,
-     "banda_inf": 380.5807,
-     "banda_sup": 446.8143
-    },
-    {
-     "fecha": "2026-06-22",
-     "cierre": 405.05,
-     "media": 413.0575,
-     "banda_inf": 379.792,
-     "banda_sup": 446.323
-    },
-    {
-     "fecha": "2026-06-23",
-     "cierre": 381.61,
-     "media": 410.8375,
-     "banda_inf": 375.4664,
-     "banda_sup": 446.2086
-    },
-    {
-     "fecha": "2026-06-24",
-     "cierre": 375.53,
-     "media": 407.9345,
-     "banda_inf": 371.013,
-     "banda_sup": 444.856
-    },
-    {
-     "fecha": "2026-06-25",
-     "cierre": 375.12,
-     "media": 404.6725,
-     "banda_inf": 368.2622,
-     "banda_sup": 441.0828
-    },
-    {
-     "fecha": "2026-06-26",
-     "cierre": 379.71,
-     "media": 401.553,
-     "banda_inf": 367.919,
-     "banda_sup": 435.187
-    },
-    {
-     "fecha": "2026-06-29",
-     "cierre": 411.84,
-     "media": 400.3555,
-     "banda_inf": 370.1522,
-     "banda_sup": 430.5588
-    },
     {
      "fecha": "2026-06-30",
      "cierre": 420.6,
@@ -5999,77 +5943,77 @@
      "media": 390.8365,
      "banda_inf": 350.7527,
      "banda_sup": 430.9203
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 364.7,
+     "media": 390.169,
+     "banda_inf": 348.8307,
+     "banda_sup": 431.5073
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 349.02,
+     "media": 388.631,
+     "banda_inf": 343.726,
+     "banda_sup": 433.536
+    },
+    {
+     "fecha": "2026-12-10",
+     "cierre": 347.87,
+     "media": 386.4825,
+     "banda_inf": 338.2196,
+     "banda_sup": 434.7454
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 349.17,
+     "media": 384.0685,
+     "banda_inf": 333.4682,
+     "banda_sup": 434.6688
+    },
+    {
+     "fecha": "2026-12-14",
+     "cierre": 362.57,
+     "media": 382.686,
+     "banda_inf": 331.3283,
+     "banda_sup": 434.0437
+    },
+    {
+     "fecha": "2026-12-15",
+     "cierre": 366.18,
+     "media": 382.008,
+     "banda_inf": 330.157,
+     "banda_sup": 433.859
+    },
+    {
+     "fecha": "2026-12-16",
+     "cierre": 363.56,
+     "media": 381.1805,
+     "banda_inf": 328.7102,
+     "banda_sup": 433.6508
+    },
+    {
+     "fecha": "2026-12-17",
+     "cierre": 376.03,
+     "media": 380.796,
+     "banda_inf": 328.2931,
+     "banda_sup": 433.2989
     }
    ]
   },
   {
    "ticker": "BVN",
-   "n_observaciones": 4258,
-   "n_prueba": 4197,
-   "mae_modelo": 0.857032,
-   "rmse_modelo": 1.255147,
-   "mae_persistencia": 0.315984,
-   "rmse_persistencia": 0.495438,
-   "mejora_mae_pct": -171.2267,
-   "cobertura_banda": 0.811532,
-   "cobertura_banda_persistencia": 0.94234,
+   "n_observaciones": 4266,
+   "n_prueba": 4205,
+   "mae_modelo": 0.857079,
+   "rmse_modelo": 1.254598,
+   "mae_persistencia": 0.316586,
+   "rmse_persistencia": 0.496248,
+   "mejora_mae_pct": -170.7259,
+   "cobertura_banda": 0.811891,
+   "cobertura_banda_persistencia": 0.942449,
    "serie": [
-    {
-     "fecha": "2026-06-17",
-     "cierre": 33.3513,
-     "media": 32.8327,
-     "banda_inf": 29.2812,
-     "banda_sup": 36.3841
-    },
-    {
-     "fecha": "2026-06-18",
-     "cierre": 31.7344,
-     "media": 32.7689,
-     "banda_inf": 29.1868,
-     "banda_sup": 36.351
-    },
-    {
-     "fecha": "2026-06-22",
-     "cierre": 31.5688,
-     "media": 32.7055,
-     "banda_inf": 29.0858,
-     "banda_sup": 36.3253
-    },
-    {
-     "fecha": "2026-06-23",
-     "cierre": 30.1954,
-     "media": 32.5857,
-     "banda_inf": 28.8038,
-     "banda_sup": 36.3676
-    },
-    {
-     "fecha": "2026-06-24",
-     "cierre": 28.9779,
-     "media": 32.3257,
-     "banda_inf": 28.3097,
-     "banda_sup": 36.3416
-    },
-    {
-     "fecha": "2026-06-25",
-     "cierre": 29.8837,
-     "media": 32.1333,
-     "banda_inf": 28.0373,
-     "banda_sup": 36.2293
-    },
-    {
-     "fecha": "2026-06-26",
-     "cierre": 29.6305,
-     "media": 31.9097,
-     "banda_inf": 27.7799,
-     "banda_sup": 36.0395
-    },
-    {
-     "fecha": "2026-06-29",
-     "cierre": 27.8382,
-     "media": 31.505,
-     "banda_inf": 27.4456,
-     "banda_sup": 35.5644
-    },
     {
      "fecha": "2026-06-30",
      "cierre": 28.5298,
@@ -6853,77 +6797,77 @@
      "media": 22.53,
      "banda_inf": 18.1776,
      "banda_sup": 26.8825
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 21.99,
+     "media": 22.222,
+     "banda_inf": 18.7141,
+     "banda_sup": 25.73
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 23.14,
+     "media": 22.0602,
+     "banda_inf": 19.0741,
+     "banda_sup": 25.0462
+    },
+    {
+     "fecha": "2026-12-10",
+     "cierre": 21.39,
+     "media": 21.8585,
+     "banda_inf": 19.2929,
+     "banda_sup": 24.4242
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 21.03,
+     "media": 21.6779,
+     "banda_inf": 19.4333,
+     "banda_sup": 23.9225
+    },
+    {
+     "fecha": "2026-12-14",
+     "cierre": 20.51,
+     "media": 21.4941,
+     "banda_inf": 19.5146,
+     "banda_sup": 23.4735
+    },
+    {
+     "fecha": "2026-12-15",
+     "cierre": 20.4,
+     "media": 21.3589,
+     "banda_inf": 19.4705,
+     "banda_sup": 23.2472
+    },
+    {
+     "fecha": "2026-12-16",
+     "cierre": 20.06,
+     "media": 21.2179,
+     "banda_inf": 19.3846,
+     "banda_sup": 23.0511
+    },
+    {
+     "fecha": "2026-12-17",
+     "cierre": 20.68,
+     "media": 21.1789,
+     "banda_inf": 19.3348,
+     "banda_sup": 23.0231
     }
    ]
   },
   {
    "ticker": "FSM",
-   "n_observaciones": 4258,
-   "n_prueba": 4197,
-   "mae_modelo": 0.359526,
-   "rmse_modelo": 0.492437,
-   "mae_persistencia": 0.137906,
-   "rmse_persistencia": 0.203479,
-   "mejora_mae_pct": -160.7044,
-   "cobertura_banda": 0.821777,
-   "cobertura_banda_persistencia": 0.939957,
+   "n_observaciones": 4266,
+   "n_prueba": 4205,
+   "mae_modelo": 0.359123,
+   "rmse_modelo": 0.492044,
+   "mae_persistencia": 0.137993,
+   "rmse_persistencia": 0.203523,
+   "mejora_mae_pct": -160.2474,
+   "cobertura_banda": 0.822117,
+   "cobertura_banda_persistencia": 0.940071,
    "serie": [
-    {
-     "fecha": "2026-06-17",
-     "cierre": 9.43,
-     "media": 9.3095,
-     "banda_inf": 8.2879,
-     "banda_sup": 10.3311
-    },
-    {
-     "fecha": "2026-06-18",
-     "cierre": 9.26,
-     "media": 9.301,
-     "banda_inf": 8.2808,
-     "banda_sup": 10.3212
-    },
-    {
-     "fecha": "2026-06-22",
-     "cierre": 9.05,
-     "media": 9.2825,
-     "banda_inf": 8.2582,
-     "banda_sup": 10.3068
-    },
-    {
-     "fecha": "2026-06-23",
-     "cierre": 8.6,
-     "media": 9.245,
-     "banda_inf": 8.1792,
-     "banda_sup": 10.3108
-    },
-    {
-     "fecha": "2026-06-24",
-     "cierre": 8.33,
-     "media": 9.1725,
-     "banda_inf": 8.0657,
-     "banda_sup": 10.2793
-    },
-    {
-     "fecha": "2026-06-25",
-     "cierre": 8.41,
-     "media": 9.117,
-     "banda_inf": 7.9747,
-     "banda_sup": 10.2593
-    },
-    {
-     "fecha": "2026-06-26",
-     "cierre": 8.51,
-     "media": 9.052,
-     "banda_inf": 7.927,
-     "banda_sup": 10.177
-    },
-    {
-     "fecha": "2026-06-29",
-     "cierre": 8.37,
-     "media": 8.9675,
-     "banda_inf": 7.906,
-     "banda_sup": 10.029
-    },
     {
      "fecha": "2026-06-30",
      "cierre": 8.45,
@@ -7707,77 +7651,77 @@
      "media": 8.561,
      "banda_inf": 7.2511,
      "banda_sup": 9.8709
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 8.68,
+     "media": 8.4915,
+     "banda_inf": 7.3762,
+     "banda_sup": 9.6068
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 8.92,
+     "media": 8.462,
+     "banda_inf": 7.4277,
+     "banda_sup": 9.4963
+    },
+    {
+     "fecha": "2026-12-10",
+     "cierre": 8.44,
+     "media": 8.4115,
+     "banda_inf": 7.4818,
+     "banda_sup": 9.3412
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 8.38,
+     "media": 8.375,
+     "banda_inf": 7.5023,
+     "banda_sup": 9.2477
+    },
+    {
+     "fecha": "2026-12-14",
+     "cierre": 8.15,
+     "media": 8.331,
+     "banda_inf": 7.5074,
+     "banda_sup": 9.1546
+    },
+    {
+     "fecha": "2026-12-15",
+     "cierre": 8.2,
+     "media": 8.304,
+     "banda_inf": 7.5007,
+     "banda_sup": 9.1073
+    },
+    {
+     "fecha": "2026-12-16",
+     "cierre": 8.09,
+     "media": 8.2705,
+     "banda_inf": 7.4905,
+     "banda_sup": 9.0505
+    },
+    {
+     "fecha": "2026-12-17",
+     "cierre": 8.28,
+     "media": 8.2705,
+     "banda_inf": 7.4905,
+     "banda_sup": 9.0505
     }
    ]
   },
   {
    "ticker": "SCCO",
-   "n_observaciones": 4258,
-   "n_prueba": 4197,
-   "mae_modelo": 2.240368,
-   "rmse_modelo": 4.362459,
-   "mae_persistencia": 0.856195,
-   "rmse_persistencia": 1.791225,
-   "mejora_mae_pct": -161.6656,
-   "cobertura_banda": 0.812485,
-   "cobertura_banda_persistencia": 0.941387,
+   "n_observaciones": 4266,
+   "n_prueba": 4205,
+   "mae_modelo": 2.249436,
+   "rmse_modelo": 4.372546,
+   "mae_persistencia": 0.861492,
+   "rmse_persistencia": 1.800734,
+   "mejora_mae_pct": -161.1094,
+   "cobertura_banda": 0.812604,
+   "cobertura_banda_persistencia": 0.941498,
    "serie": [
-    {
-     "fecha": "2026-06-17",
-     "cierre": 186.5009,
-     "media": 181.0289,
-     "banda_inf": 162.1155,
-     "banda_sup": 199.9422
-    },
-    {
-     "fecha": "2026-06-18",
-     "cierre": 187.7171,
-     "media": 181.9454,
-     "banda_inf": 163.6099,
-     "banda_sup": 200.2809
-    },
-    {
-     "fecha": "2026-06-22",
-     "cierre": 184.7787,
-     "media": 182.4703,
-     "banda_inf": 164.4442,
-     "banda_sup": 200.4965
-    },
-    {
-     "fecha": "2026-06-23",
-     "cierre": 173.7451,
-     "media": 182.4168,
-     "banda_inf": 164.294,
-     "banda_sup": 200.5397
-    },
-    {
-     "fecha": "2026-06-24",
-     "cierre": 167.197,
-     "media": 181.5392,
-     "banda_inf": 162.2883,
-     "banda_sup": 200.7901
-    },
-    {
-     "fecha": "2026-06-25",
-     "cierre": 170.0089,
-     "media": 180.9058,
-     "banda_inf": 161.023,
-     "banda_sup": 200.7885
-    },
-    {
-     "fecha": "2026-06-26",
-     "cierre": 166.6326,
-     "media": 179.7567,
-     "banda_inf": 159.37,
-     "banda_sup": 200.1434
-    },
-    {
-     "fecha": "2026-06-29",
-     "cierre": 163.8986,
-     "media": 178.6451,
-     "banda_inf": 157.3649,
-     "banda_sup": 199.9252
-    },
     {
      "fecha": "2026-06-30",
      "cierre": 169.5516,
@@ -8561,77 +8505,77 @@
      "media": 152.4645,
      "banda_inf": 129.0536,
      "banda_sup": 175.8754
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 148.42,
+     "media": 151.0845,
+     "banda_inf": 130.2819,
+     "banda_sup": 171.8871
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 151.96,
+     "media": 150.1645,
+     "banda_inf": 131.3175,
+     "banda_sup": 169.0115
+    },
+    {
+     "fecha": "2026-12-10",
+     "cierre": 144.25,
+     "media": 148.7465,
+     "banda_inf": 132.8279,
+     "banda_sup": 164.6651
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 143.75,
+     "media": 147.5235,
+     "banda_inf": 134.2327,
+     "banda_sup": 160.8143
+    },
+    {
+     "fecha": "2026-12-14",
+     "cierre": 136.29,
+     "media": 146.134,
+     "banda_inf": 134.3298,
+     "banda_sup": 157.9382
+    },
+    {
+     "fecha": "2026-12-15",
+     "cierre": 133.0,
+     "media": 145.0905,
+     "banda_inf": 132.54,
+     "banda_sup": 157.641
+    },
+    {
+     "fecha": "2026-12-16",
+     "cierre": 133.9,
+     "media": 144.0145,
+     "banda_inf": 131.501,
+     "banda_sup": 156.528
+    },
+    {
+     "fecha": "2026-12-17",
+     "cierre": 139.35,
+     "media": 143.6715,
+     "banda_inf": 131.0419,
+     "banda_sup": 156.3011
     }
    ]
   },
   {
    "ticker": "BHP",
-   "n_observaciones": 4258,
-   "n_prueba": 4197,
-   "mae_modelo": 1.416305,
-   "rmse_modelo": 1.990897,
-   "mae_persistencia": 0.522414,
-   "rmse_persistencia": 0.772425,
-   "mejora_mae_pct": -171.1075,
-   "cobertura_banda": 0.808673,
-   "cobertura_banda_persistencia": 0.939242,
+   "n_observaciones": 4266,
+   "n_prueba": 4205,
+   "mae_modelo": 1.416682,
+   "rmse_modelo": 1.990719,
+   "mae_persistencia": 0.524043,
+   "rmse_persistencia": 0.776565,
+   "mejora_mae_pct": -170.3367,
+   "cobertura_banda": 0.809037,
+   "cobertura_banda_persistencia": 0.939358,
    "serie": [
-    {
-     "fecha": "2026-06-17",
-     "cierre": 88.4302,
-     "media": 85.9268,
-     "banda_inf": 79.4025,
-     "banda_sup": 92.4511
-    },
-    {
-     "fecha": "2026-06-18",
-     "cierre": 85.9934,
-     "media": 86.1382,
-     "banda_inf": 79.8991,
-     "banda_sup": 92.3773
-    },
-    {
-     "fecha": "2026-06-22",
-     "cierre": 83.948,
-     "media": 86.1793,
-     "banda_inf": 80.0097,
-     "banda_sup": 92.3489
-    },
-    {
-     "fecha": "2026-06-23",
-     "cierre": 80.4934,
-     "media": 86.0643,
-     "banda_inf": 79.5694,
-     "banda_sup": 92.5592
-    },
-    {
-     "fecha": "2026-06-24",
-     "cierre": 78.9961,
-     "media": 85.782,
-     "banda_inf": 78.6089,
-     "banda_sup": 92.955
-    },
-    {
-     "fecha": "2026-06-25",
-     "cierre": 79.4267,
-     "media": 85.4556,
-     "banda_inf": 77.7681,
-     "banda_sup": 93.1432
-    },
-    {
-     "fecha": "2026-06-26",
-     "cierre": 79.2897,
-     "media": 85.1239,
-     "banda_inf": 76.9864,
-     "banda_sup": 93.2613
-    },
-    {
-     "fecha": "2026-06-29",
-     "cierre": 79.9943,
-     "media": 84.773,
-     "banda_inf": 76.39,
-     "banda_sup": 93.1561
-    },
     {
      "fecha": "2026-06-30",
      "cierre": 81.5308,
@@ -9415,77 +9359,77 @@
      "media": 74.794,
      "banda_inf": 65.8454,
      "banda_sup": 83.7426
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 76.23,
+     "media": 74.4625,
+     "banda_inf": 66.2749,
+     "banda_sup": 82.6501
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 77.3,
+     "media": 74.2715,
+     "banda_inf": 66.549,
+     "banda_sup": 81.994
+    },
+    {
+     "fecha": "2026-12-10",
+     "cierre": 73.84,
+     "media": 73.8605,
+     "banda_inf": 67.0146,
+     "banda_sup": 80.7064
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 73.93,
+     "media": 73.5315,
+     "banda_inf": 67.4003,
+     "banda_sup": 79.6627
+    },
+    {
+     "fecha": "2026-12-14",
+     "cierre": 70.71,
+     "media": 73.0925,
+     "banda_inf": 67.4968,
+     "banda_sup": 78.6882
+    },
+    {
+     "fecha": "2026-12-15",
+     "cierre": 70.79,
+     "media": 72.8545,
+     "banda_inf": 67.2923,
+     "banda_sup": 78.4167
+    },
+    {
+     "fecha": "2026-12-16",
+     "cierre": 70.8,
+     "media": 72.6995,
+     "banda_inf": 67.0899,
+     "banda_sup": 78.3091
+    },
+    {
+     "fecha": "2026-12-17",
+     "cierre": 73.66,
+     "media": 72.866,
+     "banda_inf": 67.3507,
+     "banda_sup": 78.3813
     }
    ]
   },
   {
    "ticker": "B",
-   "n_observaciones": 4258,
-   "n_prueba": 4197,
-   "mae_modelo": 0.980447,
-   "rmse_modelo": 1.374322,
-   "mae_persistencia": 0.34992,
-   "rmse_persistencia": 0.537901,
-   "mejora_mae_pct": -180.1918,
-   "cobertura_banda": 0.809864,
-   "cobertura_banda_persistencia": 0.938051,
+   "n_observaciones": 4266,
+   "n_prueba": 4205,
+   "mae_modelo": 0.98037,
+   "rmse_modelo": 1.373806,
+   "mae_persistencia": 0.350684,
+   "rmse_persistencia": 0.539081,
+   "mejora_mae_pct": -179.5597,
+   "cobertura_banda": 0.810226,
+   "cobertura_banda_persistencia": 0.938169,
    "serie": [
-    {
-     "fecha": "2026-06-17",
-     "cierre": 40.9347,
-     "media": 40.6507,
-     "banda_inf": 37.67,
-     "banda_sup": 43.6313
-    },
-    {
-     "fecha": "2026-06-18",
-     "cierre": 39.9929,
-     "media": 40.6294,
-     "banda_inf": 37.6364,
-     "banda_sup": 43.6224
-    },
-    {
-     "fecha": "2026-06-22",
-     "cierre": 39.7946,
-     "media": 40.5815,
-     "banda_inf": 37.5673,
-     "banda_sup": 43.5957
-    },
-    {
-     "fecha": "2026-06-23",
-     "cierre": 37.8515,
-     "media": 40.4661,
-     "banda_inf": 37.2277,
-     "banda_sup": 43.7044
-    },
-    {
-     "fecha": "2026-06-24",
-     "cierre": 36.1463,
-     "media": 40.1952,
-     "banda_inf": 36.4959,
-     "banda_sup": 43.8946
-    },
-    {
-     "fecha": "2026-06-25",
-     "cierre": 36.4338,
-     "media": 39.9808,
-     "banda_inf": 35.9465,
-     "banda_sup": 44.015
-    },
-    {
-     "fecha": "2026-06-26",
-     "cierre": 36.9691,
-     "media": 39.7713,
-     "banda_inf": 35.5717,
-     "banda_sup": 43.9709
-    },
-    {
-     "fecha": "2026-06-29",
-     "cierre": 36.6122,
-     "media": 39.4927,
-     "banda_inf": 35.2315,
-     "banda_sup": 43.754
-    },
     {
      "fecha": "2026-06-30",
      "cierre": 36.414,
@@ -10269,77 +10213,77 @@
      "media": 36.227,
      "banda_inf": 31.4682,
      "banda_sup": 40.9858
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 36.02,
+     "media": 35.9246,
+     "banda_inf": 31.9918,
+     "banda_sup": 39.8574
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 36.82,
+     "media": 35.7906,
+     "banda_inf": 32.1852,
+     "banda_sup": 39.396
+    },
+    {
+     "fecha": "2026-12-10",
+     "cierre": 34.87,
+     "media": 35.5905,
+     "banda_inf": 32.2576,
+     "banda_sup": 38.9233
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 35.25,
+     "media": 35.47,
+     "banda_inf": 32.2736,
+     "banda_sup": 38.6665
+    },
+    {
+     "fecha": "2026-12-14",
+     "cierre": 33.69,
+     "media": 35.284,
+     "banda_inf": 32.1281,
+     "banda_sup": 38.4399
+    },
+    {
+     "fecha": "2026-12-15",
+     "cierre": 33.87,
+     "media": 35.1618,
+     "banda_inf": 31.9857,
+     "banda_sup": 38.3378
+    },
+    {
+     "fecha": "2026-12-16",
+     "cierre": 33.83,
+     "media": 35.0305,
+     "banda_inf": 31.8621,
+     "banda_sup": 38.1989
+    },
+    {
+     "fecha": "2026-12-17",
+     "cierre": 34.4,
+     "media": 35.0358,
+     "banda_inf": 31.8719,
+     "banda_sup": 38.1996
     }
    ]
   },
   {
    "ticker": "XLK",
-   "n_observaciones": 4258,
-   "n_prueba": 4197,
-   "mae_modelo": 1.515397,
-   "rmse_modelo": 2.791126,
-   "mae_persistencia": 0.574533,
-   "rmse_persistencia": 1.151555,
-   "mejora_mae_pct": -163.7616,
-   "cobertura_banda": 0.814629,
-   "cobertura_banda_persistencia": 0.942102,
+   "n_observaciones": 4266,
+   "n_prueba": 4205,
+   "mae_modelo": 1.523175,
+   "rmse_modelo": 2.800884,
+   "mae_persistencia": 0.58051,
+   "rmse_persistencia": 1.167425,
+   "mejora_mae_pct": -162.3857,
+   "cobertura_banda": 0.814982,
+   "cobertura_banda_persistencia": 0.942212,
    "serie": [
-    {
-     "fecha": "2026-06-17",
-     "cierre": 185.3624,
-     "media": 185.6048,
-     "banda_inf": 173.0793,
-     "banda_sup": 198.1304
-    },
-    {
-     "fecha": "2026-06-18",
-     "cierre": 190.9891,
-     "media": 186.3182,
-     "banda_inf": 174.2818,
-     "banda_sup": 198.3546
-    },
-    {
-     "fecha": "2026-06-22",
-     "cierre": 191.926,
-     "media": 187.0055,
-     "banda_inf": 175.3424,
-     "banda_sup": 198.6685
-    },
-    {
-     "fecha": "2026-06-23",
-     "cierre": 183.9753,
-     "media": 187.206,
-     "banda_inf": 175.9016,
-     "banda_sup": 198.5104
-    },
-    {
-     "fecha": "2026-06-24",
-     "cierre": 182.8366,
-     "media": 187.1126,
-     "banda_inf": 175.6968,
-     "banda_sup": 198.5284
-    },
-    {
-     "fecha": "2026-06-25",
-     "cierre": 184.3549,
-     "media": 187.1306,
-     "banda_inf": 175.7333,
-     "banda_sup": 198.5278
-    },
-    {
-     "fecha": "2026-06-26",
-     "cierre": 180.8989,
-     "media": 186.855,
-     "banda_inf": 175.1394,
-     "banda_sup": 198.5707
-    },
-    {
-     "fecha": "2026-06-29",
-     "cierre": 185.1939,
-     "media": 186.5862,
-     "banda_inf": 174.9777,
-     "banda_sup": 198.1948
-    },
     {
      "fecha": "2026-06-30",
      "cierre": 190.2979,
@@ -11123,77 +11067,77 @@
      "media": 163.5865,
      "banda_inf": 151.321,
      "banda_sup": 175.852
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 159.55,
+     "media": 163.02,
+     "banda_inf": 151.1129,
+     "banda_sup": 174.9271
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 160.87,
+     "media": 162.618,
+     "banda_inf": 150.9939,
+     "banda_sup": 174.2421
+    },
+    {
+     "fecha": "2026-12-10",
+     "cierre": 154.2,
+     "media": 161.61,
+     "banda_inf": 150.7632,
+     "banda_sup": 172.4568
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 156.07,
+     "media": 160.725,
+     "banda_inf": 151.1812,
+     "banda_sup": 170.2688
+    },
+    {
+     "fecha": "2026-12-14",
+     "cierre": 153.19,
+     "media": 159.8705,
+     "banda_inf": 150.8561,
+     "banda_sup": 168.8849
+    },
+    {
+     "fecha": "2026-12-15",
+     "cierre": 152.0,
+     "media": 159.2325,
+     "banda_inf": 149.8923,
+     "banda_sup": 168.5727
+    },
+    {
+     "fecha": "2026-12-16",
+     "cierre": 156.54,
+     "media": 158.8965,
+     "banda_inf": 149.6773,
+     "banda_sup": 168.1157
+    },
+    {
+     "fecha": "2026-12-17",
+     "cierre": 165.48,
+     "media": 158.98,
+     "banda_inf": 149.5564,
+     "banda_sup": 168.4036
     }
    ]
   },
   {
    "ticker": "XLF",
-   "n_observaciones": 4258,
-   "n_prueba": 4197,
-   "mae_modelo": 0.588681,
-   "rmse_modelo": 0.862477,
-   "mae_persistencia": 0.217516,
-   "rmse_persistencia": 0.337622,
-   "mejora_mae_pct": -170.638,
-   "cobertura_banda": 0.813676,
-   "cobertura_banda_persistencia": 0.940195,
+   "n_observaciones": 4266,
+   "n_prueba": 4205,
+   "mae_modelo": 0.591323,
+   "rmse_modelo": 0.866907,
+   "mae_persistencia": 0.21832,
+   "rmse_persistencia": 0.339043,
+   "mejora_mae_pct": -170.8517,
+   "cobertura_banda": 0.812842,
+   "cobertura_banda_persistencia": 0.940071,
    "serie": [
-    {
-     "fecha": "2026-06-17",
-     "cierre": 53.6714,
-     "media": 51.8482,
-     "banda_inf": 50.0189,
-     "banda_sup": 53.6775
-    },
-    {
-     "fecha": "2026-06-18",
-     "cierre": 53.1947,
-     "media": 51.9431,
-     "banda_inf": 50.0424,
-     "banda_sup": 53.8437
-    },
-    {
-     "fecha": "2026-06-22",
-     "cierre": 53.5106,
-     "media": 52.0502,
-     "banda_inf": 50.0523,
-     "banda_sup": 54.0481
-    },
-    {
-     "fecha": "2026-06-23",
-     "cierre": 53.69,
-     "media": 52.1559,
-     "banda_inf": 50.0488,
-     "banda_sup": 54.263
-    },
-    {
-     "fecha": "2026-06-24",
-     "cierre": 53.5305,
-     "media": 52.2581,
-     "banda_inf": 50.0933,
-     "banda_sup": 54.4229
-    },
-    {
-     "fecha": "2026-06-25",
-     "cierre": 53.2615,
-     "media": 52.3682,
-     "banda_inf": 50.2346,
-     "banda_sup": 54.5017
-    },
-    {
-     "fecha": "2026-06-26",
-     "cierre": 53.3811,
-     "media": 52.4917,
-     "banda_inf": 50.4249,
-     "banda_sup": 54.5585
-    },
-    {
-     "fecha": "2026-06-29",
-     "cierre": 53.5305,
-     "media": 52.6073,
-     "banda_inf": 50.58,
-     "banda_sup": 54.6345
-    },
     {
      "fecha": "2026-06-30",
      "cierre": 53.4209,
@@ -11977,77 +11921,77 @@
      "media": 56.9635,
      "banda_inf": 54.8091,
      "banda_sup": 59.1179
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 56.37,
+     "media": 56.8825,
+     "banda_inf": 54.7671,
+     "banda_sup": 58.9979
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 56.2,
+     "media": 56.778,
+     "banda_inf": 54.7462,
+     "banda_sup": 58.8098
+    },
+    {
+     "fecha": "2026-12-10",
+     "cierre": 54.67,
+     "media": 56.58,
+     "banda_inf": 54.5369,
+     "banda_sup": 58.6231
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 54.31,
+     "media": 56.385,
+     "banda_inf": 54.2587,
+     "banda_sup": 58.5113
+    },
+    {
+     "fecha": "2026-12-14",
+     "cierre": 53.66,
+     "media": 56.134,
+     "banda_inf": 53.9658,
+     "banda_sup": 58.3022
+    },
+    {
+     "fecha": "2026-12-15",
+     "cierre": 52.81,
+     "media": 55.8655,
+     "banda_inf": 53.4602,
+     "banda_sup": 58.2708
+    },
+    {
+     "fecha": "2026-12-16",
+     "cierre": 53.17,
+     "media": 55.6705,
+     "banda_inf": 53.0636,
+     "banda_sup": 58.2774
+    },
+    {
+     "fecha": "2026-12-17",
+     "cierre": 54.25,
+     "media": 55.562,
+     "banda_inf": 52.9087,
+     "banda_sup": 58.2153
     }
    ]
   },
   {
    "ticker": "XLE",
-   "n_observaciones": 4258,
-   "n_prueba": 4197,
-   "mae_modelo": 0.877635,
-   "rmse_modelo": 1.236889,
-   "mae_persistencia": 0.317385,
-   "rmse_persistencia": 0.457724,
-   "mejora_mae_pct": -176.521,
-   "cobertura_banda": 0.806052,
-   "cobertura_banda_persistencia": 0.942578,
+   "n_observaciones": 4266,
+   "n_prueba": 4205,
+   "mae_modelo": 0.880712,
+   "rmse_modelo": 1.242694,
+   "mae_persistencia": 0.318665,
+   "rmse_persistencia": 0.460985,
+   "mejora_mae_pct": -176.3756,
+   "cobertura_banda": 0.80547,
+   "cobertura_banda_persistencia": 0.942449,
    "serie": [
-    {
-     "fecha": "2026-06-17",
-     "cierre": 53.9578,
-     "media": 56.8057,
-     "banda_inf": 54.1906,
-     "banda_sup": 59.4209
-    },
-    {
-     "fecha": "2026-06-18",
-     "cierre": 53.0696,
-     "media": 56.5082,
-     "banda_inf": 53.6281,
-     "banda_sup": 59.3883
-    },
-    {
-     "fecha": "2026-06-22",
-     "cierre": 53.7406,
-     "media": 56.2772,
-     "banda_inf": 53.2893,
-     "banda_sup": 59.2652
-    },
-    {
-     "fecha": "2026-06-23",
-     "cierre": 54.1382,
-     "media": 56.0484,
-     "banda_inf": 53.1424,
-     "banda_sup": 58.9544
-    },
-    {
-     "fecha": "2026-06-24",
-     "cierre": 53.2535,
-     "media": 55.8562,
-     "banda_inf": 52.7514,
-     "banda_sup": 58.961
-    },
-    {
-     "fecha": "2026-06-25",
-     "cierre": 53.7704,
-     "media": 55.7324,
-     "banda_inf": 52.5047,
-     "banda_sup": 58.9601
-    },
-    {
-     "fecha": "2026-06-26",
-     "cierre": 53.5219,
-     "media": 55.5981,
-     "banda_inf": 52.2398,
-     "banda_sup": 58.9563
-    },
-    {
-     "fecha": "2026-06-29",
-     "cierre": 53.2634,
-     "media": 55.4834,
-     "banda_inf": 51.9741,
-     "banda_sup": 58.9927
-    },
     {
      "fecha": "2026-06-30",
      "cierre": 52.7962,
@@ -12831,77 +12775,77 @@
      "media": 62.331,
      "banda_inf": 59.6281,
      "banda_sup": 65.0339
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 62.66,
+     "media": 62.367,
+     "banda_inf": 59.6667,
+     "banda_sup": 65.0673
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 62.82,
+     "media": 62.3975,
+     "banda_inf": 59.6913,
+     "banda_sup": 65.1037
+    },
+    {
+     "fecha": "2026-12-10",
+     "cierre": 61.79,
+     "media": 62.3185,
+     "banda_inf": 59.6383,
+     "banda_sup": 64.9987
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 58.82,
+     "media": 62.043,
+     "banda_inf": 59.1243,
+     "banda_sup": 64.9617
+    },
+    {
+     "fecha": "2026-12-14",
+     "cierre": 58.28,
+     "media": 61.709,
+     "banda_inf": 58.6754,
+     "banda_sup": 64.7426
+    },
+    {
+     "fecha": "2026-12-15",
+     "cierre": 56.96,
+     "media": 61.3725,
+     "banda_inf": 57.8405,
+     "banda_sup": 64.9045
+    },
+    {
+     "fecha": "2026-12-16",
+     "cierre": 57.19,
+     "media": 61.064,
+     "banda_inf": 57.2165,
+     "banda_sup": 64.9115
+    },
+    {
+     "fecha": "2026-12-17",
+     "cierre": 58.69,
+     "media": 60.934,
+     "banda_inf": 56.9525,
+     "banda_sup": 64.9155
     }
    ]
   },
   {
    "ticker": "XLV",
-   "n_observaciones": 4258,
-   "n_prueba": 4197,
-   "mae_modelo": 1.566582,
-   "rmse_modelo": 2.291215,
-   "mae_persistencia": 0.60788,
-   "rmse_persistencia": 0.945225,
-   "mejora_mae_pct": -157.7125,
-   "cobertura_banda": 0.811294,
-   "cobertura_banda_persistencia": 0.936621,
+   "n_observaciones": 4266,
+   "n_prueba": 4205,
+   "mae_modelo": 1.570594,
+   "rmse_modelo": 2.296305,
+   "mae_persistencia": 0.609425,
+   "rmse_persistencia": 0.947958,
+   "mejora_mae_pct": -157.7172,
+   "cobertura_banda": 0.811415,
+   "cobertura_banda_persistencia": 0.936742,
    "serie": [
-    {
-     "fecha": "2026-06-17",
-     "cierre": 149.4762,
-     "media": 149.4767,
-     "banda_inf": 144.4564,
-     "banda_sup": 154.4969
-    },
-    {
-     "fecha": "2026-06-18",
-     "cierre": 148.1769,
-     "media": 149.5893,
-     "banda_inf": 144.7968,
-     "banda_sup": 154.3817
-    },
-    {
-     "fecha": "2026-06-22",
-     "cierre": 149.4879,
-     "media": 149.7168,
-     "banda_inf": 145.0802,
-     "banda_sup": 154.3534
-    },
-    {
-     "fecha": "2026-06-23",
-     "cierre": 151.5998,
-     "media": 149.8636,
-     "banda_inf": 145.184,
-     "banda_sup": 154.5433
-    },
-    {
-     "fecha": "2026-06-24",
-     "cierre": 152.7654,
-     "media": 150.1372,
-     "banda_inf": 145.4507,
-     "banda_sup": 154.8237
-    },
-    {
-     "fecha": "2026-06-25",
-     "cierre": 155.0367,
-     "media": 150.5104,
-     "banda_inf": 145.5214,
-     "banda_sup": 155.4995
-    },
-    {
-     "fecha": "2026-06-26",
-     "cierre": 159.7287,
-     "media": 151.0146,
-     "banda_inf": 144.6335,
-     "banda_sup": 157.3958
-    },
-    {
-     "fecha": "2026-06-29",
-     "cierre": 160.1272,
-     "media": 151.6087,
-     "banda_inf": 144.2342,
-     "banda_sup": 158.9831
-    },
     {
      "fecha": "2026-06-30",
      "cierre": 158.0551,
@@ -13685,77 +13629,77 @@
      "media": 184.251,
      "banda_inf": 177.1038,
      "banda_sup": 191.3982
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 185.1,
+     "media": 184.0895,
+     "banda_inf": 177.1761,
+     "banda_sup": 191.0029
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 183.81,
+     "media": 183.836,
+     "banda_inf": 177.2813,
+     "banda_sup": 190.3907
+    },
+    {
+     "fecha": "2026-12-10",
+     "cierre": 179.64,
+     "media": 183.3705,
+     "banda_inf": 177.0154,
+     "banda_sup": 189.7256
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 179.46,
+     "media": 182.952,
+     "banda_inf": 176.7256,
+     "banda_sup": 189.1784
+    },
+    {
+     "fecha": "2026-12-14",
+     "cierre": 178.4,
+     "media": 182.4295,
+     "banda_inf": 176.525,
+     "banda_sup": 188.334
+    },
+    {
+     "fecha": "2026-12-15",
+     "cierre": 175.89,
+     "media": 181.83,
+     "banda_inf": 175.8269,
+     "banda_sup": 187.8331
+    },
+    {
+     "fecha": "2026-12-16",
+     "cierre": 176.34,
+     "media": 181.385,
+     "banda_inf": 175.1442,
+     "banda_sup": 187.6258
+    },
+    {
+     "fecha": "2026-12-17",
+     "cierre": 177.8,
+     "media": 181.2165,
+     "banda_inf": 174.7826,
+     "banda_sup": 187.6504
     }
    ]
   },
   {
    "ticker": "XLY",
-   "n_observaciones": 4258,
-   "n_prueba": 4197,
-   "mae_modelo": 1.417027,
-   "rmse_modelo": 2.208275,
-   "mae_persistencia": 0.531641,
-   "rmse_persistencia": 0.873306,
-   "mejora_mae_pct": -166.5385,
-   "cobertura_banda": 0.805099,
-   "cobertura_banda_persistencia": 0.940195,
+   "n_observaciones": 4266,
+   "n_prueba": 4205,
+   "mae_modelo": 1.420001,
+   "rmse_modelo": 2.21041,
+   "mae_persistencia": 0.532572,
+   "rmse_persistencia": 0.874379,
+   "mejora_mae_pct": -166.6308,
+   "cobertura_banda": 0.80547,
+   "cobertura_banda_persistencia": 0.940309,
    "serie": [
-    {
-     "fecha": "2026-06-17",
-     "cierre": 115.007,
-     "media": 117.2352,
-     "banda_inf": 112.8848,
-     "banda_sup": 121.5856
-    },
-    {
-     "fecha": "2026-06-18",
-     "cierre": 116.6701,
-     "media": 117.1963,
-     "banda_inf": 112.8403,
-     "banda_sup": 121.5523
-    },
-    {
-     "fecha": "2026-06-22",
-     "cierre": 114.6874,
-     "media": 117.0205,
-     "banda_inf": 112.5588,
-     "banda_sup": 121.4823
-    },
-    {
-     "fecha": "2026-06-23",
-     "cierre": 113.51,
-     "media": 116.7619,
-     "banda_inf": 112.1194,
-     "banda_sup": 121.4044
-    },
-    {
-     "fecha": "2026-06-24",
-     "cierre": 114.8171,
-     "media": 116.5553,
-     "banda_inf": 111.9531,
-     "banda_sup": 121.1575
-    },
-    {
-     "fecha": "2026-06-25",
-     "cierre": 113.1009,
-     "media": 116.1582,
-     "banda_inf": 111.8096,
-     "banda_sup": 120.5069
-    },
-    {
-     "fecha": "2026-06-26",
-     "cierre": 114.1187,
-     "media": 115.7867,
-     "banda_inf": 112.1292,
-     "banda_sup": 119.4442
-    },
-    {
-     "fecha": "2026-06-29",
-     "cierre": 116.8626,
-     "media": 115.6116,
-     "banda_inf": 112.5628,
-     "banda_sup": 118.6603
-    },
     {
      "fecha": "2026-06-30",
      "cierre": 117.0223,
@@ -14539,77 +14483,77 @@
      "media": 118.975,
      "banda_inf": 114.4768,
      "banda_sup": 123.4732
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 117.19,
+     "media": 118.784,
+     "banda_inf": 114.3234,
+     "banda_sup": 123.2446
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 116.71,
+     "media": 118.567,
+     "banda_inf": 114.1463,
+     "banda_sup": 122.9877
+    },
+    {
+     "fecha": "2026-12-10",
+     "cierre": 114.36,
+     "media": 118.2355,
+     "banda_inf": 113.6021,
+     "banda_sup": 122.8689
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 115.27,
+     "media": 117.976,
+     "banda_inf": 113.289,
+     "banda_sup": 122.663
+    },
+    {
+     "fecha": "2026-12-14",
+     "cierre": 115.43,
+     "media": 117.7485,
+     "banda_inf": 113.0311,
+     "banda_sup": 122.4659
+    },
+    {
+     "fecha": "2026-12-15",
+     "cierre": 113.66,
+     "media": 117.524,
+     "banda_inf": 112.4878,
+     "banda_sup": 122.5602
+    },
+    {
+     "fecha": "2026-12-16",
+     "cierre": 113.33,
+     "media": 117.3355,
+     "banda_inf": 111.9779,
+     "banda_sup": 122.6931
+    },
+    {
+     "fecha": "2026-12-17",
+     "cierre": 115.36,
+     "media": 117.1435,
+     "banda_inf": 111.7917,
+     "banda_sup": 122.4953
     }
    ]
   },
   {
    "ticker": "XLP",
-   "n_observaciones": 4258,
-   "n_prueba": 4197,
-   "mae_modelo": 0.773668,
-   "rmse_modelo": 1.116606,
-   "mae_persistencia": 0.301836,
-   "rmse_persistencia": 0.466192,
-   "mejora_mae_pct": -156.3207,
-   "cobertura_banda": 0.81725,
-   "cobertura_banda_persistencia": 0.939719,
+   "n_observaciones": 4266,
+   "n_prueba": 4205,
+   "mae_modelo": 0.776055,
+   "rmse_modelo": 1.120107,
+   "mae_persistencia": 0.302458,
+   "rmse_persistencia": 0.466935,
+   "mejora_mae_pct": -156.5827,
+   "cobertura_banda": 0.816409,
+   "cobertura_banda_persistencia": 0.939834,
    "serie": [
-    {
-     "fecha": "2026-06-17",
-     "cierre": 82.5604,
-     "media": 82.9023,
-     "banda_inf": 80.3223,
-     "banda_sup": 85.4822
-    },
-    {
-     "fecha": "2026-06-18",
-     "cierre": 82.1855,
-     "media": 82.7928,
-     "banda_inf": 80.2874,
-     "banda_sup": 85.2981
-    },
-    {
-     "fecha": "2026-06-22",
-     "cierre": 81.6431,
-     "media": 82.6985,
-     "banda_inf": 80.1692,
-     "banda_sup": 85.2279
-    },
-    {
-     "fecha": "2026-06-23",
-     "cierre": 83.173,
-     "media": 82.6739,
-     "banda_inf": 80.1733,
-     "banda_sup": 85.1746
-    },
-    {
-     "fecha": "2026-06-24",
-     "cierre": 83.8883,
-     "media": 82.7428,
-     "banda_inf": 80.1886,
-     "banda_sup": 85.297
-    },
-    {
-     "fecha": "2026-06-25",
-     "cierre": 83.3916,
-     "media": 82.7399,
-     "banda_inf": 80.1888,
-     "banda_sup": 85.2911
-    },
-    {
-     "fecha": "2026-06-26",
-     "cierre": 84.1565,
-     "media": 82.7828,
-     "banda_inf": 80.1675,
-     "banda_sup": 85.398
-    },
-    {
-     "fecha": "2026-06-29",
-     "cierre": 83.8187,
-     "media": 82.8837,
-     "banda_inf": 80.272,
-     "banda_sup": 85.4953
-    },
     {
      "fecha": "2026-06-30",
      "cierre": 82.5272,
@@ -15393,77 +15337,77 @@
      "media": 91.4875,
      "banda_inf": 89.8568,
      "banda_sup": 93.1182
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 91.98,
+     "media": 91.542,
+     "banda_inf": 89.922,
+     "banda_sup": 93.162
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 91.39,
+     "media": 91.56,
+     "banda_inf": 89.9553,
+     "banda_sup": 93.1647
+    },
+    {
+     "fecha": "2026-12-10",
+     "cierre": 89.91,
+     "media": 91.483,
+     "banda_inf": 89.7242,
+     "banda_sup": 93.2418
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 89.28,
+     "media": 91.394,
+     "banda_inf": 89.3948,
+     "banda_sup": 93.3932
+    },
+    {
+     "fecha": "2026-12-14",
+     "cierre": 89.05,
+     "media": 91.229,
+     "banda_inf": 89.0372,
+     "banda_sup": 93.4208
+    },
+    {
+     "fecha": "2026-12-15",
+     "cierre": 87.9,
+     "media": 90.994,
+     "banda_inf": 88.4595,
+     "banda_sup": 93.5285
+    },
+    {
+     "fecha": "2026-12-16",
+     "cierre": 87.72,
+     "media": 90.807,
+     "banda_inf": 87.9115,
+     "banda_sup": 93.7025
+    },
+    {
+     "fecha": "2026-12-17",
+     "cierre": 88.02,
+     "media": 90.649,
+     "banda_inf": 87.5169,
+     "banda_sup": 93.7811
     }
    ]
   },
   {
    "ticker": "XLI",
-   "n_observaciones": 4258,
-   "n_prueba": 4197,
-   "mae_modelo": 1.594201,
-   "rmse_modelo": 2.378567,
-   "mae_persistencia": 0.597235,
-   "rmse_persistencia": 0.946294,
-   "mejora_mae_pct": -166.9304,
-   "cobertura_banda": 0.816059,
-   "cobertura_banda_persistencia": 0.936145,
+   "n_observaciones": 4266,
+   "n_prueba": 4205,
+   "mae_modelo": 1.596991,
+   "rmse_modelo": 2.381367,
+   "mae_persistencia": 0.600363,
+   "rmse_persistencia": 0.953636,
+   "mejora_mae_pct": -166.0043,
+   "cobertura_banda": 0.816409,
+   "cobertura_banda_persistencia": 0.936029,
    "serie": [
-    {
-     "fecha": "2026-06-17",
-     "cierre": 178.679,
-     "media": 173.5002,
-     "banda_inf": 168.0882,
-     "banda_sup": 178.9121
-    },
-    {
-     "fecha": "2026-06-18",
-     "cierre": 179.9823,
-     "media": 174.0066,
-     "banda_inf": 168.1749,
-     "banda_sup": 179.8383
-    },
-    {
-     "fecha": "2026-06-22",
-     "cierre": 181.3127,
-     "media": 174.5894,
-     "banda_inf": 168.3014,
-     "banda_sup": 180.8775
-    },
-    {
-     "fecha": "2026-06-23",
-     "cierre": 177.6725,
-     "media": 174.9286,
-     "banda_inf": 168.7446,
-     "banda_sup": 181.1126
-    },
-    {
-     "fecha": "2026-06-24",
-     "cierre": 179.727,
-     "media": 175.2446,
-     "banda_inf": 168.7652,
-     "banda_sup": 181.7241
-    },
-    {
-     "fecha": "2026-06-25",
-     "cierre": 183.6265,
-     "media": 175.7557,
-     "banda_inf": 168.3858,
-     "banda_sup": 183.1255
-    },
-    {
-     "fecha": "2026-06-26",
-     "cierre": 180.7143,
-     "media": 176.1459,
-     "banda_inf": 168.596,
-     "banda_sup": 183.6959
-    },
-    {
-     "fecha": "2026-06-29",
-     "cierre": 182.2701,
-     "media": 176.6473,
-     "banda_inf": 168.8724,
-     "banda_sup": 184.4222
-    },
     {
      "fecha": "2026-06-30",
      "cierre": 184.7335,
@@ -16247,77 +16191,77 @@
      "media": 166.4955,
      "banda_inf": 158.5313,
      "banda_sup": 174.4597
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 166.77,
+     "media": 166.3895,
+     "banda_inf": 158.4995,
+     "banda_sup": 174.2795
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 168.58,
+     "media": 166.382,
+     "banda_inf": 158.5006,
+     "banda_sup": 174.2634
+    },
+    {
+     "fecha": "2026-12-10",
+     "cierre": 162.46,
+     "media": 165.9565,
+     "banda_inf": 158.1939,
+     "banda_sup": 173.7191
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 163.53,
+     "media": 165.661,
+     "banda_inf": 158.002,
+     "banda_sup": 173.32
+    },
+    {
+     "fecha": "2026-12-14",
+     "cierre": 162.15,
+     "media": 165.3295,
+     "banda_inf": 157.6653,
+     "banda_sup": 172.9937
+    },
+    {
+     "fecha": "2026-12-15",
+     "cierre": 159.19,
+     "media": 165.006,
+     "banda_inf": 156.8919,
+     "banda_sup": 173.1201
+    },
+    {
+     "fecha": "2026-12-16",
+     "cierre": 160.12,
+     "media": 164.7745,
+     "banda_inf": 156.3849,
+     "banda_sup": 173.1641
+    },
+    {
+     "fecha": "2026-12-17",
+     "cierre": 163.64,
+     "media": 164.7235,
+     "banda_inf": 156.3193,
+     "banda_sup": 173.1277
     }
    ]
   },
   {
    "ticker": "XLU",
-   "n_observaciones": 4258,
-   "n_prueba": 4197,
-   "mae_modelo": 0.467207,
-   "rmse_modelo": 0.695477,
-   "mae_persistencia": 0.178549,
-   "rmse_persistencia": 0.276774,
-   "mejora_mae_pct": -161.6691,
-   "cobertura_banda": 0.818442,
-   "cobertura_banda_persistencia": 0.947105,
+   "n_observaciones": 4266,
+   "n_prueba": 4205,
+   "mae_modelo": 0.468218,
+   "rmse_modelo": 0.696798,
+   "mae_persistencia": 0.179108,
+   "rmse_persistencia": 0.277715,
+   "mejora_mae_pct": -161.4171,
+   "cobertura_banda": 0.818074,
+   "cobertura_banda_persistencia": 0.94673,
    "serie": [
-    {
-     "fecha": "2026-06-17",
-     "cierre": 43.8554,
-     "media": 43.7824,
-     "banda_inf": 42.6011,
-     "banda_sup": 44.9638
-    },
-    {
-     "fecha": "2026-06-18",
-     "cierre": 44.1514,
-     "media": 43.7948,
-     "banda_inf": 42.6035,
-     "banda_sup": 44.9861
-    },
-    {
-     "fecha": "2026-06-22",
-     "cierre": 44.3936,
-     "media": 43.795,
-     "banda_inf": 42.6032,
-     "banda_sup": 44.9869
-    },
-    {
-     "fecha": "2026-06-23",
-     "cierre": 44.741,
-     "media": 43.7954,
-     "banda_inf": 42.6024,
-     "banda_sup": 44.9885
-    },
-    {
-     "fecha": "2026-06-24",
-     "cierre": 45.2076,
-     "media": 43.8201,
-     "banda_inf": 42.5351,
-     "banda_sup": 45.1051
-    },
-    {
-     "fecha": "2026-06-25",
-     "cierre": 45.5153,
-     "media": 43.8696,
-     "banda_inf": 42.4148,
-     "banda_sup": 45.3244
-    },
-    {
-     "fecha": "2026-06-26",
-     "cierre": 45.8628,
-     "media": 43.9616,
-     "banda_inf": 42.2667,
-     "banda_sup": 45.6564
-    },
-    {
-     "fecha": "2026-06-29",
-     "cierre": 45.6841,
-     "media": 44.055,
-     "banda_inf": 42.2038,
-     "banda_sup": 45.9061
-    },
     {
      "fecha": "2026-06-30",
      "cierre": 45.0091,
@@ -17101,77 +17045,77 @@
      "media": 43.7605,
      "banda_inf": 42.8215,
      "banda_sup": 44.6995
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 43.72,
+     "media": 43.757,
+     "banda_inf": 42.8179,
+     "banda_sup": 44.6961
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 43.72,
+     "media": 43.7565,
+     "banda_inf": 42.8174,
+     "banda_sup": 44.6956
+    },
+    {
+     "fecha": "2026-12-10",
+     "cierre": 42.88,
+     "media": 43.7095,
+     "banda_inf": 42.6966,
+     "banda_sup": 44.7224
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 41.81,
+     "media": 43.6095,
+     "banda_inf": 42.3035,
+     "banda_sup": 44.9155
+    },
+    {
+     "fecha": "2026-12-14",
+     "cierre": 42.15,
+     "media": 43.515,
+     "banda_inf": 42.0801,
+     "banda_sup": 44.9499
+    },
+    {
+     "fecha": "2026-12-15",
+     "cierre": 41.89,
+     "media": 43.4035,
+     "banda_inf": 41.8338,
+     "banda_sup": 44.9732
+    },
+    {
+     "fecha": "2026-12-16",
+     "cierre": 41.96,
+     "media": 43.3305,
+     "banda_inf": 41.6395,
+     "banda_sup": 45.0215
+    },
+    {
+     "fecha": "2026-12-17",
+     "cierre": 42.72,
+     "media": 43.289,
+     "banda_inf": 41.581,
+     "banda_sup": 44.997
     }
    ]
   },
   {
    "ticker": "XLB",
-   "n_observaciones": 4258,
-   "n_prueba": 4197,
-   "mae_modelo": 0.644344,
-   "rmse_modelo": 0.905109,
-   "mae_persistencia": 0.243276,
-   "rmse_persistencia": 0.353647,
-   "mejora_mae_pct": -164.8607,
-   "cobertura_banda": 0.819633,
-   "cobertura_banda_persistencia": 0.944246,
+   "n_observaciones": 4266,
+   "n_prueba": 4205,
+   "mae_modelo": 0.646249,
+   "rmse_modelo": 0.907923,
+   "mae_persistencia": 0.2442,
+   "rmse_persistencia": 0.355651,
+   "mejora_mae_pct": -164.6391,
+   "cobertura_banda": 0.819501,
+   "cobertura_banda_persistencia": 0.944114,
    "serie": [
-    {
-     "fecha": "2026-06-17",
-     "cierre": 51.5888,
-     "media": 50.6764,
-     "banda_inf": 48.9549,
-     "banda_sup": 52.3979
-    },
-    {
-     "fecha": "2026-06-18",
-     "cierre": 51.3805,
-     "media": 50.7801,
-     "banda_inf": 49.1537,
-     "banda_sup": 52.4064
-    },
-    {
-     "fecha": "2026-06-22",
-     "cierre": 51.3835,
-     "media": 50.869,
-     "banda_inf": 49.3164,
-     "banda_sup": 52.4215
-    },
-    {
-     "fecha": "2026-06-23",
-     "cierre": 50.637,
-     "media": 50.9072,
-     "banda_inf": 49.4182,
-     "banda_sup": 52.3961
-    },
-    {
-     "fecha": "2026-06-24",
-     "cierre": 50.9256,
-     "media": 50.9251,
-     "banda_inf": 49.4443,
-     "banda_sup": 52.4058
-    },
-    {
-     "fecha": "2026-06-25",
-     "cierre": 51.6025,
-     "media": 50.9674,
-     "banda_inf": 49.4603,
-     "banda_sup": 52.4746
-    },
-    {
-     "fecha": "2026-06-26",
-     "cierre": 51.3636,
-     "media": 50.9889,
-     "banda_inf": 49.472,
-     "banda_sup": 52.5057
-    },
-    {
-     "fecha": "2026-06-29",
-     "cierre": 50.4279,
-     "media": 50.974,
-     "banda_inf": 49.4413,
-     "banda_sup": 52.5066
-    },
     {
      "fecha": "2026-06-30",
      "cierre": 50.5972,
@@ -17955,77 +17899,77 @@
      "media": 51.4475,
      "banda_inf": 49.0004,
      "banda_sup": 53.8946
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 51.13,
+     "media": 51.357,
+     "banda_inf": 49.0054,
+     "banda_sup": 53.7086
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 51.78,
+     "media": 51.3035,
+     "banda_inf": 49.0433,
+     "banda_sup": 53.5637
+    },
+    {
+     "fecha": "2026-12-10",
+     "cierre": 49.75,
+     "media": 51.14,
+     "banda_inf": 48.9275,
+     "banda_sup": 53.3525
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 49.86,
+     "media": 51.016,
+     "banda_inf": 48.8084,
+     "banda_sup": 53.2236
+    },
+    {
+     "fecha": "2026-12-14",
+     "cierre": 49.1,
+     "media": 50.8595,
+     "banda_inf": 48.5759,
+     "banda_sup": 53.1431
+    },
+    {
+     "fecha": "2026-12-15",
+     "cierre": 48.0,
+     "media": 50.686,
+     "banda_inf": 48.1062,
+     "banda_sup": 53.2658
+    },
+    {
+     "fecha": "2026-12-16",
+     "cierre": 47.94,
+     "media": 50.541,
+     "banda_inf": 47.6994,
+     "banda_sup": 53.3826
+    },
+    {
+     "fecha": "2026-12-17",
+     "cierre": 48.47,
+     "media": 50.4415,
+     "banda_inf": 47.4597,
+     "banda_sup": 53.4233
     }
    ]
   },
   {
    "ticker": "XLRE",
-   "n_observaciones": 2807,
-   "n_prueba": 2746,
-   "mae_modelo": 0.726405,
-   "rmse_modelo": 1.026163,
-   "mae_persistencia": 0.276331,
-   "rmse_persistencia": 0.399973,
-   "mejora_mae_pct": -162.8751,
-   "cobertura_banda": 0.822287,
-   "cobertura_banda_persistencia": 0.946468,
+   "n_observaciones": 2815,
+   "n_prueba": 2754,
+   "mae_modelo": 0.725104,
+   "rmse_modelo": 1.024813,
+   "mae_persistencia": 0.276269,
+   "rmse_persistencia": 0.399859,
+   "mejora_mae_pct": -162.463,
+   "cobertura_banda": 0.822803,
+   "cobertura_banda_persistencia": 0.94626,
    "serie": [
-    {
-     "fecha": "2026-06-17",
-     "cierre": 43.2242,
-     "media": 43.6926,
-     "banda_inf": 42.5872,
-     "banda_sup": 44.798
-    },
-    {
-     "fecha": "2026-06-18",
-     "cierre": 43.1161,
-     "media": 43.6646,
-     "banda_inf": 42.5309,
-     "banda_sup": 44.7983
-    },
-    {
-     "fecha": "2026-06-22",
-     "cierre": 43.6526,
-     "media": 43.66,
-     "banda_inf": 42.5269,
-     "banda_sup": 44.793
-    },
-    {
-     "fecha": "2026-06-23",
-     "cierre": 44.2674,
-     "media": 43.6831,
-     "banda_inf": 42.5207,
-     "banda_sup": 44.8456
-    },
-    {
-     "fecha": "2026-06-24",
-     "cierre": 44.1385,
-     "media": 43.6925,
-     "banda_inf": 42.5186,
-     "banda_sup": 44.8664
-    },
-    {
-     "fecha": "2026-06-25",
-     "cierre": 44.2178,
-     "media": 43.7097,
-     "banda_inf": 42.5158,
-     "banda_sup": 44.9037
-    },
-    {
-     "fecha": "2026-06-26",
-     "cierre": 44.8624,
-     "media": 43.77,
-     "banda_inf": 42.4753,
-     "banda_sup": 45.0647
-    },
-    {
-     "fecha": "2026-06-29",
-     "cierre": 44.545,
-     "media": 43.8351,
-     "banda_inf": 42.5221,
-     "banda_sup": 45.1481
-    },
     {
      "fecha": "2026-06-30",
      "cierre": 43.6625,
@@ -18809,77 +18753,77 @@
      "media": 43.859,
      "banda_inf": 42.6744,
      "banda_sup": 45.0436
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 44.07,
+     "media": 43.8305,
+     "banda_inf": 42.6961,
+     "banda_sup": 44.9649
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 44.2,
+     "media": 43.8115,
+     "banda_inf": 42.7158,
+     "banda_sup": 44.9072
+    },
+    {
+     "fecha": "2026-12-10",
+     "cierre": 43.37,
+     "media": 43.7505,
+     "banda_inf": 42.7001,
+     "banda_sup": 44.8009
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 43.57,
+     "media": 43.711,
+     "banda_inf": 42.6964,
+     "banda_sup": 44.7256
+    },
+    {
+     "fecha": "2026-12-14",
+     "cierre": 43.54,
+     "media": 43.6695,
+     "banda_inf": 42.6992,
+     "banda_sup": 44.6398
+    },
+    {
+     "fecha": "2026-12-15",
+     "cierre": 43.51,
+     "media": 43.6325,
+     "banda_inf": 42.6978,
+     "banda_sup": 44.5672
+    },
+    {
+     "fecha": "2026-12-16",
+     "cierre": 43.76,
+     "media": 43.641,
+     "banda_inf": 42.7049,
+     "banda_sup": 44.5771
+    },
+    {
+     "fecha": "2026-12-17",
+     "cierre": 44.21,
+     "media": 43.6705,
+     "banda_inf": 42.7023,
+     "banda_sup": 44.6387
     }
    ]
   },
   {
    "ticker": "XLC",
-   "n_observaciones": 2129,
-   "n_prueba": 2068,
-   "mae_modelo": 1.721222,
-   "rmse_modelo": 2.212087,
-   "mae_persistencia": 0.667972,
-   "rmse_persistencia": 0.924621,
-   "mejora_mae_pct": -157.679,
-   "cobertura_banda": 0.822534,
-   "cobertura_banda_persistencia": 0.939555,
+   "n_observaciones": 2137,
+   "n_prueba": 2076,
+   "mae_modelo": 1.724752,
+   "rmse_modelo": 2.215787,
+   "mae_persistencia": 0.671,
+   "rmse_persistencia": 0.928113,
+   "mejora_mae_pct": -157.0421,
+   "cobertura_banda": 0.823218,
+   "cobertura_banda_persistencia": 0.939788,
    "serie": [
-    {
-     "fecha": "2026-06-17",
-     "cierre": 108.5589,
-     "media": 112.7804,
-     "banda_inf": 108.4027,
-     "banda_sup": 117.1582
-    },
-    {
-     "fecha": "2026-06-18",
-     "cierre": 108.8074,
-     "media": 112.4499,
-     "banda_inf": 107.923,
-     "banda_sup": 116.9768
-    },
-    {
-     "fecha": "2026-06-22",
-     "cierre": 106.509,
-     "media": 112.0044,
-     "banda_inf": 107.0049,
-     "banda_sup": 117.004
-    },
-    {
-     "fecha": "2026-06-23",
-     "cierre": 106.9176,
-     "media": 111.6112,
-     "banda_inf": 106.3189,
-     "banda_sup": 116.9035
-    },
-    {
-     "fecha": "2026-06-24",
-     "cierre": 106.19,
-     "media": 111.1771,
-     "banda_inf": 105.6087,
-     "banda_sup": 116.7455
-    },
-    {
-     "fecha": "2026-06-25",
-     "cierre": 105.2332,
-     "media": 110.6599,
-     "banda_inf": 104.904,
-     "banda_sup": 116.4158
-    },
-    {
-     "fecha": "2026-06-26",
-     "cierre": 105.8312,
-     "media": 110.1522,
-     "banda_inf": 104.5762,
-     "banda_sup": 115.7282
-    },
-    {
-     "fecha": "2026-06-29",
-     "cierre": 107.5256,
-     "media": 109.778,
-     "banda_inf": 104.5636,
-     "banda_sup": 114.9923
-    },
     {
      "fecha": "2026-06-30",
      "cierre": 106.7781,
@@ -18947,7 +18891,7 @@
      "fecha": "2026-07-14",
      "cierre": 111.0839,
      "media": 108.8747,
-     "banda_inf": 104.8097,
+     "banda_inf": 104.8096,
      "banda_sup": 112.9397
     },
     {
@@ -19663,77 +19607,77 @@
      "media": 106.931,
      "banda_inf": 101.5632,
      "banda_sup": 112.2988
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 111.77,
+     "media": 107.1515,
+     "banda_inf": 101.3839,
+     "banda_sup": 112.9191
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 111.34,
+     "media": 107.3305,
+     "banda_inf": 101.2831,
+     "banda_sup": 113.3779
+    },
+    {
+     "fecha": "2026-12-10",
+     "cierre": 109.53,
+     "media": 107.377,
+     "banda_inf": 101.2772,
+     "banda_sup": 113.4768
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 110.98,
+     "media": 107.548,
+     "banda_inf": 101.2488,
+     "banda_sup": 113.8472
+    },
+    {
+     "fecha": "2026-12-14",
+     "cierre": 108.85,
+     "media": 107.556,
+     "banda_inf": 101.2506,
+     "banda_sup": 113.8614
+    },
+    {
+     "fecha": "2026-12-15",
+     "cierre": 108.01,
+     "media": 107.6155,
+     "banda_inf": 101.3165,
+     "banda_sup": 113.9145
+    },
+    {
+     "fecha": "2026-12-16",
+     "cierre": 108.8,
+     "media": 107.7925,
+     "banda_inf": 101.5697,
+     "banda_sup": 114.0153
+    },
+    {
+     "fecha": "2026-12-17",
+     "cierre": 111.12,
+     "media": 108.0695,
+     "banda_inf": 101.7726,
+     "banda_sup": 114.3664
     }
    ]
   },
   {
    "ticker": "SPY",
-   "n_observaciones": 4258,
-   "n_prueba": 4197,
-   "mae_modelo": 5.721806,
-   "rmse_modelo": 8.635802,
-   "mae_persistencia": 2.112828,
-   "rmse_persistencia": 3.588102,
-   "mejora_mae_pct": -170.8127,
-   "cobertura_banda": 0.818203,
-   "cobertura_banda_persistencia": 0.937098,
+   "n_observaciones": 4266,
+   "n_prueba": 4205,
+   "mae_modelo": 5.747202,
+   "rmse_modelo": 8.68078,
+   "mae_persistencia": 2.126392,
+   "rmse_persistencia": 3.623996,
+   "mejora_mae_pct": -170.2795,
+   "cobertura_banda": 0.818312,
+   "cobertura_banda_persistencia": 0.937218,
    "serie": [
-    {
-     "fecha": "2026-06-17",
-     "cierre": 737.2253,
-     "media": 743.0389,
-     "banda_inf": 725.2057,
-     "banda_sup": 760.8721
-    },
-    {
-     "fecha": "2026-06-18",
-     "cierre": 744.8903,
-     "media": 743.4077,
-     "banda_inf": 725.7425,
-     "banda_sup": 761.0729
-    },
-    {
-     "fecha": "2026-06-22",
-     "cierre": 742.5461,
-     "media": 743.5862,
-     "banda_inf": 726.0319,
-     "banda_sup": 761.1405
-    },
-    {
-     "fecha": "2026-06-23",
-     "cierre": 731.7629,
-     "media": 743.0803,
-     "banda_inf": 724.7907,
-     "banda_sup": 761.3698
-    },
-    {
-     "fecha": "2026-06-24",
-     "cierre": 731.4237,
-     "media": 742.3111,
-     "banda_inf": 723.4289,
-     "banda_sup": 761.1933
-    },
-    {
-     "fecha": "2026-06-25",
-     "cierre": 732.4811,
-     "media": 741.6013,
-     "banda_inf": 722.365,
-     "banda_sup": 760.8376
-    },
-    {
-     "fecha": "2026-06-26",
-     "cierre": 727.1843,
-     "media": 740.4207,
-     "banda_inf": 720.6946,
-     "banda_sup": 760.1468
-    },
-    {
-     "fecha": "2026-06-29",
-     "cierre": 739.1645,
-     "media": 739.7455,
-     "banda_inf": 720.8348,
-     "banda_sup": 758.6563
-    },
     {
      "fecha": "2026-06-30",
      "cierre": 744.9202,
@@ -20517,77 +20461,77 @@
      "media": 733.375,
      "banda_inf": 700.1419,
      "banda_sup": 766.6081
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 724.36,
+     "media": 731.9585,
+     "banda_inf": 699.7397,
+     "banda_sup": 764.1773
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 724.75,
+     "media": 730.7,
+     "banda_inf": 699.4337,
+     "banda_sup": 761.9663
+    },
+    {
+     "fecha": "2026-12-10",
+     "cierre": 703.5,
+     "media": 727.8845,
+     "banda_inf": 697.4811,
+     "banda_sup": 758.2879
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 705.29,
+     "media": 725.293,
+     "banda_inf": 696.5065,
+     "banda_sup": 754.0795
+    },
+    {
+     "fecha": "2026-12-14",
+     "cierre": 697.43,
+     "media": 722.446,
+     "banda_inf": 694.4743,
+     "banda_sup": 750.4177
+    },
+    {
+     "fecha": "2026-12-15",
+     "cierre": 688.57,
+     "media": 719.877,
+     "banda_inf": 689.4754,
+     "banda_sup": 750.2786
+    },
+    {
+     "fecha": "2026-12-16",
+     "cierre": 696.15,
+     "media": 718.0625,
+     "banda_inf": 686.5647,
+     "banda_sup": 749.5603
+    },
+    {
+     "fecha": "2026-12-17",
+     "cierre": 719.14,
+     "media": 717.5095,
+     "banda_inf": 686.4989,
+     "banda_sup": 748.5201
     }
    ]
   },
   {
    "ticker": "QQQ",
-   "n_observaciones": 4258,
-   "n_prueba": 4197,
-   "mae_modelo": 6.033157,
-   "rmse_modelo": 9.852138,
-   "mae_persistencia": 2.241221,
-   "rmse_persistencia": 4.100297,
-   "mejora_mae_pct": -169.1906,
-   "cobertura_banda": 0.81177,
-   "cobertura_banda_persistencia": 0.938766,
+   "n_observaciones": 4266,
+   "n_prueba": 4205,
+   "mae_modelo": 6.050696,
+   "rmse_modelo": 9.869977,
+   "mae_persistencia": 2.25919,
+   "rmse_persistencia": 4.143241,
+   "mejora_mae_pct": -167.8258,
+   "cobertura_banda": 0.812128,
+   "cobertura_banda_persistencia": 0.938882,
    "serie": [
-    {
-     "fecha": "2026-06-17",
-     "cierre": 720.9656,
-     "media": 723.9512,
-     "banda_inf": 694.9197,
-     "banda_sup": 752.9827
-    },
-    {
-     "fecha": "2026-06-18",
-     "cierre": 739.0369,
-     "media": 725.3218,
-     "banda_inf": 696.1594,
-     "banda_sup": 754.4842
-    },
-    {
-     "fecha": "2026-06-22",
-     "cierre": 737.1818,
-     "media": 726.5317,
-     "banda_inf": 697.5098,
-     "banda_sup": 755.5536
-    },
-    {
-     "fecha": "2026-06-23",
-     "cierre": 712.9072,
-     "media": 726.3768,
-     "banda_inf": 697.0998,
-     "banda_sup": 755.6538
-    },
-    {
-     "fecha": "2026-06-24",
-     "cierre": 709.8803,
-     "media": 725.4348,
-     "banda_inf": 695.3197,
-     "banda_sup": 755.55
-    },
-    {
-     "fecha": "2026-06-25",
-     "cierre": 715.6343,
-     "media": 724.822,
-     "banda_inf": 694.4341,
-     "banda_sup": 755.2099
-    },
-    {
-     "fecha": "2026-06-26",
-     "cierre": 705.7846,
-     "media": 723.4099,
-     "banda_inf": 692.2493,
-     "banda_sup": 754.5705
-    },
-    {
-     "fecha": "2026-06-29",
-     "cierre": 723.3263,
-     "media": 722.7396,
-     "banda_inf": 692.1832,
-     "banda_sup": 753.296
-    },
     {
      "fecha": "2026-06-30",
      "cierre": 735.6335,
@@ -20634,7 +20578,7 @@
      "fecha": "2026-07-09",
      "cierre": 722.5272,
      "media": 719.9456,
-     "banda_inf": 695.6076,
+     "banda_inf": 695.6077,
      "banda_sup": 744.2835
     },
     {
@@ -21371,860 +21315,916 @@
      "media": 659.1725,
      "banda_inf": 620.4989,
      "banda_sup": 697.8461
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 649.73,
+     "media": 657.6915,
+     "banda_inf": 619.9652,
+     "banda_sup": 695.4178
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 653.69,
+     "media": 656.638,
+     "banda_inf": 619.7087,
+     "banda_sup": 693.5673
+    },
+    {
+     "fecha": "2026-12-10",
+     "cierre": 632.6,
+     "media": 653.749,
+     "banda_inf": 618.8456,
+     "banda_sup": 688.6524
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 640.57,
+     "media": 651.369,
+     "banda_inf": 619.8513,
+     "banda_sup": 682.8867
+    },
+    {
+     "fecha": "2026-12-14",
+     "cierre": 631.8,
+     "media": 648.9645,
+     "banda_inf": 619.23,
+     "banda_sup": 678.699
+    },
+    {
+     "fecha": "2026-12-15",
+     "cierre": 626.53,
+     "media": 647.2035,
+     "banda_inf": 616.5489,
+     "banda_sup": 677.8581
+    },
+    {
+     "fecha": "2026-12-16",
+     "cierre": 638.94,
+     "media": 646.303,
+     "banda_inf": 615.7888,
+     "banda_sup": 676.8172
+    },
+    {
+     "fecha": "2026-12-17",
+     "cierre": 667.39,
+     "media": 646.697,
+     "banda_inf": 615.3195,
+     "banda_sup": 678.0745
     }
    ]
   },
   {
    "ticker": "EPU",
-   "n_observaciones": 4258,
-   "n_prueba": 4197,
-   "mae_modelo": 1.000283,
-   "rmse_modelo": 1.528691,
-   "mae_persistencia": 0.336208,
-   "rmse_persistencia": 0.571436,
-   "mejora_mae_pct": -197.5192,
-   "cobertura_banda": 0.789373,
-   "cobertura_banda_persistencia": 0.933524,
+   "n_observaciones": 4266,
+   "n_prueba": 4205,
+   "mae_modelo": 0.993373,
+   "rmse_modelo": 1.517088,
+   "mae_persistencia": 0.335255,
+   "rmse_persistencia": 0.57087,
+   "mejora_mae_pct": -196.3038,
+   "cobertura_banda": 0.789774,
+   "cobertura_banda_persistencia": 0.93365,
    "serie": [
     {
-     "fecha": "2026-06-17",
-     "cierre": 88.88,
-     "media": 83.2333,
-     "banda_inf": 76.9934,
-     "banda_sup": 89.4732
-    },
-    {
-     "fecha": "2026-06-18",
-     "cierre": 87.83,
-     "media": 83.5899,
-     "banda_inf": 77.1581,
-     "banda_sup": 90.0217
-    },
-    {
-     "fecha": "2026-06-22",
-     "cierre": 87.61,
-     "media": 83.8627,
-     "banda_inf": 77.2378,
-     "banda_sup": 90.4877
-    },
-    {
-     "fecha": "2026-06-23",
-     "cierre": 84.37,
-     "media": 84.0183,
-     "banda_inf": 77.5,
-     "banda_sup": 90.5366
-    },
-    {
-     "fecha": "2026-06-24",
-     "cierre": 82.93,
-     "media": 83.9341,
-     "banda_inf": 77.4053,
-     "banda_sup": 90.463
-    },
-    {
-     "fecha": "2026-06-25",
-     "cierre": 82.81,
-     "media": 83.9094,
-     "banda_inf": 77.3674,
-     "banda_sup": 90.4514
-    },
-    {
-     "fecha": "2026-06-26",
-     "cierre": 83.4,
-     "media": 83.894,
-     "banda_inf": 77.3488,
-     "banda_sup": 90.4392
-    },
-    {
-     "fecha": "2026-06-29",
-     "cierre": 82.46,
-     "media": 83.7981,
-     "banda_inf": 77.2279,
-     "banda_sup": 90.3684
-    },
-    {
      "fecha": "2026-06-30",
-     "cierre": 83.5,
-     "media": 83.7489,
-     "banda_inf": 77.1852,
-     "banda_sup": 90.3125
+     "cierre": 82.8023,
+     "media": 83.049,
+     "banda_inf": 76.5403,
+     "banda_sup": 89.5578
     },
     {
      "fecha": "2026-07-01",
-     "cierre": 82.76,
-     "media": 83.6479,
-     "banda_inf": 77.0886,
-     "banda_sup": 90.2071
+     "cierre": 82.0685,
+     "media": 82.9489,
+     "banda_inf": 76.4445,
+     "banda_sup": 89.4533
     },
     {
      "fecha": "2026-07-02",
-     "cierre": 84.13,
-     "media": 83.7245,
-     "banda_inf": 77.1804,
-     "banda_sup": 90.2686
+     "cierre": 83.427,
+     "media": 83.0249,
+     "banda_inf": 76.5355,
+     "banda_sup": 89.5143
     },
     {
      "fecha": "2026-07-06",
-     "cierre": 85.28,
-     "media": 83.8656,
-     "banda_inf": 77.3151,
-     "banda_sup": 90.4161
+     "cierre": 84.5674,
+     "media": 83.1648,
+     "banda_inf": 76.669,
+     "banda_sup": 89.6606
     },
     {
      "fecha": "2026-07-07",
-     "cierre": 83.45,
-     "media": 84.1739,
-     "banda_inf": 78.3515,
-     "banda_sup": 89.9963
+     "cierre": 82.7527,
+     "media": 83.4705,
+     "banda_inf": 77.6968,
+     "banda_sup": 89.2443
     },
     {
      "fecha": "2026-07-08",
-     "cierre": 82.42,
-     "media": 84.4494,
-     "banda_inf": 79.5852,
-     "banda_sup": 89.3136
+     "cierre": 81.7313,
+     "media": 83.7437,
+     "banda_inf": 78.9201,
+     "banda_sup": 88.5672
     },
     {
      "fecha": "2026-07-09",
-     "cierre": 85.63,
-     "media": 84.6729,
-     "banda_inf": 80.0279,
-     "banda_sup": 89.3178
+     "cierre": 84.9145,
+     "media": 83.9653,
+     "banda_inf": 79.3592,
+     "banda_sup": 88.5715
     },
     {
      "fecha": "2026-07-10",
-     "cierre": 86.36,
-     "media": 84.9973,
-     "banda_inf": 80.8605,
-     "banda_sup": 89.1341
+     "cierre": 85.6384,
+     "media": 84.287,
+     "banda_inf": 80.1848,
+     "banda_sup": 88.3893
     },
     {
      "fecha": "2026-07-13",
-     "cierre": 85.21,
-     "media": 85.0404,
-     "banda_inf": 80.9136,
-     "banda_sup": 89.1672
+     "cierre": 84.498,
+     "media": 84.3298,
+     "banda_inf": 80.2375,
+     "banda_sup": 88.4221
     },
     {
      "fecha": "2026-07-14",
-     "cierre": 86.76,
-     "media": 85.0715,
-     "banda_inf": 80.9029,
-     "banda_sup": 89.2401
+     "cierre": 86.035,
+     "media": 84.3606,
+     "banda_inf": 80.2269,
+     "banda_sup": 88.4944
     },
     {
      "fecha": "2026-07-15",
-     "cierre": 86.7,
-     "media": 85.03,
-     "banda_inf": 80.9444,
-     "banda_sup": 89.1156
+     "cierre": 85.9755,
+     "media": 84.3195,
+     "banda_inf": 80.2681,
+     "banda_sup": 88.3709
     },
     {
      "fecha": "2026-07-16",
-     "cierre": 84.53,
-     "media": 84.851,
-     "banda_inf": 81.0148,
-     "banda_sup": 88.6872
+     "cierre": 83.8237,
+     "media": 84.142,
+     "banda_inf": 80.3379,
+     "banda_sup": 87.9461
     },
     {
      "fecha": "2026-07-17",
-     "cierre": 84.51,
-     "media": 84.6325,
-     "banda_inf": 81.2706,
-     "banda_sup": 87.9944
+     "cierre": 83.8038,
+     "media": 83.9253,
+     "banda_inf": 80.5916,
+     "banda_sup": 87.2591
     },
     {
      "fecha": "2026-07-20",
-     "cierre": 84.52,
-     "media": 84.467,
-     "banda_inf": 81.4421,
-     "banda_sup": 87.4919
+     "cierre": 83.8137,
+     "media": 83.7612,
+     "banda_inf": 80.7615,
+     "banda_sup": 86.7608
     },
     {
      "fecha": "2026-07-21",
-     "cierre": 87.13,
-     "media": 84.443,
-     "banda_inf": 81.512,
-     "banda_sup": 87.374
+     "cierre": 86.4019,
+     "media": 83.7374,
+     "banda_inf": 80.8309,
+     "banda_sup": 86.6438
     },
     {
      "fecha": "2026-07-22",
-     "cierre": 88.16,
-     "media": 84.6325,
-     "banda_inf": 81.2845,
-     "banda_sup": 87.9805
+     "cierre": 87.4233,
+     "media": 83.9253,
+     "banda_inf": 80.6053,
+     "banda_sup": 87.2453
     },
     {
      "fecha": "2026-07-23",
-     "cierre": 85.68,
-     "media": 84.77,
-     "banda_inf": 81.4877,
-     "banda_sup": 88.0523
+     "cierre": 84.9641,
+     "media": 84.0617,
+     "banda_inf": 80.8069,
+     "banda_sup": 87.3165
     },
     {
      "fecha": "2026-07-24",
-     "cierre": 85.5,
-     "media": 84.9045,
-     "banda_inf": 81.736,
-     "banda_sup": 88.073
+     "cierre": 84.7856,
+     "media": 84.195,
+     "banda_inf": 81.0531,
+     "banda_sup": 87.337
     },
     {
      "fecha": "2026-07-27",
-     "cierre": 85.47,
-     "media": 85.008,
-     "banda_inf": 81.9084,
-     "banda_sup": 88.1076
+     "cierre": 84.7558,
+     "media": 84.2977,
+     "banda_inf": 81.224,
+     "banda_sup": 87.3713
     },
     {
      "fecha": "2026-07-28",
-     "cierre": 84.84,
-     "media": 85.127,
-     "banda_inf": 82.2533,
-     "banda_sup": 88.0007
+     "cierre": 84.1311,
+     "media": 84.4157,
+     "banda_inf": 81.566,
+     "banda_sup": 87.2653
     },
     {
      "fecha": "2026-07-29",
-     "cierre": 83.35,
-     "media": 85.1195,
-     "banda_inf": 82.2281,
-     "banda_sup": 88.0109
+     "cierre": 82.6535,
+     "media": 84.4082,
+     "banda_inf": 81.5411,
+     "banda_sup": 87.2754
     },
     {
      "fecha": "2026-07-30",
-     "cierre": 86.84,
-     "media": 85.3235,
-     "banda_inf": 82.5537,
-     "banda_sup": 88.0933
+     "cierre": 86.1143,
+     "media": 84.6105,
+     "banda_inf": 81.8638,
+     "banda_sup": 87.3572
     },
     {
      "fecha": "2026-07-31",
-     "cierre": 85.98,
-     "media": 85.416,
-     "banda_inf": 82.6885,
-     "banda_sup": 88.1435
+     "cierre": 85.2615,
+     "media": 84.7023,
+     "banda_inf": 81.9976,
+     "banda_sup": 87.4069
     },
     {
      "fecha": "2026-08-03",
-     "cierre": 86.6,
-     "media": 85.482,
-     "banda_inf": 82.7074,
-     "banda_sup": 88.2566
+     "cierre": 85.8764,
+     "media": 84.7677,
+     "banda_inf": 82.0163,
+     "banda_sup": 87.5191
     },
     {
      "fecha": "2026-08-04",
-     "cierre": 88.48,
-     "media": 85.7335,
-     "banda_inf": 82.8323,
-     "banda_sup": 88.6347
+     "cierre": 87.7407,
+     "media": 85.0171,
+     "banda_inf": 82.1401,
+     "banda_sup": 87.8941
     },
     {
      "fecha": "2026-08-05",
-     "cierre": 89.9,
-     "media": 86.1075,
-     "banda_inf": 83.0853,
-     "banda_sup": 89.1297
+     "cierre": 89.1488,
+     "media": 85.388,
+     "banda_inf": 82.391,
+     "banda_sup": 88.3849
     },
     {
      "fecha": "2026-08-06",
-     "cierre": 89.44,
-     "media": 86.298,
-     "banda_inf": 82.9567,
-     "banda_sup": 89.6393
+     "cierre": 88.6926,
+     "media": 85.5769,
+     "banda_inf": 82.2635,
+     "banda_sup": 88.8902
     },
     {
      "fecha": "2026-08-07",
-     "cierre": 90.74,
-     "media": 86.517,
-     "banda_inf": 82.6546,
-     "banda_sup": 90.3794
+     "cierre": 89.9818,
+     "media": 85.7941,
+     "banda_inf": 81.964,
+     "banda_sup": 89.6241
     },
     {
      "fecha": "2026-08-10",
-     "cierre": 90.7,
-     "media": 86.7915,
-     "banda_inf": 82.5756,
-     "banda_sup": 91.0074
+     "cierre": 89.9421,
+     "media": 86.0663,
+     "banda_inf": 81.8855,
+     "banda_sup": 90.247
     },
     {
      "fecha": "2026-08-11",
-     "cierre": 89.82,
-     "media": 86.9445,
-     "banda_inf": 82.527,
-     "banda_sup": 91.362
+     "cierre": 89.0695,
+     "media": 86.218,
+     "banda_inf": 81.8373,
+     "banda_sup": 90.5986
     },
     {
      "fecha": "2026-08-12",
-     "cierre": 89.45,
-     "media": 87.082,
-     "banda_inf": 82.5342,
-     "banda_sup": 91.6298
+     "cierre": 88.7025,
+     "media": 86.3543,
+     "banda_inf": 81.8445,
+     "banda_sup": 90.8642
     },
     {
      "fecha": "2026-08-13",
-     "cierre": 88.08,
-     "media": 87.2595,
-     "banda_inf": 82.8489,
-     "banda_sup": 91.6701
+     "cierre": 87.344,
+     "media": 86.5303,
+     "banda_inf": 82.1566,
+     "banda_sup": 90.9041
     },
     {
      "fecha": "2026-08-14",
-     "cierre": 88.69,
-     "media": 87.4685,
-     "banda_inf": 83.2052,
-     "banda_sup": 91.7318
+     "cierre": 87.9489,
+     "media": 86.7376,
+     "banda_inf": 82.5099,
+     "banda_sup": 90.9653
     },
     {
      "fecha": "2026-08-17",
-     "cierre": 89.19,
-     "media": 87.702,
-     "banda_inf": 83.6018,
-     "banda_sup": 91.8022
+     "cierre": 88.4447,
+     "media": 86.9692,
+     "banda_inf": 82.9032,
+     "banda_sup": 91.0351
     },
     {
      "fecha": "2026-08-18",
-     "cierre": 87.49,
-     "media": 87.72,
-     "banda_inf": 83.6268,
-     "banda_sup": 91.8132
+     "cierre": 86.7589,
+     "media": 86.987,
+     "banda_inf": 82.928,
+     "banda_sup": 91.046
     },
     {
      "fecha": "2026-08-19",
-     "cierre": 89.99,
-     "media": 87.8115,
-     "banda_inf": 83.6029,
-     "banda_sup": 92.0201
+     "cierre": 89.238,
+     "media": 87.0777,
+     "banda_inf": 82.9043,
+     "banda_sup": 91.2512
     },
     {
      "fecha": "2026-08-20",
-     "cierre": 90.72,
-     "media": 88.0635,
-     "banda_inf": 83.7925,
-     "banda_sup": 92.3345
+     "cierre": 89.9619,
+     "media": 87.3276,
+     "banda_inf": 83.0923,
+     "banda_sup": 91.563
     },
     {
      "fecha": "2026-08-21",
-     "cierre": 94.0,
-     "media": 88.4885,
-     "banda_inf": 83.6663,
-     "banda_sup": 93.3107
+     "cierre": 93.2145,
+     "media": 87.7491,
+     "banda_inf": 82.9672,
+     "banda_sup": 92.5309
     },
     {
      "fecha": "2026-08-24",
-     "cierre": 94.28,
-     "media": 88.929,
-     "banda_inf": 83.698,
-     "banda_sup": 94.16
+     "cierre": 93.4922,
+     "media": 88.1859,
+     "banda_inf": 82.9986,
+     "banda_sup": 93.3732
     },
     {
      "fecha": "2026-08-25",
-     "cierre": 94.97,
-     "media": 89.4355,
-     "banda_inf": 83.9317,
-     "banda_sup": 94.9393
+     "cierre": 94.1764,
+     "media": 88.6882,
+     "banda_inf": 83.2304,
+     "banda_sup": 94.146
     },
     {
      "fecha": "2026-08-26",
-     "cierre": 94.29,
-     "media": 89.9825,
-     "banda_inf": 84.8443,
-     "banda_sup": 95.1207
+     "cierre": 93.5021,
+     "media": 89.2306,
+     "banda_inf": 84.1353,
+     "banda_sup": 94.3259
     },
     {
      "fecha": "2026-08-27",
-     "cierre": 94.44,
-     "media": 90.3625,
-     "banda_inf": 85.0878,
-     "banda_sup": 95.6372
+     "cierre": 93.6509,
+     "media": 89.6074,
+     "banda_inf": 84.3768,
+     "banda_sup": 94.8381
     },
     {
      "fecha": "2026-08-28",
-     "cierre": 92.3,
-     "media": 90.6785,
-     "banda_inf": 85.7457,
-     "banda_sup": 95.6113
+     "cierre": 91.5287,
+     "media": 89.9208,
+     "banda_inf": 85.0292,
+     "banda_sup": 94.8124
     },
     {
      "fecha": "2026-08-31",
-     "cierre": 91.56,
-     "media": 90.9265,
-     "banda_inf": 86.3532,
-     "banda_sup": 95.4998
+     "cierre": 90.7949,
+     "media": 90.1667,
+     "banda_inf": 85.6316,
+     "banda_sup": 94.7018
     },
     {
      "fecha": "2026-09-01",
-     "cierre": 90.88,
-     "media": 91.0465,
-     "banda_inf": 86.6124,
-     "banda_sup": 95.4806
+     "cierre": 90.1206,
+     "media": 90.2857,
+     "banda_inf": 85.8887,
+     "banda_sup": 94.6827
     },
     {
      "fecha": "2026-09-02",
-     "cierre": 92.5,
-     "media": 91.1765,
-     "banda_inf": 86.7321,
-     "banda_sup": 95.6209
+     "cierre": 91.7271,
+     "media": 90.4146,
+     "banda_inf": 86.0073,
+     "banda_sup": 94.8219
     },
     {
      "fecha": "2026-09-03",
-     "cierre": 92.48,
-     "media": 91.3285,
-     "banda_inf": 86.9243,
-     "banda_sup": 95.7327
+     "cierre": 91.7072,
+     "media": 90.5653,
+     "banda_inf": 86.1979,
+     "banda_sup": 94.9328
     },
     {
      "fecha": "2026-09-04",
-     "cierre": 92.17,
-     "media": 91.4,
-     "banda_inf": 86.9899,
-     "banda_sup": 95.8101
+     "cierre": 91.3998,
+     "media": 90.6362,
+     "banda_inf": 86.263,
+     "banda_sup": 95.0095
     },
     {
      "fecha": "2026-09-08",
-     "cierre": 93.3,
-     "media": 91.53,
-     "banda_inf": 87.0572,
-     "banda_sup": 96.0028
+     "cierre": 92.5204,
+     "media": 90.7652,
+     "banda_inf": 86.3298,
+     "banda_sup": 95.2006
     },
     {
      "fecha": "2026-09-09",
-     "cierre": 93.18,
-     "media": 91.698,
-     "banda_inf": 87.2424,
-     "banda_sup": 96.1536
+     "cierre": 92.4014,
+     "media": 90.9318,
+     "banda_inf": 86.5134,
+     "banda_sup": 95.3502
     },
     {
      "fecha": "2026-09-10",
-     "cierre": 90.78,
-     "media": 91.7645,
-     "banda_inf": 87.4064,
-     "banda_sup": 96.1226
+     "cierre": 90.0214,
+     "media": 90.9977,
+     "banda_inf": 86.676,
+     "banda_sup": 95.3194
     },
     {
      "fecha": "2026-09-11",
-     "cierre": 90.72,
-     "media": 91.8965,
-     "banda_inf": 87.8436,
-     "banda_sup": 95.9494
+     "cierre": 89.9619,
+     "media": 91.1286,
+     "banda_inf": 87.1095,
+     "banda_sup": 95.1477
     },
     {
      "fecha": "2026-09-14",
-     "cierre": 88.71,
-     "media": 91.8975,
-     "banda_inf": 87.8478,
-     "banda_sup": 95.9472
+     "cierre": 87.9687,
+     "media": 91.1296,
+     "banda_inf": 87.1137,
+     "banda_sup": 95.1455
     },
     {
      "fecha": "2026-09-15",
-     "cierre": 88.52,
-     "media": 91.864,
-     "banda_inf": 87.7153,
-     "banda_sup": 96.0127
+     "cierre": 87.7803,
+     "media": 91.0964,
+     "banda_inf": 86.9824,
+     "banda_sup": 95.2104
     },
     {
      "fecha": "2026-09-16",
-     "cierre": 89.27,
-     "media": 91.953,
-     "banda_inf": 88.1191,
-     "banda_sup": 95.7869
+     "cierre": 88.524,
+     "media": 91.1846,
+     "banda_inf": 87.3827,
+     "banda_sup": 94.9865
     },
     {
      "fecha": "2026-09-17",
-     "cierre": 90.6,
-     "media": 91.9835,
-     "banda_inf": 88.2032,
-     "banda_sup": 95.7638
+     "cierre": 89.8429,
+     "media": 91.2149,
+     "banda_inf": 87.4661,
+     "banda_sup": 94.9636
     },
     {
      "fecha": "2026-09-18",
-     "cierre": 90.75,
-     "media": 91.985,
-     "banda_inf": 88.2067,
-     "banda_sup": 95.7633
+     "cierre": 89.9917,
+     "media": 91.2164,
+     "banda_inf": 87.4696,
+     "banda_sup": 94.9631
     },
     {
      "fecha": "2026-09-21",
-     "cierre": 91.14,
-     "media": 91.842,
-     "banda_inf": 88.1644,
-     "banda_sup": 95.5196
+     "cierre": 90.3784,
+     "media": 91.0746,
+     "banda_inf": 87.4277,
+     "banda_sup": 94.7214
     },
     {
      "fecha": "2026-09-22",
-     "cierre": 93.08,
-     "media": 91.782,
-     "banda_inf": 88.2284,
-     "banda_sup": 95.3356
+     "cierre": 92.3022,
+     "media": 91.0151,
+     "banda_inf": 87.4911,
+     "banda_sup": 94.539
     },
     {
      "fecha": "2026-09-23",
-     "cierre": 91.57,
-     "media": 91.612,
-     "banda_inf": 88.3734,
-     "banda_sup": 94.8506
+     "cierre": 90.8048,
+     "media": 90.8465,
+     "banda_inf": 87.6349,
+     "banda_sup": 94.0581
     },
     {
      "fecha": "2026-09-24",
-     "cierre": 90.68,
-     "media": 91.4315,
-     "banda_inf": 88.4152,
-     "banda_sup": 94.4478
+     "cierre": 89.9223,
+     "media": 90.6675,
+     "banda_inf": 87.6764,
+     "banda_sup": 93.6586
     },
     {
      "fecha": "2026-09-25",
-     "cierre": 90.94,
-     "media": 91.2565,
-     "banda_inf": 88.5707,
-     "banda_sup": 93.9423
+     "cierre": 90.1801,
+     "media": 90.4939,
+     "banda_inf": 87.8306,
+     "banda_sup": 93.1573
     },
     {
      "fecha": "2026-09-28",
-     "cierre": 89.44,
-     "media": 91.1135,
-     "banda_inf": 88.3614,
-     "banda_sup": 93.8656
+     "cierre": 88.6926,
+     "media": 90.3521,
+     "banda_inf": 87.623,
+     "banda_sup": 93.0812
     },
     {
      "fecha": "2026-09-29",
-     "cierre": 89.59,
-     "media": 91.015,
-     "banda_inf": 88.1938,
-     "banda_sup": 93.8362
+     "cierre": 88.8414,
+     "media": 90.2545,
+     "banda_inf": 87.4568,
+     "banda_sup": 93.0521
     },
     {
      "fecha": "2026-09-30",
-     "cierre": 88.73,
-     "media": 90.9075,
-     "banda_inf": 87.9152,
-     "banda_sup": 93.8998
+     "cierre": 87.9886,
+     "media": 90.1479,
+     "banda_inf": 87.1806,
+     "banda_sup": 93.1152
     },
     {
      "fecha": "2026-10-01",
-     "cierre": 88.75,
-     "media": 90.72,
-     "banda_inf": 87.6808,
-     "banda_sup": 93.7592
+     "cierre": 88.0084,
+     "media": 89.9619,
+     "banda_inf": 86.9481,
+     "banda_sup": 92.9758
     },
     {
      "fecha": "2026-10-02",
-     "cierre": 89.56,
-     "media": 90.574,
-     "banda_inf": 87.6073,
-     "banda_sup": 93.5407
+     "cierre": 88.8116,
+     "media": 89.8171,
+     "banda_inf": 86.8752,
+     "banda_sup": 92.759
     },
     {
      "fecha": "2026-10-05",
-     "cierre": 90.69,
-     "media": 90.5,
-     "banda_inf": 87.6238,
-     "banda_sup": 93.3762
+     "cierre": 89.9322,
+     "media": 89.7438,
+     "banda_inf": 86.8916,
+     "banda_sup": 92.5959
     },
     {
      "fecha": "2026-10-06",
-     "cierre": 91.18,
-     "media": 90.394,
-     "banda_inf": 87.7955,
-     "banda_sup": 92.9925
+     "cierre": 90.4181,
+     "media": 89.6386,
+     "banda_inf": 87.0619,
+     "banda_sup": 92.2154
     },
     {
      "fecha": "2026-10-07",
-     "cierre": 88.65,
-     "media": 90.1675,
-     "banda_inf": 87.8005,
-     "banda_sup": 92.5345
+     "cierre": 87.9092,
+     "media": 89.414,
+     "banda_inf": 87.0668,
+     "banda_sup": 91.7613
     },
     {
      "fecha": "2026-10-08",
-     "cierre": 88.66,
-     "media": 90.0615,
-     "banda_inf": 87.6248,
-     "banda_sup": 92.4982
+     "cierre": 87.9192,
+     "media": 89.3089,
+     "banda_inf": 86.8926,
+     "banda_sup": 91.7252
     },
     {
      "fecha": "2026-10-09",
-     "cierre": 90.68,
-     "media": 90.0595,
-     "banda_inf": 87.6249,
-     "banda_sup": 92.4941
+     "cierre": 89.9223,
+     "media": 89.307,
+     "banda_inf": 86.8927,
+     "banda_sup": 91.7212
     },
     {
      "fecha": "2026-10-12",
-     "cierre": 90.7,
-     "media": 90.159,
-     "banda_inf": 87.7914,
-     "banda_sup": 92.5266
+     "cierre": 89.9421,
+     "media": 89.4056,
+     "banda_inf": 87.0578,
+     "banda_sup": 91.7534
     },
     {
      "fecha": "2026-10-13",
-     "cierre": 90.28,
-     "media": 90.247,
-     "banda_inf": 88.002,
-     "banda_sup": 92.492
+     "cierre": 89.5256,
+     "media": 89.4929,
+     "banda_inf": 87.2666,
+     "banda_sup": 91.7191
     },
     {
      "fecha": "2026-10-14",
-     "cierre": 88.78,
-     "media": 90.2225,
-     "banda_inf": 87.9253,
-     "banda_sup": 92.5197
+     "cierre": 88.0381,
+     "media": 89.4686,
+     "banda_inf": 87.1906,
+     "banda_sup": 91.7466
     },
     {
      "fecha": "2026-10-15",
-     "cierre": 90.01,
-     "media": 90.193,
-     "banda_inf": 87.9008,
-     "banda_sup": 92.4852
+     "cierre": 89.2579,
+     "media": 89.4393,
+     "banda_inf": 87.1663,
+     "banda_sup": 91.7124
     },
     {
      "fecha": "2026-10-16",
-     "cierre": 89.52,
-     "media": 90.1315,
-     "banda_inf": 87.8364,
-     "banda_sup": 92.4266
+     "cierre": 88.772,
+     "media": 89.3784,
+     "banda_inf": 87.1024,
+     "banda_sup": 91.6543
     },
     {
      "fecha": "2026-10-19",
-     "cierre": 89.48,
-     "media": 90.0485,
-     "banda_inf": 87.7854,
-     "banda_sup": 92.3116
+     "cierre": 88.7323,
+     "media": 89.296,
+     "banda_inf": 87.0519,
+     "banda_sup": 91.5402
     },
     {
      "fecha": "2026-10-20",
-     "cierre": 89.47,
-     "media": 89.868,
-     "banda_inf": 88.0735,
-     "banda_sup": 91.6625
+     "cierre": 88.7224,
+     "media": 89.1171,
+     "banda_inf": 87.3376,
+     "banda_sup": 90.8965
     },
     {
      "fecha": "2026-10-21",
-     "cierre": 88.71,
-     "media": 89.725,
-     "banda_inf": 88.0436,
-     "banda_sup": 91.4064
+     "cierre": 87.9687,
+     "media": 88.9753,
+     "banda_inf": 87.3079,
+     "banda_sup": 90.6426
     },
     {
      "fecha": "2026-10-22",
-     "cierre": 84.8,
-     "media": 89.431,
-     "banda_inf": 86.757,
-     "banda_sup": 92.105
+     "cierre": 84.0914,
+     "media": 88.6837,
+     "banda_inf": 86.0321,
+     "banda_sup": 91.3354
     },
     {
      "fecha": "2026-10-23",
-     "cierre": 84.2,
-     "media": 89.094,
-     "banda_inf": 85.6716,
-     "banda_sup": 92.5164
+     "cierre": 83.4964,
+     "media": 88.3495,
+     "banda_inf": 84.9557,
+     "banda_sup": 91.7434
     },
     {
      "fecha": "2026-10-26",
-     "cierre": 84.4,
-     "media": 88.842,
-     "banda_inf": 84.8618,
-     "banda_sup": 92.8222
+     "cierre": 83.6947,
+     "media": 88.0996,
+     "banda_inf": 84.1527,
+     "banda_sup": 92.0466
     },
     {
      "fecha": "2026-10-27",
-     "cierre": 85.49,
-     "media": 88.637,
-     "banda_inf": 84.4169,
-     "banda_sup": 92.8571
+     "cierre": 84.7756,
+     "media": 87.8963,
+     "banda_inf": 83.7115,
+     "banda_sup": 92.0812
     },
     {
      "fecha": "2026-10-28",
-     "cierre": 84.62,
-     "media": 88.4315,
-     "banda_inf": 83.8636,
-     "banda_sup": 92.9994
+     "cierre": 83.9129,
+     "media": 87.6926,
+     "banda_inf": 83.1628,
+     "banda_sup": 92.2223
     },
     {
      "fecha": "2026-10-29",
-     "cierre": 83.73,
-     "media": 88.1805,
-     "banda_inf": 83.1791,
-     "banda_sup": 93.1819
+     "cierre": 83.0303,
+     "media": 87.4436,
+     "banda_inf": 82.484,
+     "banda_sup": 92.4033
     },
     {
      "fecha": "2026-10-30",
-     "cierre": 80.18,
-     "media": 87.7115,
-     "banda_inf": 81.6654,
-     "banda_sup": 93.7576
+     "cierre": 79.51,
+     "media": 86.9786,
+     "banda_inf": 80.983,
+     "banda_sup": 92.9742
     },
     {
      "fecha": "2026-11-02",
-     "cierre": 81.26,
-     "media": 87.24,
-     "banda_inf": 80.7426,
-     "banda_sup": 93.7374
+     "cierre": 80.581,
+     "media": 86.511,
+     "banda_inf": 80.0679,
+     "banda_sup": 92.9541
     },
     {
      "fecha": "2026-11-03",
-     "cierre": 80.23,
-     "media": 86.6925,
-     "banda_inf": 79.7831,
-     "banda_sup": 93.6019
+     "cierre": 79.5596,
+     "media": 85.9681,
+     "banda_inf": 79.1164,
+     "banda_sup": 92.8198
     },
     {
      "fecha": "2026-11-04",
-     "cierre": 82.72,
-     "media": 86.396,
-     "banda_inf": 79.3406,
-     "banda_sup": 93.4514
+     "cierre": 82.0288,
+     "media": 85.6741,
+     "banda_inf": 78.6776,
+     "banda_sup": 92.6705
     },
     {
      "fecha": "2026-11-05",
-     "cierre": 80.14,
-     "media": 85.97,
-     "banda_inf": 78.4964,
-     "banda_sup": 93.4436
+     "cierre": 79.4703,
+     "media": 85.2516,
+     "banda_inf": 77.8404,
+     "banda_sup": 92.6628
     },
     {
      "fecha": "2026-11-06",
-     "cierre": 80.41,
-     "media": 85.4565,
-     "banda_inf": 77.9368,
-     "banda_sup": 92.9762
+     "cierre": 79.7381,
+     "media": 84.7424,
+     "banda_inf": 77.2855,
+     "banda_sup": 92.1993
     },
     {
      "fecha": "2026-11-09",
-     "cierre": 82.97,
-     "media": 85.07,
-     "banda_inf": 77.8807,
-     "banda_sup": 92.2593
+     "cierre": 82.2767,
+     "media": 84.3591,
+     "banda_inf": 77.2299,
+     "banda_sup": 91.4884
     },
     {
      "fecha": "2026-11-10",
-     "cierre": 81.76,
-     "media": 84.644,
-     "banda_inf": 77.7358,
-     "banda_sup": 91.5522
+     "cierre": 81.0768,
+     "media": 83.9367,
+     "banda_inf": 77.0862,
+     "banda_sup": 90.7872
     },
     {
      "fecha": "2026-11-11",
-     "cierre": 81.82,
-     "media": 84.296,
-     "banda_inf": 77.5571,
-     "banda_sup": 91.0349
+     "cierre": 81.1363,
+     "media": 83.5916,
+     "banda_inf": 76.9091,
+     "banda_sup": 90.2742
     },
     {
      "fecha": "2026-11-12",
-     "cierre": 80.87,
-     "media": 83.839,
-     "banda_inf": 77.4833,
-     "banda_sup": 90.1947
+     "cierre": 80.1942,
+     "media": 83.1384,
+     "banda_inf": 76.8359,
+     "banda_sup": 89.441
     },
     {
      "fecha": "2026-11-13",
-     "cierre": 80.8,
-     "media": 83.403,
-     "banda_inf": 77.4847,
-     "banda_sup": 89.3213
+     "cierre": 80.1248,
+     "media": 82.7061,
+     "banda_inf": 76.8372,
+     "banda_sup": 88.5749
     },
     {
      "fecha": "2026-11-16",
-     "cierre": 78.49,
-     "media": 82.8535,
-     "banda_inf": 77.2624,
-     "banda_sup": 88.4446
+     "cierre": 77.8341,
+     "media": 82.1612,
+     "banda_inf": 76.6168,
+     "banda_sup": 87.7055
     },
     {
      "fecha": "2026-11-17",
-     "cierre": 78.5,
-     "media": 82.305,
-     "banda_inf": 77.2959,
-     "banda_sup": 87.3141
+     "cierre": 77.844,
+     "media": 81.6172,
+     "banda_inf": 76.6499,
+     "banda_sup": 86.5845
     },
     {
      "fecha": "2026-11-18",
-     "cierre": 75.03,
-     "media": 81.621,
-     "banda_inf": 76.5613,
-     "banda_sup": 86.6807
+     "cierre": 74.403,
+     "media": 80.939,
+     "banda_inf": 75.9215,
+     "banda_sup": 85.9564
     },
     {
      "fecha": "2026-11-19",
-     "cierre": 73.2,
-     "media": 81.041,
-     "banda_inf": 75.0064,
-     "banda_sup": 87.0756
+     "cierre": 72.5883,
+     "media": 80.3638,
+     "banda_inf": 74.3796,
+     "banda_sup": 86.348
     },
     {
      "fecha": "2026-11-20",
-     "cierre": 71.42,
-     "media": 80.402,
-     "banda_inf": 73.2396,
-     "banda_sup": 87.5644
+     "cierre": 70.8232,
+     "media": 79.7301,
+     "banda_inf": 72.6276,
+     "banda_sup": 86.8327
     },
     {
      "fecha": "2026-11-23",
-     "cierre": 74.2,
-     "media": 79.892,
-     "banda_inf": 72.4923,
-     "banda_sup": 87.2917
+     "cierre": 73.58,
+     "media": 79.2244,
+     "banda_inf": 71.8865,
+     "banda_sup": 86.5623
     },
     {
      "fecha": "2026-11-24",
-     "cierre": 72.24,
-     "media": 79.2295,
-     "banda_inf": 71.5847,
-     "banda_sup": 86.8743
+     "cierre": 71.6364,
+     "media": 78.5674,
+     "banda_inf": 70.9865,
+     "banda_sup": 86.1484
     },
     {
      "fecha": "2026-11-25",
-     "cierre": 73.11,
-     "media": 78.654,
-     "banda_inf": 70.9861,
-     "banda_sup": 86.3219
+     "cierre": 72.4991,
+     "media": 77.9967,
+     "banda_inf": 70.3929,
+     "banda_sup": 85.6006
     },
     {
      "fecha": "2026-11-27",
-     "cierre": 76.46,
-     "media": 78.2905,
-     "banda_inf": 70.9368,
-     "banda_sup": 85.6442
+     "cierre": 75.8211,
+     "media": 77.6363,
+     "banda_inf": 70.344,
+     "banda_sup": 84.9286
     },
     {
      "fecha": "2026-11-30",
-     "cierre": 76.29,
-     "media": 78.096,
-     "banda_inf": 70.7467,
-     "banda_sup": 85.4453
+     "cierre": 75.6525,
+     "media": 77.4434,
+     "banda_inf": 70.1555,
+     "banda_sup": 84.7313
     },
     {
      "fecha": "2026-12-01",
-     "cierre": 76.16,
-     "media": 77.841,
-     "banda_inf": 70.5953,
-     "banda_sup": 85.0867
+     "cierre": 75.5236,
+     "media": 77.1905,
+     "banda_inf": 70.0054,
+     "banda_sup": 84.3757
     },
     {
      "fecha": "2026-12-02",
-     "cierre": 76.79,
-     "media": 77.669,
-     "banda_inf": 70.4954,
-     "banda_sup": 84.8426
+     "cierre": 76.1483,
+     "media": 77.02,
+     "banda_inf": 69.9063,
+     "banda_sup": 84.1337
     },
     {
      "fecha": "2026-12-03",
-     "cierre": 77.23,
-     "media": 77.3945,
-     "banda_inf": 70.6051,
-     "banda_sup": 84.1839
+     "cierre": 76.5847,
+     "media": 76.7478,
+     "banda_inf": 70.0151,
+     "banda_sup": 83.4804
     },
     {
      "fecha": "2026-12-04",
-     "cierre": 77.6,
-     "media": 77.2675,
-     "banda_inf": 70.5943,
-     "banda_sup": 83.9407
+     "cierre": 76.9516,
+     "media": 76.6218,
+     "banda_inf": 70.0044,
+     "banda_sup": 83.2393
     },
     {
      "fecha": "2026-12-07",
-     "cierre": 76.71,
-     "media": 77.0825,
-     "banda_inf": 70.5647,
-     "banda_sup": 83.6003
+     "cierre": 76.069,
+     "media": 76.4384,
+     "banda_inf": 69.975,
+     "banda_sup": 82.9017
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 76.3566,
+     "media": 76.1424,
+     "banda_inf": 70.2595,
+     "banda_sup": 82.0253
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 78.2804,
+     "media": 76.0026,
+     "banda_inf": 70.4731,
+     "banda_sup": 81.532
+    },
+    {
+     "fecha": "2026-12-10",
+     "cierre": 74.9584,
+     "media": 75.6937,
+     "banda_inf": 70.6796,
+     "banda_sup": 80.7077
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 74.77,
+     "media": 75.4225,
+     "banda_inf": 70.8436,
+     "banda_sup": 80.0013
+    },
+    {
+     "fecha": "2026-12-14",
+     "cierre": 72.628,
+     "media": 75.0476,
+     "banda_inf": 70.8592,
+     "banda_sup": 79.2361
+    },
+    {
+     "fecha": "2026-12-15",
+     "cierre": 72.14,
+     "media": 74.7629,
+     "banda_inf": 70.5967,
+     "banda_sup": 78.9291
+    },
+    {
+     "fecha": "2026-12-16",
+     "cierre": 71.7,
+     "media": 74.4557,
+     "banda_inf": 70.3378,
+     "banda_sup": 78.5736
+    },
+    {
+     "fecha": "2026-12-17",
+     "cierre": 73.38,
+     "media": 74.4046,
+     "banda_inf": 70.26,
+     "banda_sup": 78.5491
     }
    ]
   }

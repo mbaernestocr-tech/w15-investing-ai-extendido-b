@@ -1,5 +1,5 @@
 {
- "fecha_corte": "2026-12-08",
+ "fecha_corte": "2026-12-18",
  "descripcion": "Calidad del corpus de noticias por activo: cobertura, repetición y frescura.",
  "metodo": {
   "agente": "TG15-InvestingAI/1.0 (proyecto academico FISI-UNMSM; uso educativo)",
@@ -18,11 +18,11 @@
   "minimo_documentos_confianza": 20
  },
  "corpus": {
-  "documentos": 2173,
-  "documentos_unicos": 2013,
+  "documentos": 2171,
+  "documentos_unicos": 2011,
   "duplicados_titulo_exacto": 153,
   "pares_casi_duplicados": 220,
-  "pct_repeticion_global": 0.07363092498849522,
+  "pct_repeticion_global": 0.07369875633348688,
   "fuentes": [
    "BBC Business RSS",
    "Bing News RSS",
@@ -31,13 +31,12 @@
    "Google News RSS",
    "Hacker News",
    "MarketWatch RSS",
-   "Nasdaq Markets RSS",
    "Seeking Alpha RSS",
    "StockTwits",
    "Yahoo Finance RSS"
   ],
-  "n_fuentes": 11,
-  "documentos_fuente_nueva": 7,
+  "n_fuentes": 10,
+  "documentos_fuente_nueva": 5,
   "sin_activo_asignado": 0
  },
  "fuentes": [
@@ -47,12 +46,12 @@
    "licencia": "Contenido de Nasdaq; titulos y resumenes citados con enlace a la fuente y uso educativo. No se redistribuye el texto completo.",
    "robots": {
     "url": "https://www.nasdaq.com/robots.txt",
-    "disponible": true,
-    "lineas": 84
+    "disponible": false,
+    "error": "TimeoutError"
    },
-   "ok": true,
-   "items": 15,
-   "estado_http": 200
+   "ok": false,
+   "items": 0,
+   "estado_http": null
   },
   {
    "nombre": "BBC Business RSS",
@@ -64,28 +63,28 @@
     "lineas": 217
    },
    "ok": true,
-   "items": 46,
+   "items": 49,
    "estado_http": 200
   }
  ],
  "tabla_activos": [
   {
-   "ticker": "XLRE",
-   "documentos": 67,
-   "documentos_unicos": 59,
+   "ticker": "XLF",
+   "documentos": 69,
+   "documentos_unicos": 58,
    "fuentes": 4,
-   "pct_repeticion": 0.11940298507462688,
-   "pct_ultimos_7d": 0.13432835820895522,
+   "pct_repeticion": 0.1594202898550725,
+   "pct_ultimos_7d": 0.0,
    "baja_confianza": false,
    "documentos_fuente_nueva": 0
   },
   {
-   "ticker": "MSFT",
-   "documentos": 75,
+   "ticker": "XLRE",
+   "documentos": 67,
    "documentos_unicos": 61,
    "fuentes": 4,
-   "pct_repeticion": 0.18666666666666665,
-   "pct_ultimos_7d": 0.8933333333333333,
+   "pct_repeticion": 0.08955223880597019,
+   "pct_ultimos_7d": 0.0,
    "baja_confianza": false,
    "documentos_fuente_nueva": 0
   },
@@ -95,17 +94,7 @@
    "documentos_unicos": 62,
    "fuentes": 4,
    "pct_repeticion": 0.08823529411764708,
-   "pct_ultimos_7d": 0.16176470588235295,
-   "baja_confianza": false,
-   "documentos_fuente_nueva": 0
-  },
-  {
-   "ticker": "XLF",
-   "documentos": 69,
-   "documentos_unicos": 62,
-   "fuentes": 4,
-   "pct_repeticion": 0.10144927536231885,
-   "pct_ultimos_7d": 0.463768115942029,
+   "pct_ultimos_7d": 0.0,
    "baja_confianza": false,
    "documentos_fuente_nueva": 0
   },
@@ -115,27 +104,57 @@
    "documentos_unicos": 64,
    "fuentes": 4,
    "pct_repeticion": 0.01538461538461533,
-   "pct_ultimos_7d": 0.03076923076923077,
+   "pct_ultimos_7d": 0.0,
+   "baja_confianza": false,
+   "documentos_fuente_nueva": 0
+  },
+  {
+   "ticker": "MSFT",
+   "documentos": 76,
+   "documentos_unicos": 64,
+   "fuentes": 5,
+   "pct_repeticion": 0.1578947368421053,
+   "pct_ultimos_7d": 0.013157894736842105,
+   "baja_confianza": false,
+   "documentos_fuente_nueva": 1
+  },
+  {
+   "ticker": "XLY",
+   "documentos": 76,
+   "documentos_unicos": 67,
+   "fuentes": 4,
+   "pct_repeticion": 0.11842105263157898,
+   "pct_ultimos_7d": 0.0,
    "baja_confianza": false,
    "documentos_fuente_nueva": 0
   },
   {
    "ticker": "XLK",
    "documentos": 75,
-   "documentos_unicos": 69,
+   "documentos_unicos": 68,
    "fuentes": 4,
-   "pct_repeticion": 0.07999999999999996,
-   "pct_ultimos_7d": 0.64,
+   "pct_repeticion": 0.09333333333333338,
+   "pct_ultimos_7d": 0.0,
    "baja_confianza": false,
    "documentos_fuente_nueva": 0
   },
   {
    "ticker": "XLP",
    "documentos": 78,
-   "documentos_unicos": 69,
+   "documentos_unicos": 68,
    "fuentes": 4,
-   "pct_repeticion": 0.11538461538461542,
-   "pct_ultimos_7d": 0.3717948717948718,
+   "pct_repeticion": 0.1282051282051282,
+   "pct_ultimos_7d": 0.0,
+   "baja_confianza": false,
+   "documentos_fuente_nueva": 0
+  },
+  {
+   "ticker": "QQQ",
+   "documentos": 84,
+   "documentos_unicos": 69,
+   "fuentes": 5,
+   "pct_repeticion": 0.1785714285714286,
+   "pct_ultimos_7d": 0.0,
    "baja_confianza": false,
    "documentos_fuente_nueva": 0
   },
@@ -145,27 +164,7 @@
    "documentos_unicos": 69,
    "fuentes": 4,
    "pct_repeticion": 0.04166666666666663,
-   "pct_ultimos_7d": 0.1111111111111111,
-   "baja_confianza": false,
-   "documentos_fuente_nueva": 0
-  },
-  {
-   "ticker": "XLE",
-   "documentos": 78,
-   "documentos_unicos": 70,
-   "fuentes": 4,
-   "pct_repeticion": 0.10256410256410253,
-   "pct_ultimos_7d": 0.5897435897435898,
-   "baja_confianza": false,
-   "documentos_fuente_nueva": 0
-  },
-  {
-   "ticker": "XLY",
-   "documentos": 76,
-   "documentos_unicos": 70,
-   "fuentes": 4,
-   "pct_repeticion": 0.07894736842105265,
-   "pct_ultimos_7d": 0.15789473684210525,
+   "pct_ultimos_7d": 0.0,
    "baja_confianza": false,
    "documentos_fuente_nueva": 0
   },
@@ -175,77 +174,77 @@
    "documentos_unicos": 71,
    "fuentes": 3,
    "pct_repeticion": 0.0,
-   "pct_ultimos_7d": 0.04225352112676056,
-   "baja_confianza": false,
-   "documentos_fuente_nueva": 0
-  },
-  {
-   "ticker": "QQQ",
-   "documentos": 86,
-   "documentos_unicos": 73,
-   "fuentes": 6,
-   "pct_repeticion": 0.15116279069767447,
-   "pct_ultimos_7d": 1.0,
-   "baja_confianza": false,
-   "documentos_fuente_nueva": 2
-  },
-  {
-   "ticker": "SPY",
-   "documentos": 85,
-   "documentos_unicos": 73,
-   "fuentes": 6,
-   "pct_repeticion": 0.14117647058823535,
-   "pct_ultimos_7d": 0.8705882352941177,
-   "baja_confianza": false,
-   "documentos_fuente_nueva": 0
-  },
-  {
-   "ticker": "XLI",
-   "documentos": 79,
-   "documentos_unicos": 73,
-   "fuentes": 4,
-   "pct_repeticion": 0.07594936708860756,
-   "pct_ultimos_7d": 0.21518987341772153,
+   "pct_ultimos_7d": 0.0,
    "baja_confianza": false,
    "documentos_fuente_nueva": 0
   },
   {
    "ticker": "XLB",
    "documentos": 80,
-   "documentos_unicos": 76,
+   "documentos_unicos": 74,
    "fuentes": 4,
-   "pct_repeticion": 0.050000000000000044,
-   "pct_ultimos_7d": 0.0625,
+   "pct_repeticion": 0.07499999999999996,
+   "pct_ultimos_7d": 0.0,
    "baja_confianza": false,
    "documentos_fuente_nueva": 0
   },
   {
-   "ticker": "XLV",
-   "documentos": 83,
-   "documentos_unicos": 76,
+   "ticker": "XLE",
+   "documentos": 78,
+   "documentos_unicos": 74,
    "fuentes": 4,
-   "pct_repeticion": 0.08433734939759041,
-   "pct_ultimos_7d": 0.3614457831325301,
+   "pct_repeticion": 0.05128205128205132,
+   "pct_ultimos_7d": 0.0,
    "baja_confianza": false,
    "documentos_fuente_nueva": 0
   },
   {
    "ticker": "SCCO",
    "documentos": 80,
+   "documentos_unicos": 76,
+   "fuentes": 4,
+   "pct_repeticion": 0.050000000000000044,
+   "pct_ultimos_7d": 0.0,
+   "baja_confianza": false,
+   "documentos_fuente_nueva": 0
+  },
+  {
+   "ticker": "XLI",
+   "documentos": 79,
+   "documentos_unicos": 76,
+   "fuentes": 4,
+   "pct_repeticion": 0.03797468354430378,
+   "pct_ultimos_7d": 0.0,
+   "baja_confianza": false,
+   "documentos_fuente_nueva": 0
+  },
+  {
+   "ticker": "SPY",
+   "documentos": 85,
+   "documentos_unicos": 77,
+   "fuentes": 6,
+   "pct_repeticion": 0.09411764705882353,
+   "pct_ultimos_7d": 0.0,
+   "baja_confianza": false,
+   "documentos_fuente_nueva": 0
+  },
+  {
+   "ticker": "XLV",
+   "documentos": 83,
    "documentos_unicos": 77,
    "fuentes": 4,
-   "pct_repeticion": 0.03749999999999998,
-   "pct_ultimos_7d": 0.125,
+   "pct_repeticion": 0.07228915662650603,
+   "pct_ultimos_7d": 0.0,
    "baja_confianza": false,
    "documentos_fuente_nueva": 0
   },
   {
    "ticker": "BHP",
    "documentos": 82,
-   "documentos_unicos": 79,
+   "documentos_unicos": 80,
    "fuentes": 4,
-   "pct_repeticion": 0.03658536585365857,
-   "pct_ultimos_7d": 0.3170731707317073,
+   "pct_repeticion": 0.024390243902439046,
+   "pct_ultimos_7d": 0.0,
    "baja_confianza": false,
    "documentos_fuente_nueva": 0
   },
@@ -255,7 +254,7 @@
    "documentos_unicos": 83,
    "fuentes": 4,
    "pct_repeticion": 0.0,
-   "pct_ultimos_7d": 0.3855421686746988,
+   "pct_ultimos_7d": 0.0,
    "baja_confianza": false,
    "documentos_fuente_nueva": 0
   },
@@ -265,82 +264,124 @@
    "documentos_unicos": 83,
    "fuentes": 4,
    "pct_repeticion": 0.0,
-   "pct_ultimos_7d": 0.012048192771084338,
+   "pct_ultimos_7d": 0.0,
    "baja_confianza": false,
    "documentos_fuente_nueva": 0
   },
   {
    "ticker": "GOOGL",
    "documentos": 97,
-   "documentos_unicos": 87,
+   "documentos_unicos": 88,
    "fuentes": 5,
-   "pct_repeticion": 0.1030927835051546,
-   "pct_ultimos_7d": 0.7216494845360825,
+   "pct_repeticion": 0.09278350515463918,
+   "pct_ultimos_7d": 0.0,
    "baja_confianza": false,
    "documentos_fuente_nueva": 0
   },
   {
    "ticker": "AMZN",
-   "documentos": 99,
-   "documentos_unicos": 91,
-   "fuentes": 6,
-   "pct_repeticion": 0.08080808080808077,
-   "pct_ultimos_7d": 0.8585858585858586,
+   "documentos": 100,
+   "documentos_unicos": 89,
+   "fuentes": 7,
+   "pct_repeticion": 0.10999999999999999,
+   "pct_ultimos_7d": 0.01,
    "baja_confianza": false,
-   "documentos_fuente_nueva": 0
+   "documentos_fuente_nueva": 1
   },
   {
    "ticker": "AAPL",
    "documentos": 98,
-   "documentos_unicos": 93,
+   "documentos_unicos": 91,
    "fuentes": 5,
-   "pct_repeticion": 0.05102040816326525,
-   "pct_ultimos_7d": 0.8061224489795918,
+   "pct_repeticion": 0.0714285714285714,
+   "pct_ultimos_7d": 0.0,
    "baja_confianza": false,
    "documentos_fuente_nueva": 0
   },
   {
    "ticker": "META",
    "documentos": 101,
-   "documentos_unicos": 99,
+   "documentos_unicos": 98,
    "fuentes": 5,
-   "pct_repeticion": 0.01980198019801982,
-   "pct_ultimos_7d": 0.6534653465346535,
+   "pct_repeticion": 0.02970297029702973,
+   "pct_ultimos_7d": 0.0,
    "baja_confianza": false,
    "documentos_fuente_nueva": 0
   },
   {
    "ticker": "TSLA",
-   "documentos": 110,
-   "documentos_unicos": 107,
-   "fuentes": 8,
-   "pct_repeticion": 0.027272727272727226,
-   "pct_ultimos_7d": 0.8181818181818182,
+   "documentos": 109,
+   "documentos_unicos": 105,
+   "fuentes": 7,
+   "pct_repeticion": 0.03669724770642202,
+   "pct_ultimos_7d": 0.0,
    "baja_confianza": false,
-   "documentos_fuente_nueva": 1
+   "documentos_fuente_nueva": 0
   },
   {
    "ticker": "NVDA",
-   "documentos": 133,
-   "documentos_unicos": 117,
-   "fuentes": 10,
-   "pct_repeticion": 0.12030075187969924,
-   "pct_ultimos_7d": 0.9097744360902256,
+   "documentos": 132,
+   "documentos_unicos": 119,
+   "fuentes": 9,
+   "pct_repeticion": 0.09848484848484851,
+   "pct_ultimos_7d": 0.022727272727272728,
    "baja_confianza": false,
-   "documentos_fuente_nueva": 4
+   "documentos_fuente_nueva": 3
   }
  ],
  "cobertura": {
-  "min": 59,
-  "max": 117,
-  "mediana": 73.0,
-  "activo_menos_cubierto": "XLRE",
+  "min": 58,
+  "max": 119,
+  "mediana": 75.0,
+  "activo_menos_cubierto": "XLF",
   "activos_baja_confianza": []
  },
  "ejemplos_casi_duplicados": [
   {
-   "a": "$XLK $XLF $XLB Progress on the open calls, Dec 1 close. XLK/XLF, tech over financials, from 2.9106: 2.9124 at the close, +0.1%. Bar 3.0093 on Dec 7, stop 2.6144",
-   "b": "$XLK $XLF $XLB Progress on the open calls, Dec 1 close. XLK/XLF, tech over financials, from 2.9106: 2.9124 at the close, +0.1%. Bar 3.0093 on Dec 7, stop 2.6144",
+   "a": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
+   "b": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
+   "fuente_a": "Yahoo Finance RSS",
+   "fuente_b": "Yahoo Finance RSS",
+   "coseno": 1.0
+  },
+  {
+   "a": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
+   "b": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
+   "fuente_a": "Yahoo Finance RSS",
+   "fuente_b": "Yahoo Finance RSS",
+   "coseno": 1.0
+  },
+  {
+   "a": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
+   "b": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
+   "fuente_a": "Yahoo Finance RSS",
+   "fuente_b": "Yahoo Finance RSS",
+   "coseno": 1.0
+  },
+  {
+   "a": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
+   "b": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
+   "fuente_a": "Yahoo Finance RSS",
+   "fuente_b": "Yahoo Finance RSS",
+   "coseno": 1.0
+  },
+  {
+   "a": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
+   "b": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
+   "fuente_a": "Yahoo Finance RSS",
+   "fuente_b": "Yahoo Finance RSS",
+   "coseno": 1.0
+  },
+  {
+   "a": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
+   "b": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
+   "fuente_a": "Yahoo Finance RSS",
+   "fuente_b": "Yahoo Finance RSS",
+   "coseno": 1.0
+  },
+  {
+   "a": "$BHP $SCCO $RIO $AEM",
+   "b": "$BHP $SCCO $RIO $AEM",
    "fuente_a": "StockTwits",
    "fuente_b": "StockTwits",
    "coseno": 1.0
@@ -350,48 +391,6 @@
    "b": "$XLK $XLF $XLB Progress on the open calls, Dec 1 close. XLK/XLF, tech over financials, from 2.9106: 2.9124 at the close, +0.1%. Bar 3.0093 on Dec 7, stop 2.6144",
    "fuente_a": "StockTwits",
    "fuente_b": "StockTwits",
-   "coseno": 1.0
-  },
-  {
-   "a": "$XLK $XLF $XLB Progress on the open calls, Dec 1 close. XLK/XLF, tech over financials, from 2.9106: 2.9124 at the close, +0.1%. Bar 3.0093 on Dec 7, stop 2.6144",
-   "b": "$XLK $XLF $XLB Progress on the open calls, Dec 1 close. XLK/XLF, tech over financials, from 2.9106: 2.9124 at the close, +0.1%. Bar 3.0093 on Dec 7, stop 2.6144",
-   "fuente_a": "StockTwits",
-   "fuente_b": "StockTwits",
-   "coseno": 1.0
-  },
-  {
-   "a": "Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus",
-   "b": "Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus",
-   "fuente_a": "Yahoo Finance RSS",
-   "fuente_b": "Yahoo Finance RSS",
-   "coseno": 1.0
-  },
-  {
-   "a": "01 Quantum Ahead of the Curve as AI Reshapes the Global Cybersecurity Landscape",
-   "b": "01 Quantum Ahead of the Curve as AI Reshapes the Global Cybersecurity Landscape",
-   "fuente_a": "Yahoo Finance RSS",
-   "fuente_b": "Yahoo Finance RSS",
-   "coseno": 1.0
-  },
-  {
-   "a": "Gold, Silver Prices Rebound Amid Bitcoin Crash: Peter Schiff Says 'Markets Are Finally Acting Rationally Again'",
-   "b": "Gold, Silver Prices Rebound Amid Bitcoin Crash: Peter Schiff Says 'Markets Are Finally Acting Rationally Again'",
-   "fuente_a": "Yahoo Finance RSS",
-   "fuente_b": "Yahoo Finance RSS",
-   "coseno": 1.0
-  },
-  {
-   "a": "Gold, Silver Prices Rebound Amid Bitcoin Crash: Peter Schiff Says 'Markets Are Finally Acting Rationally Again'",
-   "b": "Gold, Silver Prices Rebound Amid Bitcoin Crash: Peter Schiff Says 'Markets Are Finally Acting Rationally Again'",
-   "fuente_a": "Yahoo Finance RSS",
-   "fuente_b": "Yahoo Finance RSS",
-   "coseno": 1.0
-  },
-  {
-   "a": "Gold, Silver Prices Rebound Amid Bitcoin Crash: Peter Schiff Says 'Markets Are Finally Acting Rationally Again'",
-   "b": "Gold, Silver Prices Rebound Amid Bitcoin Crash: Peter Schiff Says 'Markets Are Finally Acting Rationally Again'",
-   "fuente_a": "Yahoo Finance RSS",
-   "fuente_b": "Yahoo Finance RSS",
    "coseno": 1.0
   }
  ],

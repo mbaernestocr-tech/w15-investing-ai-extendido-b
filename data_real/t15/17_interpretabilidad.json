@@ -7,90 +7,90 @@
   "horizonte_sesiones": 30,
   "ventana_caracteristicas": 60,
   "division": "cronológica 70/30 por fecha",
-  "fecha_corte": "2021-10-29",
+  "fecha_corte": "2021-11-08",
   "semilla": 2026,
   "sin_mirar_el_futuro": "características hasta t; etiqueta c[t+30] > c[t]"
  },
  "muestra": {
-  "filas": 104067,
-  "train": 71541,
-  "test": 32526,
+  "filas": 104275,
+  "train": 71697,
+  "test": 32578,
   "tickers": 26,
-  "tasa_sube_test": 0.5779991391502183
+  "tasa_sube_test": 0.5761863834489532
  },
  "metricas": {
-  "auc": 0.49652508750282887,
-  "exactitud": 0.5776609481645453,
-  "exactitud_balanceada": 0.49978609859840467
+  "auc": 0.49774289154515894,
+  "exactitud": 0.575725950027626,
+  "exactitud_balanceada": 0.4996483309061539
  },
  "coeficientes": [
   {
    "caracteristica": "ret_5",
-   "coeficiente": -0.041728760741447844,
-   "razon_momios": 0.9591298989763819,
-   "importancia_permutacion": -0.00019072594020980716,
-   "importancia_sd": 0.0014972357370906255
+   "coeficiente": -0.04061475330154027,
+   "razon_momios": 0.9601989721868733,
+   "importancia_permutacion": -0.001144346684481229,
+   "importancia_sd": 0.0017506195198718397
   },
   {
    "caracteristica": "ret_20",
-   "coeficiente": -0.023286537253708873,
-   "razon_momios": 0.9769825017795754,
-   "importancia_permutacion": 0.002884773345196662,
-   "importancia_sd": 0.001217975056278285
+   "coeficiente": -0.027495301115829575,
+   "razon_momios": 0.9728792539896399,
+   "importancia_permutacion": 0.002718054738158343,
+   "importancia_sd": 0.0012093653414641387
   },
   {
    "caracteristica": "ret_60",
-   "coeficiente": -0.06854581508348792,
-   "razon_momios": 0.9337506792581992,
-   "importancia_permutacion": 0.013069693406828425,
-   "importancia_sd": 0.002855917785108558
+   "coeficiente": -0.06870568681353531,
+   "razon_momios": 0.9336014108538901,
+   "importancia_permutacion": 0.01235000816853899,
+   "importancia_sd": 0.0015517533865257959
   },
   {
    "caracteristica": "vol_20",
-   "coeficiente": -0.05628920840455267,
-   "razon_momios": 0.9452657175648079,
-   "importancia_permutacion": 0.0001687130496246747,
-   "importancia_sd": 0.0018786329072230158
+   "coeficiente": -0.057682921826241886,
+   "razon_momios": 0.9439492056804202,
+   "importancia_permutacion": -0.00041590578446871194,
+   "importancia_sd": 0.001947207414297579
   },
   {
    "caracteristica": "vol_60",
-   "coeficiente": 0.11730124325372301,
-   "razon_momios": 1.124458114095745,
-   "importancia_permutacion": -0.010283583957763066,
-   "importancia_sd": 0.0017507012008863736
+   "coeficiente": 0.11857825987767966,
+   "razon_momios": 1.1258949830578966,
+   "importancia_permutacion": -0.008123140319485356,
+   "importancia_sd": 0.0023949994925617354
   },
   {
    "caracteristica": "volumen_ratio",
-   "coeficiente": -0.009581439309667997,
-   "razon_momios": 0.9904643164280721,
-   "importancia_permutacion": -0.0008183510250774573,
-   "importancia_sd": 0.0003044115918955164
+   "coeficiente": -0.009466858334745754,
+   "razon_momios": 0.9905778112971263,
+   "importancia_permutacion": -0.00031859057239288504,
+   "importancia_sd": 0.000394070014212728
   },
   {
    "caracteristica": "rsi_14",
-   "coeficiente": -0.0335500351143114,
-   "razon_momios": 0.9670065257388709,
-   "importancia_permutacion": -3.175717151179258e-05,
-   "importancia_sd": 0.000867181219634964
+   "coeficiente": -0.032441253126485506,
+   "razon_momios": 0.9680793197941754,
+   "importancia_permutacion": -8.026200534921312e-05,
+   "importancia_sd": 0.0017668638998825342
   },
   {
    "caracteristica": "drawdown_60",
-   "coeficiente": 0.13854093680504226,
-   "razon_momios": 1.14859670048697,
-   "importancia_permutacion": -0.015561958048245183,
-   "importancia_sd": 0.0024777155182620298
+   "coeficiente": 0.13890717608299613,
+   "razon_momios": 1.1490174387539533,
+   "importancia_permutacion": -0.014777944634024976,
+   "importancia_sd": 0.003168178036401039
   }
  ],
  "referencia_ingenuas": {
   "siempre_sube": {
-   "exactitud": 0.5779991391502183,
+   "exactitud": 0.5761863834489532,
    "exactitud_balanceada": 0.5,
    "auc": 0.5
   },
   "momento_20_positivo": {
-   "exactitud": 0.4967718133185759,
-   "exactitud_balanceada": 0.4844658568456819,
-   "auc": 0.4804245979830171
+   "exactitud": 0.49739087727914544,
+   "exactitud_balanceada": 0.4857698056624711,
+   "auc": 0.48229995827815697
   }
  },
  "lectura": [
