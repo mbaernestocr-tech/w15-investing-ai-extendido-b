@@ -1,5 +1,5 @@
 /* Ernesto Investing AI — núcleo compartido (js/common.js)
-   Base S13 del profesor (CC BY 4.0, Ernesto D. Cancho-Rodríguez), ampliada por el Equipo B (Minería de Datos, FISI-UNMSM).
+   Base S13 del profesor (CC BY 4.0, Ernesto D. Cancho-Rodríguez), ampliada en esta versión (Minería de Datos, FISI-UNMSM).
    ÚNICO núcleo del sitio: shell, navegación, tema, modo de datos, idioma, estado, capa de datos, formatos y componentes.
    Es un script clásico (sin módulos ES) en «formato dual»: en el navegador publica globales y en Node (pruebas
    unitarias) exporta con module.exports. La API está documentada en docs/plan/PLAN_IMPLEMENTACION.md §4. */

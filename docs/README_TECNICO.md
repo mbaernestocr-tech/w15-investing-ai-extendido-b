@@ -4,13 +4,13 @@
 
 **Sistema web de modelos predictivos para el mercado bursátil: clasificación de tendencia, regresión de precios y optimización de carteras, con datos reales de Yahoo Finance actualizados automáticamente en la nube.**
 
-[![Demo](https://img.shields.io/badge/demo-GitHub%20Pages-2ea44f?logo=github)](https://sebastian2217.github.io/EquipoB-DM-unmsm/)
-[![QA](https://github.com/Sebastian2217/EquipoB-DM-unmsm/actions/workflows/qa.yml/badge.svg)](https://github.com/Sebastian2217/EquipoB-DM-unmsm/actions/workflows/qa.yml)
-[![Datos](https://github.com/Sebastian2217/EquipoB-DM-unmsm/actions/workflows/actualizar-datos.yml/badge.svg)](https://github.com/Sebastian2217/EquipoB-DM-unmsm/actions/workflows/actualizar-datos.yml)
+[![Demo](https://img.shields.io/badge/demo-GitHub%20Pages-2ea44f?logo=github)](https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/)
+[![QA](https://github.com/mbaernestocr-tech/w15-investing-ai-extendido-b/actions/workflows/qa.yml/badge.svg)](https://github.com/mbaernestocr-tech/w15-investing-ai-extendido-b/actions/workflows/qa.yml)
+[![Datos](https://github.com/mbaernestocr-tech/w15-investing-ai-extendido-b/actions/workflows/actualizar-datos.yml/badge.svg)](https://github.com/mbaernestocr-tech/w15-investing-ai-extendido-b/actions/workflows/actualizar-datos.yml)
 [![WCAG 2.2 AA](https://img.shields.io/badge/accesibilidad-WCAG%202.2%20AA-005a9c)](#accesibilidad)
-[![Licencia](https://img.shields.io/badge/licencia-CC%20BY%204.0-lightgrey)](LICENSE)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY%204.0-lightgrey)](../LICENSE)
 
-https://sebastian2217.github.io/EquipoB-DM-unmsm/
+https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/
 
 </div>
 
@@ -53,47 +53,47 @@ Es una **línea base** reutilizable: la estructura, las convenciones y el contra
 
 ## Demo y URLs
 
-Sitio publicado (TG15, Equipo B): `https://sebastian2217.github.io/EquipoB-DM-unmsm/`
+Sitio publicado (TG15, el sistema): `https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/`
 
 | Página | Qué muestra | URL |
 |---|---|---|
-| Dashboard (inicio) | Indicadores del mercado, velas y universo de 26 activos | https://sebastian2217.github.io/EquipoB-DM-unmsm/index.html |
-| Detalle de activo | Precio, velas, qué dicen los modelos de un activo | https://sebastian2217.github.io/EquipoB-DM-unmsm/activo.html?t=XLV |
-| Comparador | Hasta 5 activos en base 100 | https://sebastian2217.github.io/EquipoB-DM-unmsm/comparador.html |
-| Watchlist y alertas | Seguimiento con alertas de precio o variación | https://sebastian2217.github.io/EquipoB-DM-unmsm/watchlist.html |
-| Historial de órdenes | Órdenes simuladas, filtros y exportación CSV | https://sebastian2217.github.io/EquipoB-DM-unmsm/ordenes.html |
-| Clasificación | 18 modelos: SUBE o BAJA, consenso, métricas | https://sebastian2217.github.io/EquipoB-DM-unmsm/clasificacion.html |
-| Regresión | Pronóstico de precio a 30 sesiones | https://sebastian2217.github.io/EquipoB-DM-unmsm/regresion.html |
-| Recomendaciones | Sugerencia educativa por activo (2 de 3 señales) | https://sebastian2217.github.io/EquipoB-DM-unmsm/recomendaciones.html |
-| Noticias y señal de texto | Calidad del corpus, motores de sentimiento, señal SUBE/BAJA y regla de 4 señales | https://sebastian2217.github.io/EquipoB-DM-unmsm/noticias.html |
-| Clustering de activos | Dendrograma, grupos, silueta y sensibilidad del corte | https://sebastian2217.github.io/EquipoB-DM-unmsm/clustering_activos.html |
-| Series de tiempo | Media móvil de 20 sesiones frente a la persistencia | https://sebastian2217.github.io/EquipoB-DM-unmsm/series_tiempo.html |
-| Interpretabilidad | Coeficientes, razón de momios, importancia por permutación y referencias ingenuas | https://sebastian2217.github.io/EquipoB-DM-unmsm/interpretabilidad.html |
-| Grafo de correlación | Nodos, aristas, comunidades e intermediación con umbral ajustable | https://sebastian2217.github.io/EquipoB-DM-unmsm/grafo_correlacion.html |
-| Clustering de carteras | Recalcula grupos, ENC, concentración y DR en el navegador | https://sebastian2217.github.io/EquipoB-DM-unmsm/clustering_carteras.html |
-| Optimizador | Markowitz, NSGA-II y NSGA-III | https://sebastian2217.github.io/EquipoB-DM-unmsm/optimizador.html |
-| Portafolios | Tres niveles de riesgo con la razón de cada activo | https://sebastian2217.github.io/EquipoB-DM-unmsm/portafolios.html |
-| Backtesting | Curvas de capital y caídas frente a SPY, QQQ, EPU y 1/N | https://sebastian2217.github.io/EquipoB-DM-unmsm/backtesting.html |
-| Trading simulado | Órdenes simuladas con confirmación | https://sebastian2217.github.io/EquipoB-DM-unmsm/trading.html |
-| Leaderboard | Liga ficticia con tu posición | https://sebastian2217.github.io/EquipoB-DM-unmsm/leaderboard.html |
-| Perfil | Perfil de riesgo orientativo y datos locales | https://sebastian2217.github.io/EquipoB-DM-unmsm/perfil.html |
-| Configuración | Idioma, zona horaria, formatos, auditoría i18n | https://sebastian2217.github.io/EquipoB-DM-unmsm/configuracion.html |
-| Ayuda | Primeros pasos, atajos, voz, glosario | https://sebastian2217.github.io/EquipoB-DM-unmsm/ayuda.html |
-| Acerca de | Qué es real y qué es sintético, modelos, tecnologías | https://sebastian2217.github.io/EquipoB-DM-unmsm/acerca.html |
-| Página no encontrada | Salida para rutas desconocidas | https://sebastian2217.github.io/EquipoB-DM-unmsm/404.html |
+| Dashboard (inicio) | Indicadores del mercado, velas y universo de 26 activos | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/index.html |
+| Detalle de activo | Precio, velas, qué dicen los modelos de un activo | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/activo.html?t=XLV |
+| Comparador | Hasta 5 activos en base 100 | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/comparador.html |
+| Watchlist y alertas | Seguimiento con alertas de precio o variación | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/watchlist.html |
+| Historial de órdenes | Órdenes simuladas, filtros y exportación CSV | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/ordenes.html |
+| Clasificación | 18 modelos: SUBE o BAJA, consenso, métricas | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/clasificacion.html |
+| Regresión | Pronóstico de precio a 30 sesiones | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/regresion.html |
+| Recomendaciones | Sugerencia educativa por activo (2 de 3 señales) | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/recomendaciones.html |
+| Noticias y señal de texto | Calidad del corpus, motores de sentimiento, señal SUBE/BAJA y regla de 4 señales | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/noticias.html |
+| Clustering de activos | Dendrograma, grupos, silueta y sensibilidad del corte | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/clustering_activos.html |
+| Series de tiempo | Media móvil de 20 sesiones frente a la persistencia | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/series_tiempo.html |
+| Interpretabilidad | Coeficientes, razón de momios, importancia por permutación y referencias ingenuas | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/interpretabilidad.html |
+| Grafo de correlación | Nodos, aristas, comunidades e intermediación con umbral ajustable | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/grafo_correlacion.html |
+| Clustering de carteras | Recalcula grupos, ENC, concentración y DR en el navegador | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/clustering_carteras.html |
+| Optimizador | Markowitz, NSGA-II y NSGA-III | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/optimizador.html |
+| Portafolios | Tres niveles de riesgo con la razón de cada activo | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/portafolios.html |
+| Backtesting | Curvas de capital y caídas frente a SPY, QQQ, EPU y 1/N | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/backtesting.html |
+| Trading simulado | Órdenes simuladas con confirmación | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/trading.html |
+| Leaderboard | Liga ficticia con tu posición | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/leaderboard.html |
+| Perfil | Perfil de riesgo orientativo y datos locales | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/perfil.html |
+| Configuración | Idioma, zona horaria, formatos, auditoría i18n | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/configuracion.html |
+| Ayuda | Primeros pasos, atajos, voz, glosario | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/ayuda.html |
+| Acerca de | Qué es real y qué es sintético, modelos, tecnologías | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/acerca.html |
+| Página no encontrada | Salida para rutas desconocidas | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/404.html |
 
 **Vistas listas para presentar** (el estado de la vista vive en la URL):
 
 | Vista | URL |
 |---|---|
-| Datos reales de Yahoo, Dashboard | https://sebastian2217.github.io/EquipoB-DM-unmsm/index.html?modo=real |
-| Datos reales, Clasificación | https://sebastian2217.github.io/EquipoB-DM-unmsm/clasificacion.html?modo=real |
-| Datos reales, Regresión | https://sebastian2217.github.io/EquipoB-DM-unmsm/regresion.html?modo=real |
-| Datos reales, Optimizador | https://sebastian2217.github.io/EquipoB-DM-unmsm/optimizador.html?modo=real |
-| Datos reales, Backtesting del nivel Moderado | https://sebastian2217.github.io/EquipoB-DM-unmsm/backtesting.html?modo=real&nivel=Moderado |
-| Datos reales, activo con rango personalizado | https://sebastian2217.github.io/EquipoB-DM-unmsm/?modo=real&t=XLV&rango=3m&desde=2025-06-01&hasta=2026-11-18 |
-| Comparador con activos elegidos | https://sebastian2217.github.io/EquipoB-DM-unmsm/comparador.html?activos=NVDA,AAPL |
-| Interfaz en inglés | https://sebastian2217.github.io/EquipoB-DM-unmsm/index.html?lang=en-US |
+| Datos reales de Yahoo, Dashboard | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/index.html?modo=real |
+| Datos reales, Clasificación | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/clasificacion.html?modo=real |
+| Datos reales, Regresión | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/regresion.html?modo=real |
+| Datos reales, Optimizador | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/optimizador.html?modo=real |
+| Datos reales, Backtesting del nivel Moderado | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/backtesting.html?modo=real&nivel=Moderado |
+| Datos reales, activo con rango personalizado | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/?modo=real&t=XLV&rango=3m&desde=2025-06-01&hasta=2026-11-18 |
+| Comparador con activos elegidos | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/comparador.html?activos=NVDA,AAPL |
+| Interfaz en inglés | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/index.html?lang=en-US |
 
 Parámetros de URL: `modo` (`real` o `profesor`, este último es el identificador interno de **DataLab**), `lang` (cualquiera de los 13 idiomas), `t` (activo), `nivel` (`Conservador`, `Moderado`, `Agresivo`), `activos` y `periodo` (Comparador), `rango`, `desde` y `hasta` (rango de fechas).
 
@@ -101,14 +101,14 @@ Parámetros de URL: `modo` (`real` o `profesor`, este último es el identificado
 
 | Recurso | URL |
 |---|---|
-| Metadatos de los datos reales (fecha de corte, versiones, duración) | https://sebastian2217.github.io/EquipoB-DM-unmsm/data_real/meta.json |
-| Pronósticos y modelos de clasificación (reales) | https://sebastian2217.github.io/EquipoB-DM-unmsm/data_real/05_clasificadores_binarios.json |
-| Pronósticos y modelos de regresión (reales) | https://sebastian2217.github.io/EquipoB-DM-unmsm/data_real/06_regresores_precio_30d.json |
-| Optimización (reales) | https://sebastian2217.github.io/EquipoB-DM-unmsm/data_real/07_optimizador_markowitz_nsga.json |
-| Repositorio | https://github.com/Sebastian2217/EquipoB-DM-unmsm |
-| Workflow de actualización de datos | https://github.com/Sebastian2217/EquipoB-DM-unmsm/actions/workflows/actualizar-datos.yml |
-| Workflow de pruebas (QA) | https://github.com/Sebastian2217/EquipoB-DM-unmsm/actions/workflows/qa.yml |
-| Ejecutar la actualización a mano | https://github.com/Sebastian2217/EquipoB-DM-unmsm/actions/workflows/actualizar-datos.yml (botón **Run workflow**) |
+| Metadatos de los datos reales (fecha de corte, versiones, duración) | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/data_real/meta.json |
+| Pronósticos y modelos de clasificación (reales) | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/data_real/05_clasificadores_binarios.json |
+| Pronósticos y modelos de regresión (reales) | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/data_real/06_regresores_precio_30d.json |
+| Optimización (reales) | https://mbaernestocr-tech.github.io/w15-investing-ai-extendido-b/data_real/07_optimizador_markowitz_nsga.json |
+| Repositorio | https://github.com/mbaernestocr-tech/w15-investing-ai-extendido-b |
+| Workflow de actualización de datos | https://github.com/mbaernestocr-tech/w15-investing-ai-extendido-b/actions/workflows/actualizar-datos.yml |
+| Workflow de pruebas (QA) | https://github.com/mbaernestocr-tech/w15-investing-ai-extendido-b/actions/workflows/qa.yml |
+| Ejecutar la actualización a mano | https://github.com/mbaernestocr-tech/w15-investing-ai-extendido-b/actions/workflows/actualizar-datos.yml (botón **Run workflow**) |
 
 ## Los dos modos de datos: DataLab y Reales · Yahoo
 
@@ -180,7 +180,7 @@ Modos del pipeline:
 
 > **Nota sobre cron en GitHub:** en repositorios públicos, GitHub **pausa los workflows programados** tras 60 días sin actividad en el repositorio. Basta con reactivar el workflow desde la pestaña *Actions* o con un commit.
 
-Detalle del método (embargo, hiperparámetros, métricas y limitaciones) en [`pipeline/README.md`](pipeline/README.md).
+Detalle del método (embargo, hiperparámetros, métricas y limitaciones) en [`pipeline/README.md`](../pipeline/README.md).
 
 ## Qué se ejecuta dónde: Python vs JavaScript
 
@@ -346,7 +346,7 @@ Si no coincide, muestra el valor del navegador y avisa. El grafo reconstruye las
 aristas desde la misma matriz para cualquier umbral.
 
 Contratos, invariantes y decisiones de numeración:
-[`docs/CONTRATO_DATOS_T15.md`](docs/CONTRATO_DATOS_T15.md). Verificación sin
+[`docs/CONTRATO_DATOS_T15.md`](CONTRATO_DATOS_T15.md). Verificación sin
 reentrenar:
 
 ```powershell
@@ -386,15 +386,15 @@ python py/ejecutar_t15.py        # M1 → M2 → T9 → T10 → T11 → T14 → 
 └── .github/workflows/              actualizar-datos.yml (datos) y qa.yml (pruebas)
 ```
 
-Cada módulo sigue el mismo patrón: `EIA.modulo({ id, cargar, pintar })`; los del T15 añaden `fuente: "t15"` para que su aviso diga que leen datos reales aunque el selector global esté en DataLab. Las funciones de "modelo de vista" son puras y tienen pruebas. El pintado se repite al cambiar idioma, modo, tema o corte sin recargar. El **contrato de datos** (qué archivos, qué campos) está en [`docs/CONTRATO_DATOS.md`](docs/CONTRATO_DATOS.md) y, para el bloque nuevo, en [`docs/CONTRATO_DATOS_T15.md`](docs/CONTRATO_DATOS_T15.md); es la pieza que une Python con JavaScript.
+Cada módulo sigue el mismo patrón: `EIA.modulo({ id, cargar, pintar })`; los del T15 añaden `fuente: "t15"` para que su aviso diga que leen datos reales aunque el selector global esté en DataLab. Las funciones de "modelo de vista" son puras y tienen pruebas. El pintado se repite al cambiar idioma, modo, tema o corte sin recargar. El **contrato de datos** (qué archivos, qué campos) está en [`docs/CONTRATO_DATOS.md`](CONTRATO_DATOS.md) y, para el bloque nuevo, en [`docs/CONTRATO_DATOS_T15.md`](CONTRATO_DATOS_T15.md); es la pieza que une Python con JavaScript.
 
 ## Empezar: ejecutar, copiar y desplegar tu propia versión
 
 ### Ejecutar el sitio en local
 
 ```bash
-git clone https://github.com/Sebastian2217/EquipoB-DM-unmsm.git
-cd EquipoB-DM-unmsm
+git clone https://github.com/mbaernestocr-tech/w15-investing-ai-extendido-b.git
+cd w15-investing-ai-extendido-b
 python -m http.server 8000
 ```
 
@@ -461,9 +461,9 @@ Cada push y pull request pasa por GitHub Actions: pruebas, escaneo de secretos c
 
 ## Accesibilidad
 
-El sitio apunta a **WCAG 2.2 AA**. El **Centro de accesibilidad** (`Alt+Shift+A`) ofrece: teclado y lector de pantalla, lectura y sonificación de gráficos, preferencias visuales (tamaño de texto, alto contraste, reducir movimiento), **puntero con la cabeza o las manos** (MediaPipe, procesado solo en el navegador), **un interruptor** (barrido) y **voz**. La cámara y la voz piden consentimiento; para entender la voz, Chrome y Edge envían el audio a su propio servicio. Guía en [`docs/guia-usuario/accesibilidad.md`](docs/guia-usuario/accesibilidad.md).
+El sitio apunta a **WCAG 2.2 AA**. El **Centro de accesibilidad** (`Alt+Shift+A`) ofrece: teclado y lector de pantalla, lectura y sonificación de gráficos, preferencias visuales (tamaño de texto, alto contraste, reducir movimiento), **puntero con la cabeza o las manos** (MediaPipe, procesado solo en el navegador), **un interruptor** (barrido) y **voz**. La cámara y la voz piden consentimiento; para entender la voz, Chrome y Edge envían el audio a su propio servicio. Guía en [`docs/guia-usuario/accesibilidad.md`](guia-usuario/accesibilidad.md).
 
-**Idiomas (13):** español (Perú) como fuente, English (completo) y árabe, hebreo, japonés, chino, coreano, hindi, ruso, portugués, francés, alemán y quechua (borradores generados con IA, **no revisados por hablantes**; el sitio lo indica). Se cambia en la barra superior, en Configuración o con `?lang=<etiqueta>`; hay soporte de derecha a izquierda. Detalle en [`docs/i18n/`](docs/i18n/README.md).
+**Idiomas (13):** español (Perú) como fuente, English (completo) y árabe, hebreo, japonés, chino, coreano, hindi, ruso, portugués, francés, alemán y quechua (borradores generados con IA, **no revisados por hablantes**; el sitio lo indica). Se cambia en la barra superior, en Configuración o con `?lang=<etiqueta>`; hay soporte de derecha a izquierda. Detalle en [`docs/i18n/`](i18n/README.md).
 
 ## Limitaciones declaradas
 
@@ -478,8 +478,8 @@ El sitio apunta a **WCAG 2.2 AA**. El **Centro de accesibilidad** (`Alt+Shift+A`
 
 ## Origen, créditos y licencia
 
-Este repositorio entrega el TG15 del curso de **Minería de Datos (FISI80, UNMSM)**. Parte del sistema base desarrollado por el **Equipo A** del curso de Interacción Humano-Computador (IHC 2026-II, FISI-UNMSM) y del material base de **Ernesto D. Cancho-Rodríguez**. Repositorio de referencia del sistema base: https://github.com/JosMart04/EquipoA_ErnestoInvestingAI. Se mantiene la atribución y la licencia originales.
+Este repositorio entrega el TG15 del curso de **Minería de Datos (FISI80, UNMSM)**. Parte del sistema base desarrollado por el **sistema** del curso de Interacción Humano-Computador (IHC 2026-II, FISI-UNMSM) y del material base de **Ernesto D. Cancho-Rodríguez**. Repositorio de referencia del sistema base: https://github.com/JosMart04/ErnestoInvestingAI. Se mantiene la atribución y la licencia originales.
 
-El código se desarrolló con asistencia de IA (Claude Code y Codex), declarada en [`docs/ia/DECLARACION_USO_IA.md`](docs/ia/DECLARACION_USO_IA.md); los prompts literales están en [`PROMPTS_USADOS.md`](PROMPTS_USADOS.md).
+El código se desarrolló con asistencia de IA (Claude Code y Codex), declarada en [`docs/ia/DECLARACION_USO_IA.md`](ia/DECLARACION_USO_IA.md); los prompts literales están en [`PROMPTS_USADOS.md`](../PROMPTS_USADOS.md).
 
-El código, los textos y los datos sintéticos del material base se distribuyen bajo [CC BY 4.0](LICENSE): conserva la licencia y la atribución al reutilizarlos. Los datos de Yahoo Finance de `data_real/` **no** se incluyen bajo esa licencia y se usan con fines educativos.
+El código, los textos y los datos sintéticos del material base se distribuyen bajo [CC BY 4.0](../LICENSE): conserva la licencia y la atribución al reutilizarlos. Los datos de Yahoo Finance de `data_real/` **no** se incluyen bajo esa licencia y se usan con fines educativos.
