@@ -478,7 +478,7 @@ El sitio apunta a **WCAG 2.2 AA**. El **Centro de accesibilidad** (`Alt+Shift+A`
 
 ## Origen, créditos y licencia
 
-Este repositorio entrega el TG15 del curso de **Minería de Datos (FISI80, UNMSM)**. Parte del sistema base desarrollado por el **sistema** del curso de Interacción Humano-Computador (IHC 2026-II, FISI-UNMSM) y del material base de **Ernesto D. Cancho-Rodríguez**. Repositorio de referencia del sistema base: https://github.com/JosMart04/ErnestoInvestingAI. Se mantiene la atribución y la licencia originales.
+Este repositorio entrega el TG15 del curso de **Minería de Datos (FISI80, UNMSM)**. Parte del sistema base desarrollado por el **sistema** del curso de Interacción Humano-Computador (IHC 2026-II, FISI-UNMSM) y del material base de **Ernesto D. Cancho-Rodríguez**. Repositorio de referencia del sistema base: https://github.com/<cuenta-del-equipo>/ErnestoInvestingAI. Se mantiene la atribución y la licencia originales.
 
 El código se desarrolló con asistencia de IA (Claude Code y Codex), declarada en [`docs/ia/DECLARACION_USO_IA.md`](ia/DECLARACION_USO_IA.md); los prompts literales están en [`PROMPTS_USADOS.md`](../PROMPTS_USADOS.md).
 
